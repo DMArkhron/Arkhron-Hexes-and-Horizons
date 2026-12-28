@@ -1,0 +1,75 @@
+<form class="ahp-editor" autocomplete="off">
+  <div class="ahp-editor-body">
+    <section class="ahp-preview-panel">
+      <div class="ahp-preview-caption"><i class="fa-solid fa-eye"></i> {{ahpT "Prévia do mapa"}}</div>
+      <div class="ahp-preview-pin" data-preview style="--ahp-color:{{p.color}};--ahp-size:{{p.size}}px">
+        <span class="ahp-preview-badge"><img class="ahp-native-icon" src="{{iconPath}}" alt=""></span>
+        <span class="ahp-preview-name">{{p.name}}</span>
+      </div>
+      <small data-visibility-text></small>
+    </section>
+    <label class="ahp-field">{{ahpT "Nome do local"}}<input name="name" maxlength="120" value="{{p.name}}" placeholder="{{#if hex}}{{fallbackName}}{{else}}{{ahpT "Ex.: Casa da Travessia"}}{{/if}}"></label>
+    {{#if hex}}<label class="ahp-switch-row ahp-marker-toggle"><span><strong><i class="fa-solid fa-map-pin"></i> {{ahpT "Mostrar pin no mapa"}}</strong><small>{{ahpT "Desligado: só o card do hexágono mostra o conteúdo, sem ícone no mapa."}}</small></span><input type="checkbox" name="marker" {{#if p.marker}}checked{{/if}}></label>{{/if}}
+    {{#if neighbor}}<p class="ahp-secret-hint">{{ahpT "Pin adicional: aparece na lista do card. O pin principal deste hexágono é"}} <strong>{{neighbor}}</strong>.</p>{{/if}}
+    {{#if mismatch}}<p class="ahp-notice">{{ahpT "Este pin está publicado, mas o terreno e as marcas do hexágono ainda estão ocultos. Se salvar publicado, os jogadores passam a ver os dois."}}</p>{{/if}}
+    <div class="ahp-segment ahp-panes" role="tablist">
+      <button type="button" role="tab" data-pane-button="look" aria-selected="{{#if contentFirst}}false{{else}}true{{/if}}"><i class="fa-solid fa-palette"></i> {{ahpT "Aparência"}}</button>
+      <button type="button" role="tab" data-pane-button="text" aria-selected="{{#if contentFirst}}true{{else}}false{{/if}}"><i class="fa-solid fa-feather"></i> {{ahpT "Textos e segredos"}}</button>
+      {{#if hex}}<button type="button" role="tab" data-pane-button="hex" aria-selected="false"><i class="fa-solid fa-draw-polygon"></i> {{ahpT "Hexágono"}}</button>{{/if}}
+    </div>
+    {{#if hex}}<div class="ahp-pane aha aha-form" data-pane="hex" data-hex-pane hidden>{{{hexPane}}}</div>{{/if}}
+    <div class="ahp-pane" data-pane="look" {{#if contentFirst}}hidden{{/if}}>
+    <div data-look class="ahp-pane">
+    <section class="ahp-editor-section">
+      <h3>{{ahpT "Categoria"}}</h3>
+      <input type="hidden" name="category" value="{{p.category}}">
+      <div class="ahp-category-grid">
+        {{#each categories}}<button type="button" data-category="{{key}}" aria-pressed="{{selected}}" title="{{label}}"><img class="ahp-native-icon" src="{{src}}" alt=""><span>{{label}}</span></button>{{/each}}
+      </div>
+    </section>
+    <section class="ahp-editor-section">
+      <h3>{{ahpT "Ícone do pin"}} <small>{{ahpT "Biblioteca do Foundry"}}</small></h3>
+      <input type="hidden" name="iconKey" value="{{p.iconKey}}">
+      <div class="ahp-icon-grid">
+        {{#each icons}}<button type="button" data-icon="{{key}}" title="{{label}}" aria-label="{{label}}" aria-pressed="{{selected}}"><img class="ahp-native-icon" src="{{src}}" alt=""></button>{{/each}}
+      </div>
+    </section>
+    <section class="ahp-editor-section">
+      <h3>{{ahpT "Aparência"}}</h3>
+      <div class="ahp-palette">{{#each palette}}<button type="button" data-color="{{this}}" style="--swatch:{{this}}" title="{{this}}" aria-label="{{ahpT "Cor"}} {{this}}"></button>{{/each}}<input name="color" type="color" value="{{p.color}}" title="{{ahpT "Cor personalizada"}}"></div>
+      <label class="ahp-size-field">{{ahpT "Tamanho"}} <input type="range" name="size" min="18" max="72" value="{{p.size}}"><output data-size-value>{{p.size}} px</output></label>
+      <label class="ahp-switch-row"><span><i class="fa-solid fa-tag"></i> {{ahpT "Mostrar nome no mapa"}}</span><input type="checkbox" name="label" {{#if p.label}}checked{{/if}}></label>
+    </section>
+    </div>
+    </div>
+    <div class="ahp-pane" data-pane="text" {{#unless contentFirst}}hidden{{/unless}}>
+    <section class="ahp-editor-section">
+      <h3>{{ahpT "Informações do local"}}</h3>
+      <div class="ahp-field">{{ahpT "Descrição pública"}}<div class="ahp-text-edit" data-description></div></div>
+      <label class="ahp-field">{{ahpT "Imagem opcional"}}<span class="ahp-image-field"><input name="image" value="{{p.image}}" maxlength="500" placeholder="worlds/..."><button type="button" data-browse title="{{ahpT "Selecionar imagem"}}"><i class="fa-solid fa-folder-open"></i></button></span></label>
+    </section>
+    <section class="ahp-editor-section">
+      <h3><span><i class="fa-solid fa-lock"></i> {{ahpT "Segredos"}}</span></h3>
+      <small class="ahp-secret-hint">{{ahpT "Ficam só no seu navegador até você revelar. A condição nunca aparece para os jogadores."}}</small>
+      <div class="ahp-secret-list" data-secrets></div>
+      <button type="button" data-add-secret><i class="fa-solid fa-plus"></i> {{ahpT "Adicionar segredo"}}</button>
+    </section>
+    <section class="ahp-editor-section">
+      <h3><span><i class="fa-solid fa-book-open"></i> {{ahpT "Diário"}}</span></h3>
+      <select name="journalChoice" aria-label="{{ahpT "Diário"}}">
+        <option value="none" {{#if noJournal}}selected{{/if}}>{{ahpT "Sem diário"}}</option>
+        <option value="own" {{#if ownJournal}}selected{{/if}}>{{ahpT "Diário próprio, na pasta Arkhron — Hexes & Horizons"}}</option>
+        {{#if journals}}<optgroup label="{{ahpT "Vincular a um diário existente"}}">{{#each journals}}<option value="{{id}}" {{#if selected}}selected{{/if}}>{{name}}</option>{{/each}}</optgroup>{{/if}}
+      </select>
+      <small class="ahp-secret-hint">{{ahpT "O diário próprio recebe a descrição, a imagem e os segredos já revelados, e o que você editar nele volta para o pin. Em um diário existente, valem as permissões dele."}}</small>
+    </section>
+    </div>
+    <label class="ahp-switch-row ahp-publish"><span><strong><i class="fa-solid fa-eye"></i> {{ahpT "Publicar para os jogadores"}}</strong><small>{{#if hex}}{{ahpT "Mostra o pin, os textos, o terreno e as marcas deste hexágono."}} {{/if}}{{ahpT "Exibe o pin a todos, mesmo sobre a névoa. Desmarcado: rascunho local do mestre."}}</small></span><input type="checkbox" name="published" {{#if published}}checked{{/if}}></label>
+  </div>
+  <div class="ahp-editor-actions">
+    {{#if existing}}<button type="button" data-move {{#unless p.marker}}hidden{{/unless}}><i class="fa-solid fa-arrows-up-down-left-right"></i> {{ahpT "Mover no mapa"}}</button>
+    <button type="button" data-delete class="ahp-danger"><i class="fa-solid fa-trash"></i> {{ahpT "Excluir pin"}}</button>{{/if}}
+    {{#if canClear}}<button type="button" data-clear-hex class="ahp-danger"><i class="fa-solid fa-broom"></i> {{ahpT "Limpar hexágono"}}</button>{{/if}}
+  </div>
+  <footer class="ahp-editor-footer"><button type="button" data-cancel>{{ahpT "Cancelar"}}</button><button type="submit" class="ahp-primary"><i class="fa-solid fa-check"></i> {{#if hex}}{{ahpT "Salvar"}}{{else}}{{ahpT "Salvar pin"}}{{/if}}</button></footer>
+</form>

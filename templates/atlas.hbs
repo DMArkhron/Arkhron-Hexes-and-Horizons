@@ -1,0 +1,58 @@
+<section class="ahp-atlas">
+  <header class="ahp-atlas-head">
+    <div><h2><i class="fa-solid fa-map-location-dot"></i> {{ahpT "Atlas da campanha"}}</h2><small>{{scene}}</small></div>
+    <label class="ahp-search"><i class="fa-solid fa-magnifying-glass"></i><input type="search" name="ahpSearch" data-search-input value="{{term}}" placeholder="{{ahpT "Buscar por nome, categoria ou texto..."}}" aria-label="{{ahpT "Buscar"}}"></label>
+    {{#if gm}}<button type="button" class="ahp-primary" data-new><i class="fa-solid fa-plus"></i> {{ahpT "Novo pin"}}</button>{{/if}}
+    <details class="ahp-options" data-options {{#if optionsOpen}}open{{/if}}>
+      <summary title="{{ahpT "Opções"}}" aria-label="{{ahpT "Opções"}}"><i class="fa-solid fa-gear"></i></summary>
+      <div class="ahp-options-menu">
+        <label><input type="checkbox" data-show {{#if show}}checked{{/if}}> {{ahpT "Mostrar pins"}}</label>
+        <label><input type="checkbox" data-labels {{#if labels}}checked{{/if}}> {{ahpT "Mostrar nomes"}}</label>
+        <label>{{ahpT "Tamanho dos pins"}} <input type="range" data-pin-size min="50" max="300" step="10" value="{{pinSize}}"><output data-pin-size-value>{{pinSize}}%</output></label>
+        {{#if gm}}
+        <label title="{{ahpT "Mostra o mapa inteiro, inclusive áreas sob a névoa."}}"><input type="checkbox" data-player-map {{#if playerMap}}checked{{/if}}> {{ahpT "Jogadores veem a imagem deste mapa no Atlas"}}</label>
+        <label><input type="checkbox" data-use-journal {{#if useJournal}}checked{{/if}}> {{ahpT "Criar um diário para cada pin"}}</label>
+        <label class="ahp-options-field">{{ahpT "Posicionamento"}} <select data-placement-mode aria-label="{{ahpT "Modo de posicionamento"}}"><option value="free" {{#unless snap}}selected{{/unless}}>{{ahpT "Livre"}}</option><option value="center" {{#if snap}}selected{{/if}}>{{ahpT "Centro da grade"}}</option></select></label>
+        <button type="button" data-legacy><i class="fa-solid fa-boxes-packing"></i> {{ahpT "Trazer dos módulos antigos"}}</button>
+        <button type="button" data-export><i class="fa-solid fa-download"></i> {{ahpT "Exportar rascunhos e segredos"}}</button>
+        <label class="ahp-file-button"><i class="fa-solid fa-upload"></i> {{ahpT "Importar rascunhos e segredos"}}<input type="file" accept=".json,application/json" data-import></label>
+        {{/if}}
+      </div>
+    </details>
+  </header>
+  <div class="ahp-filter-bar">
+    {{#if gm}}<div class="ahp-segment" role="group" aria-label="{{ahpT "Filtrar por visibilidade"}}">{{#each statuses}}<button type="button" data-status="{{key}}" aria-pressed="{{on}}">{{label}} <b>{{n}}</b></button>{{/each}}</div>{{/if}}
+    <div class="ahp-chips" role="group" aria-label="{{ahpT "Filtrar por categoria"}}">{{#each categories}}<button type="button" data-category-chip="{{key}}" aria-pressed="{{on}}"><img class="ahp-native-icon" src="{{src}}" alt="">{{label}} <b>{{n}}</b></button>{{/each}}</div>
+  </div>
+  <div class="ahp-atlas-body">
+    <div class="ahp-list">
+      {{#each pins}}
+      <article class="ahp-card {{#if selected}}ahp-selected{{/if}}" tabindex="0" style="--ahp-color:{{color}}" data-pin="{{id}}" data-search="{{search}}" data-category="{{category}}" data-visibility="{{#if published}}public{{else}}draft{{/if}}">
+        <div class="ahp-mini-icon"><img class="ahp-native-icon" src="{{iconPath}}" alt=""></div>
+        <div class="ahp-row-main">
+          <strong>{{name}}</strong>
+          {{#if summary}}<p>{{summary}}</p>{{/if}}
+          <small>{{categoryName}}{{#if region}}<span class="ahp-tag"><i class="fa-solid fa-draw-polygon"></i> {{region}}</span>{{/if}}{{#if @root.gm}}{{#unless published}}<span class="ahp-tag ahp-tag-draft"><i class="fa-solid fa-eye-slash"></i> {{ahpT "Rascunho local"}}</span>{{/unless}}{{#if secretCount}}<span class="ahp-tag" title="{{ahpT "Segredos"}}"><i class="fa-solid fa-lock"></i> {{revealCount}}/{{secretCount}}</span>{{/if}}{{/if}}{{#if hasJournal}}<span class="ahp-tag" title="{{ahpT "Diário"}}"><i class="fa-solid fa-book-open"></i></span>{{/if}}</small>
+        </div>
+        {{#if image}}<img class="ahp-card-image" src="{{image}}" alt="" loading="lazy">{{/if}}
+      </article>
+      {{else}}<div class="ahp-empty"><i class="fa-solid fa-map"></i><h3>{{ahpT "Nenhum pin cadastrado"}}</h3><p>{{#if gm}}{{ahpT "Clique em Novo pin e escolha uma posição no mapa."}}{{else}}{{ahpT "Os locais publicados pelo mestre aparecerão aqui."}}{{/if}}</p></div>{{/each}}
+      {{#if count}}<p class="ahp-empty" data-no-results hidden>{{ahpT "Nenhum pin corresponde aos filtros."}}</p>{{/if}}
+    </div>
+    <div class="ahp-atlas-side">
+      <div class="ahp-map" data-map>
+        <div class="ahp-map-world" data-world style="--ratio:{{ratio}}">
+          {{#if background}}<img class="ahp-map-image" src="{{background}}" alt="" draggable="false">{{/if}}
+          {{#each pins}}{{#if marker}}<button type="button" class="ahp-map-pin {{#if selected}}ahp-selected{{/if}} {{#unless published}}ahp-draft{{/unless}}" style="left:{{left}}%;top:{{top}}%;--ahp-color:{{color}}" data-pin="{{id}}" data-search="{{search}}" data-category="{{category}}" data-visibility="{{#if published}}public{{else}}draft{{/if}}" aria-label="{{name}}"><img class="ahp-native-icon" src="{{iconPath}}" alt=""><span>{{name}}</span></button>{{/if}}{{/each}}
+        </div>
+        <div class="ahp-map-tools">
+          <button type="button" data-zoom="in" title="{{ahpT "Aproximar"}}" aria-label="{{ahpT "Aproximar"}}"><i class="fa-solid fa-plus"></i></button>
+          <button type="button" data-zoom="out" title="{{ahpT "Afastar"}}" aria-label="{{ahpT "Afastar"}}"><i class="fa-solid fa-minus"></i></button>
+          <button type="button" data-zoom="fit" title="{{ahpT "Ver o mapa inteiro"}}" aria-label="{{ahpT "Ver o mapa inteiro"}}"><i class="fa-solid fa-expand"></i></button>
+        </div>
+      </div>
+      <div class="ahp-detail" data-detail>{{#if detail}}{{{detail}}}{{/if}}</div>
+      <p class="ahp-detail-hint"><i class="fa-solid fa-hand-pointer"></i> {{ahpT "Clique em um pin na lista ou no mapa para ver os detalhes. Dois cliques levam até ele na cena."}}</p>
+    </div>
+  </div>
+</section>

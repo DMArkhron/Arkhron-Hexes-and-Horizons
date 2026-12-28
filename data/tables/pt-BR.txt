@@ -1,0 +1,1133 @@
+# forest/encounter
+[[1d4+2]] pares de olhos amarelos se acendem entre os troncos: {pack:uma matilha} fecha o cerco sem rosnar. | Testam quem é o mais fraco. Se todos ficarem de costas uns para os outros, desistem ao amanhecer.
+Uma {beast:fera} dorme atravessada na única passagem entre dois troncos caídos. | Comeu demais. Dá para passar por cima com cuidado; comida jogada longe também a tira do caminho.
+[[1d4+1]] {raiders:homens de capuz} esticam uma rede entre as árvores e brigam por causa do nó. | Querem capturar um cavalo, não gente. São péssimos nisso e aceitam ajuda paga.
+Um {locals:lenhador} marca árvores com tinta branca e pede que ninguém encoste nelas. | São as que choram à noite. Ele não sabe o motivo, mas quem corta uma adoece.
+Um {undead:corpo de armadura} está sentado contra um carvalho e levanta a mão quando alguém passa. | Ainda cumpre a ordem de contar viajantes. Diz o número exato de pessoas que passaram neste mês.
+Uma {magical:criatura feita de folhas} oferece uma troca: um nome por um caminho. | O caminho é bom. Quem der o próprio nome passa o dia sem conseguir dizê-lo; um nome inventado funciona igual.
+O tronco oco em que o grupo se apoia começa a zumbir: uma {vermin:colônia inteira} acorda. | Calor e movimento atraem. Quem fica imóvel é ignorado depois de um minuto.
+As árvores estão quebradas a cinco metros do chão, em linha reta. Algo grande passou hoje. | Uma {threat:criatura enorme} dorme no fim dessa linha. Seguir o caminho dela encurta a viagem, mas passa ao lado do ninho.
+Um grupo de {locals:coletoras} canta alto demais para quem está procurando raízes. | O canto afasta alguma coisa. Quem pedir aprende a melodia e viaja melhor por um dia.
+Dois {raiders:desertores} oferecem a própria espada em troca de comida quente. | Falam a verdade. Quem os procura está a meio dia de distância e paga por informação.
+Uma {beast:fera} velha, de focinho branco, acompanha uma criança perdida e rosna para qualquer adulto. | Protege a criança há dois dias. Só deixa que a levem se a própria criança for andando.
+[[1d3+1]] {pack:filhotes} brincam com uma bota que ainda tem um pé dentro. | O resto do dono está perto, com uma carta selada no casaco. A mãe volta logo.
+
+# forest/hazard
+A trilha passa por um tapete de musgo bonito demais, sem uma folha em cima. | Cobre um buraco com água até o peito. Sondar com um bastão revela fácil; quem cai perde tempo e se resfria.
+Cipós pendem como cortinas e um deles se enrola no pulso de quem afasta os outros. | Aperta quando puxam e solta quando relaxam. Dificuldade média para manter a calma.
+O caminho termina em um paredão de árvores que não estava no mapa. | Cresceram neste inverno. Contornar custa meio dia; abrir passagem é difícil e barulhento.
+Um tronco serve de ponte sobre uma ravina, escorregadio de limo. | Aguenta uma pessoa por vez. Com corda é fácil; sem ela, dificuldade média e queda de seis metros.
+Nuvens de esporos amarelos sobem a cada passo. | Pano no rosto basta. Sem ele, o grupo tosse a noite toda e não consegue ser furtivo até amanhã.
+As copas se fecham e o meio-dia vira noite. | Sem luz própria o grupo anda pela metade da velocidade. Tochas chamam a atenção de quem mora em cima.
+Ninhos vazios forram o chão e algo pinga devagar das folhas. | É veneno fraco de lagartas que estão no alto. Passar rápido é fácil; parar para olhar causa bolhas.
+Um javali morto está pendurado pela pata, e o laço ao lado ainda está armado. | Há quatro laços em volta. Notar é médio. Quem é pego fica de cabeça para baixo e derruba o que carrega.
+Um galho enorme range bem em cima do lugar perfeito para descansar. | Cai antes do fim do descanso. Quem olha para cima nota sem esforço.
+Raízes formam degraus, e no terceiro o som dos passos fica oco. | O chão é o teto de uma toca antiga. Médio para atravessar sem ceder; embaixo há ossos e uma saída.
+Fumaça azulada fica presa entre os troncos, sem fogo à vista. | Alguém queimou plantas erradas aqui. Respirar muito confunde o rumo: o grupo sai pelo lado errado do hex.
+Um enxame de mariposas cobre qualquer luz acesa. | Não machucam, mas apagam tochas e lanternas em instantes. Luz fria ou mágica as deixa indiferentes.
+
+# forest/find
+Uma porta de madeira em pé, com batente e sem parede, no meio da clareira. | Abre para a mesma clareira. À meia-noite, o outro lado mostra o lugar como era cem anos atrás.
+Um acampamento arrumado, com sete tigelas limpas e uma fogueira ainda morna. | É de sete irmãos carvoeiros, que voltam ao anoitecer. Quem lava a louça janta com eles.
+Um pomar de maçãs vermelhas crescendo em fila perfeita. | Restou de um mosteiro. Alimenta o grupo por três dias; os sinos enterrados ali valem mais.
+Um balanço de corda preso em um galho, gasto de tanto uso, longe de qualquer casa. | Quem se balança olhando para o norte vê fumaça de uma aldeia que não está nos mapas.
+Dezenas de facas cravadas em um tronco, cada uma com uma fita. | Cada faca é uma dívida perdoada. Levar uma traz a dívida junto: alguém virá cobrar.
+Uma cabana de caçador trancada, com a chave pendurada do lado de fora. | Regra da mata: use, limpe e reponha a lenha. Há cama seca, sal e um mapa das nascentes.
+Um lago pequeno, redondo, que reflete estrelas durante o dia. | A água é potável. O reflexo mostra o céu de daqui a uma semana, inclusive as tempestades.
+Uma estátua de mulher com o nariz quebrado segura um cesto cheio de cogumelos frescos. | Um cego do povoado enche o cesto toda manhã. Conhece cada som desta parte da mata.
+Uma mochila presa no alto de uma árvore, acima do alcance de qualquer urso. | Corda boa, dois frascos de remédio e um diário que para no meio de uma frase.
+Pedras empilhadas formam uma espiral de vinte passos. | Caminhar até o centro e voltar em silêncio tira o cansaço de um dia. Funciona uma vez por pessoa.
+Um machado cravado na pedra, não na madeira. | Sai fácil. Fica sempre afiado, mas nunca mais corta árvore viva.
+Um covil abandonado, forrado de cobertores de várias aldeias. | A criatura roubava para se aquecer. No fundo há um berço vazio com nome bordado.
+
+# forest/track
+Pegadas pequenas, descalças, que andam em volta de cada árvore antes de seguir. | De um {locals:menino} brincando de esconder. Ele está vendo o grupo agora.
+Casca arrancada em tiras, na altura de um homem montado. | Marca de uma {beast:fera} que defende território. A próxima marca está mais fresca.
+Uma linha de sal derramado cruza a trilha. | Alguém tentou barrar um {undead:morto}. A linha está rompida em um ponto, de dentro para fora.
+Penas pretas a cada dez passos, colocadas de pé no chão. | Sinal de {raiders:saqueadores} para indicar rota segura. Seguir leva ao depósito deles.
+Sulcos fundos de roda que entram na mata e não saem. | A carroça está coberta de galhos a cem passos. Sem cavalos e sem corpos.
+Fezes com fragmentos de osso e um botão de prata. | De {pack:predadores} que comeram um mensageiro. O alforje dele ficou no caminho.
+Galhos quebrados, sangue escuro e um rastro que sobe em vez de seguir. | O ferido está na copa, vivo e com medo de qualquer barulho.
+Marcas de muitas pernas finas contornando uma pedra lisa. | Uma {vermin:praga} mora debaixo dela. De dia não sai.
+Flores abertas em plena sombra, formando uma trilha. | Nascem por onde passou uma {magical:criatura mágica}, há menos de uma hora.
+Uma depressão do tamanho de um celeiro, com a relva ainda subindo. | A {threat:ameaça} da região se deitou aqui. Há escamas ou pelos presos nas raízes.
+Marcas de botas iguais às do grupo, indo na direção oposta. | São do próprio grupo. A trilha fez uma volta e ninguém percebeu.
+Cera de vela pingada em pedras, sempre do lado esquerdo do caminho. | Uma procissão noturna de {locals:gente da região}. Volta pelo mesmo caminho ao anoitecer.
+
+# jungle/encounter
+[[1d4+2]] {pack:vultos listrados} acompanham o grupo pelos dois lados da trilha, sem pressa. | Conduzem a presa até um barranco. Sair da trilha para o lado mais fechado estraga o plano.
+Uma {beast:fera} bate no peito e joga frutas maduras com ótima pontaria. | Está mostrando a árvore, não expulsando. Devolver uma fruta é cumprimento e abre passagem.
+[[1d4+2]] {raiders:caçadores de cabeças} cobrem o grupo de elogios ao formato do crânio. | Só levam cabeças de quem venceu alguém. Declarar-se covarde, em voz alta, os decepciona e encerra a conversa.
+{locals:Crianças} pintadas de azul imitam cada gesto do grupo, a dez passos. | Vigias da aldeia. Um gesto engraçado as faz rir, e a risada é o sinal de "deixem passar".
+Um explorador {undead:de chapéu e botas} pede notícias de uma rainha morta há cem anos. | Não sabe que morreu. Contar com jeito rende o mapa dele; contar mal, um grito que acorda a selva.
+Uma flor do tamanho de uma mesa vira para quem fala e repete com perfume. | É uma {magical:criatura} poliglota. Traduz qualquer língua por uma hora em troca de água limpa.
+Uma coluna de {vermin:formigas} corta a trilha, com a largura de uma estrada. | Leva quarenta minutos para passar. O que cair no meio vira osso em cinco.
+As copas se dobram sem vento, uma depois da outra, vindo para cá. | A {threat:ameaça} anda por cima. Ela cheira medo e fumaça; lama fria no corpo esconde os dois.
+Um {locals:barbeiro} atende em um tronco, com fila de três macacos. | Corta cabelo de graça e ouve tudo. Sabe onde a trilha foi remexida e por quem.
+Uma rede cai do alto e erra por um metro. Alguém pragueja lá em cima. | [[1d4+1]] {raiders:traficantes de bichos} novatos. As gaiolas atrás deles pertencem a uma aldeia furiosa.
+Uma {beast:serpente} da grossura de um tronco atravessa a trilha há dez minutos e ainda não acabou. | Está de barriga cheia. Pular por cima é fácil; pisar, um erro.
+Tambores. Um deles é tocado por um {undead:esqueleto} no alto de um templo coberto de raízes. | Marca as horas para um povo que se foi. Pedir uma pausa é ofensa; dançar, a maior das gentilezas.
+
+# jungle/hazard
+A trilha aberta ontem já se fechou. | Metade do avanço com facão. Os galhos cortados sangram um leite que coça por um dia.
+Cipós grossos pendem sobre o desfiladeiro, ótimos para atravessar. | Um em cada três é uma cobra. As cobras não balançam com o vento.
+Chove tanto que respirar pelo nariz não funciona. | Uma hora de paredão de água. A trilha vira córrego e leva o que estiver solto.
+O chão é um tapete de folhas, macio e um pouco inclinado. | Cobre a boca de um poço natural. A vara do primeiro da fila descobre a tempo.
+Frutas vermelhas, doces, ao alcance da mão. | Uma alimenta, duas adormecem, três matam. Os macacos param sempre na primeira.
+Um musgo prateado brilha nas pedras da travessia. | Escorrega como sabão. Meias por cima das botas transformam o difícil em fácil.
+A picada nem doeu, mas a perna ficou dormente. | Uma aranha de bolso. Imobilizado por três horas, a menos que se mastigue a casca amarga da árvore ao lado.
+Pólen dourado cai como neve em uma clareira silenciosa. | Alegria sem motivo, depois sono. Os que dormiram antes estão ali, cobertos de flores.
+Uma ponte viva, de raízes trançadas, range em tom de queixa. | Aguenta quem pisa leve. Ela se fecha em volta de quem corre.
+Tudo o que era couro amanheceu verde e mole. | Mofo rápido. Fumaça salva o equipamento; esperar até a noite, não.
+Um barranco de barro vermelho desce até o rio, liso e longo. | Um passo em falso leva todos os amarrados na mesma corda. Lá embaixo a água é funda e habitada.
+Espinhos do comprimento de um dedo, todos apontados para o mesmo lado. | Entrar é fácil, voltar rasga. Há armadura velha e vazia no centro.
+
+# jungle/find
+Uma pirâmide que, à primeira vista, era um morro. | A porta fica na metade da altura. Pegadas recentes entram e nenhuma sai, porque há outra porta.
+Uma cachoeira com uma cortina de água morna. | Atrás dela cabem dez pessoas secas. As paredes têm receitas pintadas, ainda boas.
+Casas nas árvores, ligadas por pontes, com a comida na mesa. | O povo desce para a colheita e volta em dois dias. Deixam a escada para baixo por hospitalidade.
+Um jogo de tabuleiro de pedra, com as peças do tamanho de barris. | Mover a peça errada solta um dardo. Vencer faz subir um pilar com um cocar de ouro.
+Uma árvore oca com mil cadernos secos dentro. | Diários de uma naturalista. Um deles descreve o ponto fraco de um bicho deste hex.
+Um balão rasgado, preso nas copas, com o cesto inteiro. | O pano rende barracas para vinte. No cesto há instrumentos e uma carta de amor.
+Ovos coloridos em um ninho baixo, do tamanho de melões. | São pedras polidas, oferendas a uma ave extinta. Uma delas está quente.
+Um poço quadrado, com degraus e água verde muito funda. | Lugar de pedidos. O fundo brilha de joias, e quem mergulha sai com um desejo de outra pessoa.
+Uma estrada de lajes brancas aparece por trezentos passos e some. | Continua por baixo da terra vegetal. Achada a direção, a viagem de hoje rende o dobro.
+Um viveiro de orquídeas com etiquetas em letra miúda. | Alguém as cultiva para venenos e para perfumes. As etiquetas não explicam qual é qual.
+Um espelho d'água cercado de cadeiras talhadas. | As aldeias se reúnem ali e ninguém pode ser atacado. A regra vale até para os bichos.
+Um relógio de bronze coberto de cipó, batendo a hora certa. | Dá corda em si mesmo com o calor. Na base, um compartimento abre só ao meio-dia.
+
+# jungle/track
+Galhos quebrados, todos na altura de três metros. | A {beast:fera} é alta, está com pressa e abriu uma trilha ótima.
+Bolinhas de resina mastigada, uma a cada curva. | Os {locals:moradores} marcam ninhos de vespa. Duas bolinhas juntas: fale baixo.
+Arranhões frescos em cinco troncos, cada um mais alto que o outro. | Disputa entre {pack:predadores}. O território muda de dono hoje à noite.
+Uma clareira pisada em círculos, com penas presas no chão. | Dança de uma {magical:criatura} que só aparece se ninguém bater palmas.
+Um facão cravado, com o cabo ainda úmido de suor. | {raiders:Mateiros} fugiram de repente. O motivo desceu pela árvore atrás do facão.
+Folhas grandes, recortadas em meias-luas perfeitas. | {vermin:Insetos} construindo. O ninho fica no fim da fila e guarda tudo que brilha.
+Um pé de bota na lama, com o pé dentro, bem velho. | O resto do {undead:morto} passa por aqui mancando, toda semana, atrás dele.
+Um corredor de palmeiras partidas ao meio, na mesma direção. | A {threat:ameaça} vai beber no rio. Volta pelo mesmo corredor antes de escurecer.
+Fumaça azul entre as copas, com cheiro de peixe. | Acampamento de pescadores. Assobiar antes de chegar é o mínimo de educação.
+Uma pena de cada cor, fincadas em arco. | Fronteira entre duas aldeias. Atravessar pelo centro mostra respeito; pelo lado, desafio.
+Macacos calados, todos olhando para o mesmo ponto do chão. | Um alçapão coberto de folhas. Já pegaram três amigos deles.
+Cascas de noz abertas com ferramenta, ainda brancas por dentro. | Alguém come andando e está a meia hora daqui, sozinho e sem medo.
+
+# plains/encounter
+[[2d4]] {pack:vultos baixos} correm em paralelo ao grupo, escondidos no capim alto. | Testam a reação. Fogo ou barulho de metal encerra o jogo; um animal de carga solto vira jantar.
+Uma {beast:fera} escava a terra com fúria e joga torrões para todos os lados. | Persegue uma presa na toca. Ignora o grupo se passarem contra o vento.
+[[1d4+3]] {raiders:cavaleiros} param no horizonte, observam e somem. | São batedores. Voltam em maior número ao pôr do sol, a não ser que o grupo pareça pobre ou perigoso.
+Uma família de {locals:pastores} pede ajuda para virar um rebanho assustado. | Trabalho médio. Em troca dão queijo, leite e o nome de quem anda roubando gado.
+Um {undead:lavrador morto} ara a mesma faixa de terra, sem arado nas mãos. | Se alguém terminar o sulco por ele, cai em paz. Embaixo do último metro há um pote com moedas.
+O vento desenha rostos no trigo, e uma {magical:voz} pergunta que ano é. | Perdeu a conta em alguma guerra. Se a resposta lhe agradar, abre um corredor no trigo até o outro lado do hex.
+Uma nuvem baixa e marrom avança contra o vento: é uma {vermin:praga de asas}. | Come couro, papel e grão. Lona e buracos no chão protegem; passa em dez minutos.
+Uma sombra enorme atravessa o campo, mas o céu está vazio quando alguém olha. | A {threat:ameaça} voa contra o sol. Hoje só escolhe a presa: o maior animal do grupo.
+Dois {locals:mensageiros} de senhores rivais dividem uma fogueira e um pão. | Trocam cartas falsas para adiar uma guerra. Imploram segredo.
+[[1d6+2]] {raiders:ladrões de cavalos} tentam vender ao grupo animais marcados. | O preço é ótimo. O dono verdadeiro reconhece a marca na próxima vila.
+Um casamento de {locals:camponeses} em pleno campo, com mesas, música e um lugar vazio. | O lugar é para o primeiro viajante que passar. Recusar traz azar, dizem. A comida é excelente.
+Uma {beast:fera de carga} anda sozinha, com sela, sangue no flanco e uma lança partida. | Deixa-se levar. Se a soltarem, volta para onde o dono caiu, a uma hora dali.
+
+# plains/hazard
+O capim passa da altura da cabeça e todos os lados ficam iguais. | Sem um ponto alto, o grupo perde o rumo. Subir nos ombros de alguém resolve; insistir custa duas horas.
+O horizonte ondula e o chão está quente demais. | Calor forte até o fim da tarde. Sem o dobro da água ou sombra improvisada, todos chegam exaustos.
+Fumaça em linha, de um lado ao outro do campo. | Queimada a favor do vento. Queimar uma faixa antes que ela chegue é médio e funciona; correr é difícil.
+Buracos de toca cobrem o terreno por centenas de passos. | A pé, basta cuidado. A cavalo e com pressa, dificuldade média para não quebrar a pata do animal.
+Uma nuvem em forma de bigorna engole o sol, e os animais de carga se deitam sozinhos. | Granizo do tamanho de punhos em poucos minutos. Carroça, escudos ou vala servem de abrigo.
+Uma cerca de estacas podres, com sinos presos por barbante. | Marca um antigo campo de batalha. Há lanças enterradas de ponta para cima; andar devagar evita todas.
+Um brejo raso se esconde sob o capim, e as rodas afundam. | A carroça só sai aliviada da carga. Médio para notar antes pela cor da relva.
+Os cabelos se arrepiam e as fivelas das mochilas começam a zunir. | Um raio vai cair aqui. Há segundos para largar o metal e se agachar em um lugar baixo.
+Um cheiro de podre sobe do único poço em horas de caminhada. | Há um animal morto dentro. Ferver ajuda pouco; filtrar com carvão resolve.
+Poeira fina levanta e cobre o sol. | Uma hora sem ver a dez passos. Quem não se amarra aos outros pode se separar.
+Plantas de folhas prateadas cortam como navalha a quem anda depressa. | Pernas protegidas passam sem problema. Animais se recusam a entrar.
+O chão treme de leve, e depois não tão de leve. | Um rebanho em disparada. Há um minuto para achar uma rocha ou abrir o rebanho com fogo e gritos.
+
+# plains/find
+Uma cadeira de espaldar alto, sozinha, virada para o poente. | Uma viúva espera ali todo fim de tarde. Ela viu quem passou nos últimos dez dias.
+Um círculo queimado no capim, com vidro no centro. | Um raio caiu duas vezes. O vidro ainda guarda calor e serve para acender fogo por um mês.
+Um moinho sem pás que continua girando por dentro. | Um riacho subterrâneo o move. A mó esconde um alçapão com farinha seca e uma cama.
+Uma estrada pavimentada começa no meio do pasto e termina cem passos depois. | Obra de um rei que morreu cedo. As lajes finais escondem o cofre dos pedreiros, que nunca foram pagos.
+Um campo de flores azuis que se viram para quem fala mais alto. | Inofensivas. Viram-se também para quem se esconde respirando forte.
+Um poço com degraus até a água, limpo e varrido. | Obra de peregrinos. Quem dorme ali não é atacado por animais.
+Um tabuleiro talhado em uma pedra baixa, com a partida no meio. | Quem fizer uma jogada encontra outra feita em resposta ao voltar. O adversário joga muito bem.
+Uma carroça de atores, tombada, cheia de fantasias quase novas. | Uniformes convincentes de guarda, clero e nobreza. Os atores foram contratados à força no caminho.
+Uma fileira de colmeias de barro pintadas, cada uma com um rosto diferente. | São retratos da família do apicultor. Mel de graça para quem contar às abelhas as novidades da estrada.
+Um túmulo recente com comida fresca, vinho e um cobertor dobrado. | O morto não morreu. Usa o túmulo como despensa e pede que não contem à esposa.
+Um celeiro de pedra com o telhado inteiro, sem casa por perto. | Abrigo ótimo. Riscos na viga contam os dias de alguém que ficou preso ali por fora.
+Uma pipa vermelha presa em um arbusto, com um bilhete na rabiola. | Código simples: quantos guardas, que dia, que portão. Alguém planeja uma fuga.
+
+# plains/track
+O capim está deitado em uma faixa larga, todo para o mesmo lado. | Passaram umas trezentas pessoas com carroças, há dois dias, fugindo de algo.
+Marcas de cascos sem ferradura em volta de uma fogueira apagada com terra. | {raiders:Cavaleiros} que não querem ser seguidos. Deixaram cair um apito de osso.
+Um sulco reto, como se arrastassem algo pesado, com dedos marcados na terra. | O {undead:morto} arrasta o próprio caixão. Vai na direção do cemitério mais próximo.
+Montes de terra fresca surgem de dez em dez passos. | Uma {vermin:praga} cava embaixo. O próximo monte aparece perto de quem pisa forte.
+Uma carcaça de boi comida só de um lado, e o capim intacto em volta. | {pack:Predadores} foram interrompidos no meio da refeição. O que os assustou deixou pegadas maiores.
+Pegadas de criança ao lado de pegadas de uma {beast:fera}, passo a passo. | Andam juntas por vontade própria. Terminam em um riacho, com duas margens de brincadeira.
+Uma trilha de grãos de trigo caídos de um saco furado. | Leva ao esconderijo de {locals:camponeses} que sonegam a colheita.
+Três cortes paralelos no chão, longos como um barco. | Garras da {threat:ameaça}, que tentou pousar e desistiu. Há sangue: está ferida.
+Orvalho em todo o campo, menos em uma linha estreita e sinuosa. | Algo {magical:invisível} passou há pouco e ainda está no fim da linha.
+Pedaços de pano amarrados no capim, a intervalos regulares. | Um agrimensor mede terras que têm dono. Os {locals:moradores} ainda não sabem.
+Pegadas que param de repente no meio do nada. | A pessoa voltou pisando nas próprias marcas e saltou para a pedra à esquerda.
+Carvão, espinhas de peixe e a marca de seis camas. | Acampamento de ontem. Seis dormiram, mas só cinco saíram andando.
+
+# hills/encounter
+[[1d4+1]] {pack:predadores} aparecem no topo da colina, contra a luz, e uivam um de cada vez. | Chamam o resto. Em meia hora serão o dobro. Sair do vale onde estão os filhotes encerra a caçada.
+Uma {beast:fera de chifres} bate a cabeça em uma rocha sem parar. | Está com uma flecha presa atrás da orelha. Quem a tirar ganha passagem livre nas colinas.
+[[1d4+2]] {raiders:cobradores} montaram uma cancela no passo estreito e exigem taxa "da ponte". | Não há ponte. Têm medo do chefe, que dorme bêbado na barraca.
+Um {locals:pastor} grita insultos para a colina vizinha, e a colina responde. | Dois irmãos brigados há vinte anos. Cada um sabe metade do caminho até uma mina.
+Uma fila de {undead:soldados mortos} sobe a encosta, planta uma bandeira e desce de novo. | Repetem a última ordem. Trocar a bandeira por uma branca acaba com a batalha.
+Uma {magical:criatura pequena} vende pedras comuns a preços absurdos. | Uma delas é o coração da colina e bate de leve. A criatura não sabe qual.
+Pedrinhas rolam da encosta. Atrás delas vem uma {vermin:praga} que saiu de uma fenda. | Fogem de água que invadiu a toca. Subir em uma rocha alta basta.
+O gado está todo de joelhos, virado para a mesma colina. | A {threat:ameaça} acordou lá dentro. Sai à noite; dá tempo de avisar a vila mais próxima.
+[[1d3+2]] {locals:mineiros} sentados na entrada de um túnel se recusam a voltar ao trabalho. | Ouviram batidas do outro lado da rocha. São três colegas soterrados e vivos.
+Um {raiders:bando} negocia a devolução de um refém que claramente não quer voltar. | O refém é filho de um nobre e fugiu para entrar no bando. Lidera melhor que o chefe.
+Uma {beast:fera alada} faz ninho sobre a trilha e derruba pedras em quem se aproxima. | Os ovos racham hoje. Esperar algumas horas ou subir pelo outro lado evita a briga.
+Um velho {locals:guardião} acende uma fogueira de sinal e pede ajuda com a lenha. | Avisa a colina seguinte de que o caminho está livre. Se não acender, a tropa vem armada.
+
+# hills/hazard
+Pedras soltas cobrem a descida inteira. | Descer em zigue-zague é fácil e lento. Em linha reta, médio, e uma queda arrasta quem está à frente.
+Uma fenda corta o caminho, com três passos de largura e fundo que não se vê. | Pular é médio sem carga e difícil com ela. A meia hora dali há um tronco atravessado.
+A neblina desce pelo vale como leite e enche tudo. | Dura até o meio-dia. Andar às cegas leva à beira de um barranco; vozes ecoam do lado errado.
+O capim esconde bocas de minas antigas. | Quinze metros de queda até a água. Sondar o chão é fácil para quem desconfia do terreno.
+Vento forte na crista, com rajadas que empurram para o lado. | Médio para manter o equilíbrio. Agachar durante as rajadas torna a travessia segura.
+A encosta está encharcada e desliza um palmo por vez. | O próximo peso derruba tudo. Passar um por um, longe dos outros, é o jeito.
+Cabras olham o grupo do alto e, atrás delas, uma parede de pedra range. | Vai desmoronar com barulho. Passar em silêncio é fácil; os cascos dos cavalos são o problema.
+A trilha se divide em cinco, todas igualmente batidas. | Caminhos de ovelhas. Só o segundo sai do hex; os outros voltam ao mesmo bebedouro.
+Um ar pesado e sem cheiro enche a depressão onde a relva é amarela. | Gás do solo. Tochas se apagam primeiro, pessoas depois. Subir alguns metros já basta.
+Espinheiros crescem tão juntos que formam um muro. | Há um túnel baixo feito por animais. Quem engatinha passa; armadura pesada fica presa.
+O sol some atrás da colina horas antes do esperado. | O vale escurece cedo e esfria rápido. Quem não montar abrigo agora faz isso no escuro.
+Um muro de pedra seca está inclinado sobre a trilha, segurando a terra de cima. | Tirar uma pedra derruba o resto. Médio para escorar, fácil para dar a volta.
+
+# hills/find
+Um banco de pedra na crista, com o nome de duas pessoas e uma data futura. | A data é daqui a [[2d6]] dias. Os dois nomes existem e ainda não se conhecem.
+Um chalé redondo com o telhado coberto de relva, invisível a cinquenta passos. | Vazio no inverno. Há lã, um caldeirão e queijo curando no porão.
+Uma pedra equilibrada em outra, que balança com um dedo e nunca cai. | Se cair, a vila abaixo entende como aviso e foge em uma hora.
+Uma entrada de túmulo com a porta rolada para fora. | Saquearam há anos, mas não viram a segunda câmara. Dificuldade média para notar o eco.
+Dezesseis montes pequenos, em linha, cobertos de violetas. | Cães de pastoreio. Quem deixar um osso é seguido por um cão manso até o fim do dia.
+Uma nascente quente, com vapor e pedras lisas para sentar. | Um banho cura dores e tira o frio. Gente e bicho respeitam a trégua do lugar.
+Um telescópio de latão em um tripé, apontado para a estrada. | De um vigia que foi buscar água. Mostra quem vem atrás do grupo.
+Um campo arado com linhas em forma de labirinto. | Andar da borda até o centro sem cruzar linha faz lembrar algo esquecido há anos.
+Uma trombeta de chifre pendurada em um poste, com a placa "só em caso de lobo". | Três toques trazem oito pastores armados em meia hora. Um alarme falso custa caro.
+Uma mina de sal fechada com tábuas novas. | Ainda rende. O dono fechou porque as paredes começaram a mostrar pegadas pelo lado de dentro.
+Um espantalho de armadura completa, bem lubrificada. | A armadura é boa e serve em alguém do grupo. Quem a leva encontra corvos em toda parada.
+Uma pilha de cartas presas sob uma pedra chata, todas sem selo. | Correio da região: cada viajante leva as do seu rumo. Uma delas é para o próximo destino do grupo.
+
+# hills/track
+Lã presa em espinhos, formando uma linha que sobe a encosta. | Um rebanho foi levado à noite por {raiders:ladrões}. Estão em uma caverna perto da crista.
+Marcas de mãos em barro seco, na parede de pedra, cada vez mais altas. | Alguém escalou fugindo de {pack:predadores}. Está lá em cima há um dia, com sede.
+Um rastro de moedas de cobre, uma a cada curva. | Isca de {raiders:assaltantes}. A última moeda é de prata e fica no meio da emboscada.
+Pedras viradas, todas com o lado úmido para cima. | Uma {beast:fera} procura larvas. Está com fome e a duas curvas daqui.
+Pegadas de metal, fundas e iguais, sem dedos nem salto. | De um {undead:guarda morto} em ronda. Passa por aqui a cada seis horas, sem falta.
+Pó branco em uma fenda e o som de milhares de patas. | {vermin:Praga} em migração. Não dá para dormir a menos de cem passos.
+Um círculo de cogumelos com uma falha recente, do tamanho de um pé. | Alguém entrou e não saiu. Uma {magical:criatura mágica} tem um novo convidado.
+Ossos de vaca caídos do alto, quebrados com o impacto. | A {threat:ameaça} come voando. O poleiro fica na colina mais escura.
+Cinzas quentes e cascas de ovo pintadas. | {locals:Moradores} celebraram algo ontem à noite. Vão repetir hoje e aceitam visitas.
+Marcas de esqui ou trenó sem neve nenhuma. | Contrabandistas arrastam carga em tábuas ensebadas. A trilha evita todas as patrulhas.
+Uma trilha de sangue que sobe a colina, e outra, mais fraca, que desce. | O caçador e a caça se feriram. Os dois ainda estão vivos, um de cada lado.
+Setas riscadas em rochas, algumas apagadas e refeitas ao contrário. | Dois grupos disputam o mesmo achado. As setas mais novas mentem.
+
+# mountain/encounter
+[[1d4+1]] {pack:caçadores da neve} cavam em volta de uma pessoa soterrada até o pescoço. | Querem comê-la, mas chegaram primeiro e estão ajudando sem querer. Ela conhece um passo secreto.
+Uma {beast:fera} imensa ocupa a única gruta seca, com a tempestade chegando. | Tolera companhia que entre devagar e traga comida. Fogo alto a deixa nervosa.
+[[1d4+2]] {raiders:salteadores} soltam uma corda do alto e oferecem ajuda para subir. | Cortam a corda no meio se o grupo parecer rico. A bagagem dos outros está lá embaixo.
+Um {locals:monge} conta os passos em voz alta e não pode parar para conversar. | Fez voto de contar até o cume. Quem contar por ele alguns minutos ouve um bom conselho.
+Uma {undead:escaladora congelada} ainda procura o próximo apoio na parede de gelo. | O corpo tem uma corda excelente. Levá-lo para baixo é o que ela tenta fazer há anos.
+O eco responde coisas diferentes do que foi dito. | Uma {magical:criatura} mora no paredão. Responde a três perguntas, mas repete para todos o que ouvir.
+O gelo sob os pés é transparente, e embaixo dele uma {vermin:massa escura} se mexe. | Seguem o calor. Andar espalhado e sem parar evita que rompam a superfície.
+O pico à frente abre um olho. | A {threat:ameaça} está enrolada nele, coberta de neve. Avalia se o grupo vale o esforço. Presentes ajudam.
+Dois {locals:guias} recusam o mesmo trabalho e disputam quem recusa melhor. | O contratante quer cruzar o passo hoje. Os dois sabem que vai nevar. Um terceiro guia já aceitou.
+Um {raiders:bando} faminto tenta cozinhar um cinto. | Estão presos há cinco dias. Trocam armas por comida e, bem tratados, viram aliados.
+Uma {beast:ave gigante} pousa na trilha com um baú nas garras e não sabe o que fazer com ele. | Quer algo mais brilhante. O baú é de um coletor de impostos.
+Uma procissão de {locals:montanheses} carrega um caixão morro acima, cantando alegre. | O morto pediu festa. Quem ajuda a carregar tem hospedagem em qualquer casa da montanha.
+
+# mountain/hazard
+A neve acima da trilha tem uma rachadura comprida e azul. | Avalanche pronta. Passar em silêncio e um por vez é médio; gritar decide a questão.
+A trilha some, e restam pinos de ferro enferrujados na rocha. | Um em cada seis está solto. Com corda entre todos, uma queda vira só susto.
+O ar rareia e a cabeça lateja. | Mal da altitude. Descer um pouco e beber água cura. Insistir cobra o preço de noite.
+Uma ponte de corda com tábuas faltando balança sobre o vazio. | Aguenta gente, não cavalos. Verificar os nós antes é fácil e evita o pior.
+O gelo do lago canta com estalos longos. | Aguenta quem anda espalhado. Fogueira ou carroça em cima dele acaba mal.
+Uma nevasca apaga as próprias pegadas em segundos. | Sem corda, alguém se separa. Cavar abrigo na neve é médio e salva a noite.
+Rochas do tamanho de cabeças caem de tempos em tempos no mesmo trecho. | Cabras lá em cima. Vinte passos correndo entre uma queda e outra: fácil para quem observar antes.
+O caminho passa por trás de uma cachoeira meio congelada. | Pingentes de gelo pendem como lanças. Barulho os derruba. Quem se molha precisa de fogo em uma hora.
+Um degrau alto demais, liso e sem apoio. | Um carrega o outro e puxa com corda. Sozinho é difícil. A armadura pesada sobe por último.
+O vento assobia por uma garganta estreita e rouba o calor do corpo. | São dez minutos. Agasalho seco resolve; roupa molhada congela no corpo.
+Fendas cobertas de neve cortam a geleira. | Sondar com um cajado acha quase todas. Quem cai fica entalado a três metros, vivo e furioso.
+Vapor quente sai das pedras e o chão está morno. | Bom para se aquecer, ruim para dormir: à noite a água ferve e jorra.
+
+# mountain/find
+Um abrigo de pedra com lenha, pederneira e um livro de visitas. | Cada hóspede escreve algo útil. A última página avisa sobre o passo ao norte.
+Um sino enorme caído de lado, meio enterrado na neve. | Tocado, ouve-se em todos os vales. Dois deles ainda lembram o que o sino pede: ajuda.
+Uma escada talhada na rocha sobe e para no meio do nada. | Os últimos degraus são invisíveis. No alto há um nicho com um ovo de pedra morno.
+Um jardim de flores brancas em uma dobra sem vento. | Um chá delas alivia febre e altitude. Colher todas mata o jardim, e a montanha não esquece.
+Botas novas, lado a lado, na beira do precipício. | Não é o que parece: o dono voa e volta ao entardecer. Fica bravo se mexerem nelas.
+Uma forja a céu aberto, com a bigorna rachada e o carvão seco. | Metal trabalhado aqui não enferruja. Só funciona com vento do norte.
+Um esqueleto de criatura enorme forma um túnel de costelas. | Ótimo abrigo. Um dente vale muito, mas pesa como uma pessoa.
+Um espelho de gelo na parede mostra o grupo alguns passos adiante. | Mostra o que vão fazer daqui a um minuto. Agir diferente quebra o gelo.
+Um cofre de ferro preso com correntes, fechado, sem fechadura visível. | Abre por baixo. Contém contratos de compra desta montanha, com três donos diferentes.
+Roupas congeladas em um varal, duras como tábuas. | De uma casa que a avalanche levou. A porta do porão fica embaixo da neve, e há conservas.
+Uma águia de bronze aponta uma direção e gira devagar com o vento. | Não é o vento. Aponta para a pessoa viva mais próxima, fora o grupo.
+Uma caverna com pinturas de gente fugindo de uma sombra e, depois, voltando. | O último desenho mostra como: carregam espelhos. Serve contra a {threat:ameaça} local.
+
+# mountain/track
+Degraus cortados no gelo, frescos, com respingos de sopa. | {locals:Moradores} subiram hoje cedo com comida. Alguém lá em cima depende deles.
+Pegadas enormes descalças, e a neve em volta derretida. | De uma {beast:fera} de sangue quente. Quem segue as pegadas passa menos frio.
+Um machado de gelo cravado, com uma luva congelada segurando o cabo. | O resto do {undead:dono} caiu e anda no vale procurando a mão.
+Neve pisada em círculos por muitas patas, com um centro limpo. | {pack:Predadores} dormiram ali em roda. No centro ficou algo que eles protegem.
+Uma corda amarrada que desce para uma fenda. | Está esticada: tem peso na ponta. {raiders:Contrabandistas} guardam mercadoria assim.
+Marcas de arraste que terminam em uma parede lisa. | Uma {magical:porta} abre ao amanhecer. Há arranhões de unha do lado de cá.
+Pó de rocha recém-moída sai de furos do tamanho de moedas. | Uma {vermin:praga} come pedra. Não encoste a carga na parede.
+Um vale inteiro sem neve, em pleno frio. | A {threat:ameaça} dormiu aqui ontem. A rocha ainda está quente.
+Bandeirinhas coloridas, rasgadas, indicando uma rota alta. | Caminho de {locals:peregrinos}. Mais longo, porém livre de avalanches.
+Sangue em gotas redondas, cada uma congelada antes de tocar o chão. | Caiu de muito alto, há pouco. Algo ferido voa em círculos acima das nuvens.
+Marcas de rodas onde nenhuma carroça passaria. | Desmontaram a carroça e a subiram em partes. Quem faz isso esconde a carga, não a viagem.
+Pegadas que entram na nuvem e voltam com passos muito mais curtos. | Quem voltou é outra pessoa usando as mesmas botas.
+
+# swamp/encounter
+[[1d4+2]] {pack:focinhos} aparecem na superfície da água, olham e afundam sem barulho. | Atacam o último da fila. Bater na água com varas os mantém longe.
+Uma {beast:fera} atolada até o pescoço para de lutar quando vê o grupo. | Tirá-la é médio com corda e tábuas. Ela se lembra de rostos.
+[[1d4+1]] {raiders:barqueiros} cobram caro para atravessar um canal que dá para passar a pé. | Dá pé só onde eles sabem. Se o grupo recusar, seguem de longe esperando um afogado para saquear.
+Uma {locals:curandeira} vende remédio e doença em frascos iguais. | Ela sabe qual é qual e diz a verdade a quem perguntar com educação.
+Mãos {undead:mortas} saem da lama e devolvem objetos perdidos: um anel, um cachimbo, uma faca. | Querem de volta algo que está com alguém do grupo, comprado em uma feira.
+Uma luz verde convida a sair da trilha. A segunda luz faz sinal de que não. | Duas {magical:criaturas} rivais. A segunda diz a verdade, mas tem um péssimo senso de humor.
+Pontos escuros sobem pelas botas de todos ao mesmo tempo: {vermin:sanguessugas} do tamanho de dedos. | Uma chama perto da pele faz com que soltem. Arrancar à força deixa feridas que infeccionam.
+Os sapos param de cantar, um setor do pântano por vez, cada vez mais perto. | A {threat:ameaça} nada sob a lama. Terra firme e silêncio completo a fazem perder o rumo.
+Crianças {locals:do pântano}, em pernas de pau, desafiam o grupo para uma corrida. | Conhecem cada palmo. Quem corre bem ganha um par e atravessa o hex na metade do tempo.
+Um {raiders:cobrador de dívidas} afundado até a cintura mantém a pose e ameaça todos. | Afunda um palmo a cada dez minutos. Tem uma lista de devedores com um nome conhecido.
+Uma {beast:mãe} carrega filhotes nas costas e bloqueia a passarela. | Espera o último, que ficou preso entre duas tábuas. Ajudar abre o caminho.
+Um barco sem remador desliza contra a corrente com três {undead:passageiros} sentados. | Há um lugar vazio. O barco leva quem se senta ao destino certo, e cobra uma lembrança.
+
+# swamp/hazard
+Cada passo faz tremer a relva a dez metros de distância. | O chão é uma ilha de turfa solta. Ela suporta o grupo em fila; uma roda de conversa a faz virar.
+Bolhas estouram com cheiro de ovo podre. | Gás que pega fogo. Apagar as tochas é simples; se alguém esquecer, todos perdem as sobrancelhas.
+A lama segura a bota e não devolve. | Puxar afunda mais. Deitar e nadar devagar é médio. A bota fica.
+Um zumbido grave sai dos juncos, e a primeira picada já incha como um ovo. | Vespas-d'água defendem o ninho. Afundar até o pescoço por um minuto faz com que percam o alvo.
+A passarela de tábuas termina de repente, serrada. | Alguém não quer visitas. Seis metros até a próxima parte, em água funda até o peito.
+A água parece rasa, com uma vara enfiada marcando a altura. | A vara está quebrada embaixo. Quem confia nela cai em um poço de quatro metros.
+Neblina quente mistura céu e água. | O sol some. Sem bússola ou guia, dificuldade média para não andar em círculos até a noite.
+Troncos boiando mudam de lugar cada vez que o grupo desvia o olhar. | Uma corrente circular os empurra. Pisar em um deles vira banho; contar o intervalo mostra a hora de passar.
+A chuva faz a água subir um palmo por hora. | O ponto seco mais alto comporta metade do grupo. Uma árvore grande comporta o resto.
+Plantas de borda vermelha, do tamanho de barris, cheiram a carne assada. | Fecham em quem encosta. Difícil abrir por dentro, fácil por fora com uma alavanca.
+O caminho passa por cima de um ninho de ovos moles e transparentes. | Pisar em um chama a mãe. Atravessar devagar é fácil; correndo, médio.
+A água muda de cor, de marrom para preta, em uma linha nítida. | Desse ponto em diante ela queima a pele. Dá para contornar em duas horas.
+
+# swamp/find
+Uma casa sobre estacas com a mesa posta para o número exato de pessoas do grupo. | A dona sonhou com a visita. A comida é boa e o preço é contar uma história verdadeira.
+Um barco virado, em perfeito estado, com dois remos amarrados. | Quem o deixou volta em três dias. Usar poupa meio dia de viagem.
+Uma torre afundada, com só a janela mais alta fora da água. | O último andar está seco. Os de baixo guardam uma biblioteca encerada, difícil de alcançar.
+Lótus brancos que se abrem quando alguém mente. | Funcionam só aqui. Colhidos, murcham em uma hora.
+Um altar de cascos de tartaruga com oferendas de vidro colorido. | Dos moradores. Uma oferenda nova garante aviso, por assobio, quando houver perigo no hex.
+Um navio inteiro, mastro e tudo, a três dias do mar. | O pântano já foi porto. No porão há ânforas de óleo que ainda queima.
+Uma ilhota seca com lenha empilhada e uma cruz. | Melhor lugar para dormir no hex. O enterrado gosta de companhia e afasta os outros mortos.
+Um pote selado com cera boiando entre as raízes. | Mapa de canais navegáveis, feito por um contrabandista que se aposentou de repente.
+Uma corda desce para dentro da lama, bem esticada. | Preso na ponta há um sino. Quem puxa com força ouve outro sino responder, longe.
+Casulos do tamanho de gente pendem de uma árvore, todos abertos. | Vazios, forrados de seda valiosa. O que saiu deles já foi embora, para o norte.
+Uma placa de madeira: "ÁGUA BOA", e outra atrás: "NÃO MAIS". | A segunda é mentira, de quem quer a fonte só para si. A água é ótima.
+Um jardim de ervas em canteiros flutuantes, bem cuidado. | Cura de febre, mordida e lama podre. Deixar moedas no pote é o costume.
+
+# swamp/track
+Uma trilha de varas finas, cada uma com um nó diferente. | Escrita dos {locals:moradores}: seguro, fundo, cobra, seguro. Quem decifra viaja sem perigos hoje.
+A lama guarda a forma de um corpo que se deitou, levantou e saiu andando. | Um {undead:morto} acordado há dois dias. Vai para casa.
+Ovos quebrados e um rastro largo e liso até a água. | Uma {beast:fera} perdeu o ninho e procura o culpado. Sente cheiro de casca nas botas.
+Garrafas vazias amarradas em galhos, tilintando. | Alarme de {raiders:contrabandistas}. O silêncio de uma garrafa quebrada também avisa.
+Pele inteira de réptil, trocada há pouco, com nove passos. | O dono cresceu. Está perto, cego por algumas horas e irritado.
+Água parada com uma faixa limpa, onde a vegetação foi comida. | {vermin:Praga} se movendo em linha. Vai cruzar a trilha ao anoitecer.
+Pegadas secas e perfeitas sobre a água. | Uma {magical:criatura} passou andando na superfície. As pegadas aguentam uma pessoa até sumirem.
+Árvores tombadas em círculo, todas para fora. | A {threat:ameaça} emergiu aqui. O buraco ainda está enchendo.
+Marcas de muitas patas em volta de uma árvore, com cascas arrancadas até dois metros. | {pack:Predadores} cercaram alguém. Ele escapou para a árvore vizinha e deixou a mochila.
+Uma fila de velas apagadas, coladas em cascos de tartarugas vivas. | Ritual de ontem. As tartarugas voltam devagar ao altar; segui-las leva até lá.
+Uma mancha brilhante de óleo desce o canal, dividida em duas por uma estaca. | Alguém despeja restos rio acima. Seguir a mancha leva a uma oficina escondida.
+Marcas de vara de barco no fundo, sempre na mesma curva. | Os barqueiros descem algo ali. Um baú está preso a dois metros de fundura.
+
+# desert/encounter
+[[1d4+2]] {pack:vultos magros} trotam no topo da duna, sempre na mesma distância. | Esperam o primeiro que tropeçar. Um cantil derramado na areia os distrai por uma hora.
+Uma {beast:fera} dorme enterrada, com só as narinas de fora. | Acorda com passos ritmados. Andar sem compasso, um de cada vez, é fácil e ela nem se mexe.
+[[1d4+2]] {raiders:cavaleiros de rosto coberto} oferecem escolta até um poço que o grupo não pediu para conhecer. | O poço é deles e o preço dobra na chegada. Quem recusa com cortesia ganha um dia de vantagem.
+Uma família de {locals:nômades} desmonta as tendas às pressas e não diz por quê. | Viram o horizonte ficar marrom. Quem ajuda a carregar os camelos ganha lugar no abrigo.
+Uma caravana de {undead:mortos ressecados} caminha em fila, cada um com a mão no ombro do seguinte. | Procuram o oásis do próprio mapa, que secou. Apontar qualquer direção com firmeza os faz seguir.
+Um redemoinho pequeno segue o grupo como um cachorro curioso. | É uma {magical:criatura} jovem e entediada. Troca vento a favor por uma história com final surpreendente.
+A areia chia, e uma mancha escura avança contra o vento. | {vermin:Insetos} fugindo do calor. Passam por cima de tudo em dez minutos e comem o que for de couro.
+Três dunas se movem. As outras, não. | A {threat:ameaça} nada por baixo e se guia por vibração. Rocha firme fica a uma corrida média daqui.
+Uma {locals:vendedora de água} arma a banca no meio do nada, com guarda-sol e tabela de preços. | A água é boa e a tabela é honesta. De graça, ela conta quem passou hoje.
+[[1d4+1]] {raiders:saqueadores de tumbas} discutem ao lado de um buraco com uma corda esticada. | O quinto está lá embaixo e parou de responder. Pagam por quem desça no lugar deles.
+Uma {beast:fera} lambe uma pedra branca e não quer companhia. | É sal. Raspar um pedaço e jogar longe resolve; ela prefere comer sem plateia.
+Um soldado {undead:sem rosto} guarda um portão sem muralha e pede a senha. | Dar a volta o ofende e ele ataca. A senha está gravada na sola das sandálias dele.
+
+# desert/hazard
+O horizonte some atrás de uma parede marrom que cresce sem ruído. | Tempestade de areia em quinze minutos. Uma lona e uma duna do lado certo bastam; na areia aberta, ela arranca a pele.
+A areia cede em funil, devagar, com o centro mais escuro. | Puxa meio metro por minuto. Rolar de lado é fácil; correr para cima piora.
+Um lago brilhante, com palmeiras de cabeça para baixo. | Miragem. Quem a segue perde duas horas e metade da água.
+O metal queima através da roupa. | De armadura, a cada hora, dificuldade média para não desabar. Um pano claro por cima resolve.
+Uma crosta de sal estala como casquinha de ovo sob os pés. | Embaixo há lama salgada até a cintura. As partes foscas aguentam; as brilhantes, não.
+As pedras ao redor estalam ao escurecer, uma após a outra. | A temperatura despenca e racha rocha. Sem fogo ou companhia no cobertor, ninguém descansa.
+Um poço com água limpa e nenhuma pegada em volta. | Nem os bichos bebem. Tem gosto de moeda e derruba por um dia inteiro. Ferver não adianta.
+Colunas finas de rocha sustentam uma laje enorme, justo onde há sombra. | O vento comeu a base. Conversar é seguro; martelar uma estaca de barraca, não.
+Vidro. A areia derreteu aqui, em lâminas que saem do chão. | Um raio antigo ou coisa pior. Corta bota comum em meia hora e reflete a luz a quilômetros.
+O leito seco é o melhor caminho: plano, largo, na sombra. | Choveu longe. A água chega com meia hora de aviso, em forma de vento úmido.
+Cada duna canta uma nota grave quando alguém desce por ela. | O som derruba a crista da duna vizinha. Descer um por vez é fácil; todos juntos, médio.
+Um campo de esferas de espinho rola sem vento. | Grudam em tudo e pesam. Um cajado as desvia; fogo as espalha acesas.
+
+# desert/find
+Uma porta de bronze de pé na areia, sem casa. | O batente segue para baixo. São onze degraus livres e o resto entupido, um dia de trabalho com pás.
+Um poço com balde novo e corda velha. | Alguém cuida dele toda lua cheia. Deixar algo útil ao lado é o costume, e a falta é notada.
+Ossos de um animal do tamanho de uma igreja, com tendas dentro. | Mercado de passagem, vazio hoje. Sob a costela mais curta há um depósito de lenha.
+Um jarro lacrado, enterrado até o gargalo, com uma palavra riscada: "depois". | Contém chuva. Quebrado, faz chover por uma hora em um círculo de cem metros.
+Um oásis do tamanho de um quarto, com uma figueira e sete frutos. | A água volta devagar: dá para quatro pessoas por dia. Os frutos valem uma refeição cada.
+O alto de uma estátua, do nariz para cima, serve de marco para viajantes. | Os olhos apontam para o poço mais próximo. Alguém virou a cabeça há pouco tempo.
+Uma caixa de vidro com um relógio de sol que marca a hora errada. | Marca a hora da cidade enterrada logo abaixo. Ao meio-dia dela, uma fresta se abre.
+Flores azuis abertas em uma única noite, até onde a vista alcança. | Duram um dia. O perfume sara queimadura e atrai todo bicho com asas.
+Uma carroça de vela, inteira, tombada em uma encosta. | Com vento, cobre em uma hora o que se anda em quatro. O freio é uma âncora.
+Paredes cobertas de mãos pintadas, uma delas com seis dedos. | Registro de caçadas. A última cena mostra a vala por onde se sai do hex sem subir duna.
+Um acampamento perfeito, com o chá ainda quente e ninguém. | Os donos se esconderam do grupo. Servir uma xícara e esperar os traz de volta em minutos.
+Um círculo de espelhos de cobre voltados para o céu. | Sinalizador antigo. Limpo e apontado, chama a atenção de qualquer torre a dois hexes.
+
+# desert/track
+Uma linha reta de pegadas que começa do nada, no meio de uma duna. | O vento apagou o começo. Quem as fez carregava peso e estava com pressa, há menos de uma hora.
+Cascas de tâmara a cada cem passos, sempre à esquerda. | Marcação de {locals:nômades}. À direita da linha, a areia não aguenta peso.
+Sulcos paralelos que ondulam e somem na base de uma rocha. | Uma {beast:fera} se arrasta de lado para não se queimar. Está à sombra, do outro lado.
+Um círculo de areia mais escura, e moscas. | Sangue enterrado às pressas por {raiders:saqueadores}. A um palmo de fundura há um cinto com brasão.
+Pegadas de sandália que não afundam a areia. | Um {undead:morto} leve como palha. Volta todas as noites ao mesmo muro.
+Montinhos de areia em fila, cada um com um furo. | {vermin:Praga} de baixo para cima. Saem no frio da noite, atraídas por lã.
+Uma faixa de areia virou espelho, com três dedos desenhados na borda. | A mão de uma {magical:criatura} de fogo. O caminho dela evita água e aponta para uma ruína.
+Marcas de patas em volta de um cacto rasgado ao meio. | {pack:Predadores} beberam dele. Estão fortes e a favor do vento.
+Uma vala nova, com três metros de fundo, atravessa cinco dunas. | A {threat:ameaça} passou ontem. O fundo da vala é firme e poupa duas horas, com o risco óbvio.
+Roupas dobradas com cuidado, uma peça a cada vinte passos. | Delírio do sol. O dono está perto, vivo, conversando com uma pedra.
+Uma garrafa meio enterrada, com o gargalo sempre para o norte. | Há outras. Alguém ensinou o caminho a quem viria depois e parou de repente na nona.
+Fumaça fina, em três sopros, longe. | Pergunta em código: "amigos?". Responder com três sopros traz visita; com dois, afasta.
+
+# desert/weather
+Calor honesto, com brisa. | Viagem normal, com o dobro de água.
+Sol a pino, ar que treme. | Metade do avanço, ou viagem só de noite. Miragens dos dois lados.
+Noite de gelo depois de um dia de forno. | Viagem normal. Sem fogo, ninguém acorda descansado.
+Vento quente que não para. | Viagem normal, com garganta seca e humor pior. Rastros somem em minutos.
+Poeira fina suspensa, sol vermelho. | Visibilidade curta. Tosse denuncia qualquer emboscada, inclusive a do grupo.
+Tempestade de areia por [[1d4+1]] horas. | Sem viagem. Depois dela, as dunas mudaram de lugar e algo ficou descoberto.
+Nuvens altas que prometem e não cumprem. | Viagem normal e rara sombra. Os bichos também aproveitam para andar.
+Chuva. De verdade. | Uma hora só. Leitos secos viram rios e à noite tudo floresce.
+Redemoinhos passeiam pela planície. | Viagem normal. Os pequenos derrubam barraca; os grandes levantam uma mula.
+Ar tão limpo que as montanhas parecem perto. | Engana: tudo está três vezes mais longe. Sinais de fumaça são vistos a dois hexes.
+Tempestade seca, raio sem chuva. | Viajar no alto das dunas é pedir para ser escolhido. O chão fica com espadas de vidro.
+Manhã com orvalho, inesperada. | Panos estendidos rendem meio cantil por pessoa. O resto do dia é comum.
+
+# wasteland/encounter
+[[1d4+2]] {pack:cães sem dono} de coleiras velhas cercam o grupo e, sem combinar, sentam. | Já foram treinados. Uma ordem firme funciona uma vez; comida, várias.
+Uma {beast:fera} com duas cabeças discute consigo mesma qual lado comer primeiro. | A da direita é covarde. Convencê-la leva a outra embora junto.
+[[1d4+3]] {raiders:sucateiros} em um carro sem cavalos, empurrado pelos mais novos. | Tomam só metal. Quem oferece conserto para o eixo passa livre e ganha carona.
+Um {locals:plantador} rega uma muda no meio da terra rachada e protege-a com o corpo. | É a primeira em trinta anos. Pede sombra, água ou alguém que fique de guarda até a noite.
+Dois exércitos {undead:em farrapos} se enfrentam todas as tardes, no mesmo lugar, pela mesma colina. | Param se alguém ficar no alto e declarar empate, com a bandeira dos dois lados.
+Uma sombra sem dono pergunta se alguém perdeu a sua. | {magical:Criatura} solitária, resto de um feitiço. Cola em quem aceitar e avisa de perigo por um dia.
+O chão estala: {vermin:besouros} de casca metálica devoram uma carroça inteira. | Comem ferro, não gente. A espada mais próxima não sabe disso e treme.
+Uma torre ao longe anda dois passos e para. | {threat:Ameaça} de guerra antiga, ainda cumprindo ordens. Quem baixa as armas deixa de ser alvo.
+[[1d4]] {locals:peregrinos} de máscara trocam o nome por água e não lembram do antigo. | O ar daqui apaga nomes. Escrever o próprio no braço, hoje, é prudente.
+Um pedágio com cancela, fardas e regulamento. O império caiu faz séculos. | [[1d4+1]] {raiders:bandidos} ou funcionários públicos; nem eles sabem mais. Carimbo falso serve.
+Uma {beast:fera} magra segue o grupo e para quando ele para. | Foi montaria. Quer dono, e sabe onde a antiga guarnição guardava ração.
+Uma professora {undead:de giz e pó} dá aula para carteiras vazias. | Sentar e responder certo rende a resposta de uma pergunta sobre o mundo de antes.
+
+# wasteland/hazard
+A névoa rasteira é esverdeada, e as pedras dentro dela estão lisas demais. | Corrói em meia hora. Do alto dos muros dá para cruzar sem tocá-la.
+Um campo com plaquinhas, todas ilegíveis. | Armadilhas de guerra. As plaquinhas marcam as já desarmadas; o espaço entre elas, não.
+Terra rachada em placas, com um vazio escuro embaixo. | Poço de mina. Pisar no meio das placas é pior que nas bordas.
+Os sons chegam depois dos gestos. | Magia velha. Avisos gritados demoram três segundos; combinar sinais evita desgraça.
+Uma tempestade de pó cinza arranha a pele e deixa gosto de metal. | Duas horas. Quem respira sem pano sonha com a guerra dos outros.
+A água da poça reflete um céu diferente. | Beber mostra o passado por uma hora, sem jeito de fechar os olhos. A do cantil coada em carvão serve.
+Uma ponte com metade das pedras no ar, onde deveriam estar as que caíram. | As que flutuam aguentam. As outras são de verdade, e estão podres.
+O calor sobe de um círculo de terra vitrificada. | Quem passa uma hora ali perde cabelo e sorte. Contornar custa vinte minutos.
+Ruínas inclinadas, escoradas umas nas outras. | Tirar uma viga derruba a rua. Gritar também. Há comida no segundo andar de uma.
+Bichos evitam uma linha que ninguém vê. | Do outro lado, a magia falha e o fogo não pega. São trezentos passos.
+Arame enferrujado enrolado em capim seco. | Prende tornozelo e infecciona. Um cobertor jogado por cima vira ponte.
+O relâmpago cai sempre no mesmo poste, a cada dez minutos. | O caminho passa ao lado dele. Contar é fácil; carregar aço, menos.
+
+# wasteland/find
+Uma máquina enorme, tombada, com uma cama feita dentro do peito. | Abrigo de alguém cuidadoso. Um botão ainda acende luzes e, uma vez, a voz.
+Uma biblioteca com o teto aberto e os livros virados em ninhos. | As aves escolheram por gosto. O ninho mais alto é de tratados de magia.
+Um pomar petrificado, com frutas de pedra. | Uma delas é pesada demais: ouro. Outra é leve, e tem semente viva.
+Um portão de cidade, sem cidade, com o guarda-chaves no gancho. | Trancar e abrir de novo faz surgir a rua, por uma hora.
+Um poço com filtro de areia, carvão e uma caneca presa por corrente. | Água limpa. Alguém troca o carvão toda semana e nunca foi visto.
+Um trem de carroças de ferro, enterrado até as janelas. | O último vagão está lacrado. Dentro, uniformes novos e rações com gosto de papelão.
+Um monumento com milhares de nomes e espaço para mais. | Nomes novos aparecem. O último é de alguém que o grupo conhece, ainda vivo.
+Um parque com um balanço que range sem vento. | Lugar sem perigo algum. Quem descansa ali acorda chorando e refeito.
+Uma antena, ou um cajado, da altura de uma torre. | De noite capta conversas de longe. É preciso subir e segurar com as duas mãos.
+Uma vitrine intacta com um vestido, um chapéu e um preço. | O vidro não quebra. Colocar a quantia na fresta abre a porta.
+Um jardim em uma banheira, com placa: "roube e volte". | Tomates e ervas. A dona aceita sementes e muda a banheira de lugar quando roubam sem voltar.
+Um mapa da região pintado no chão de uma praça. | Mostra as estradas antigas. Uma ainda existe, logo abaixo de um palmo de pó.
+
+# wasteland/track
+Trilhas de roda com um pé de criança ao lado. | {raiders:Sucateiros} com família. Viajam devagar e escolhem a rota sem buracos.
+Moedas de um reino extinto, uma a cada curva. | Um {undead:morto} paga pedágio a ninguém. Segue para a capital, que é um lago.
+Capim verde em forma de pegadas. | Uma {magical:criatura} passou e a terra lembrou de ser boa. Dura até amanhã.
+Metal roído com marca de dentes minúsculos. | {vermin:Praga} de casca dura. Passa por tudo que não estiver envolto em pano.
+Pegadas quadradas, fundas, com quatro metros de passo. | A {threat:ameaça} faz a ronda. Repete o mesmo caminho a cada seis horas.
+Uma pedra com três riscos e um círculo, recém-feitos. | Código dos {locals:andarilhos}: água, água, água, dono bravo.
+Ossos limpos em volta de uma fogueira de móveis. | {pack:Cães} esperaram os donos dormirem. Os móveis eram bons, e a casa fica perto.
+Escamas largas caídas ao longo de um muro. | Uma {beast:fera} se coçou. Está doente e mal-humorada; a escama vira um bom escudo.
+Uma fila de vidros coloridos acesos pelo sol. | Alguém enfeita o caminho de casa. É o único morador e está feliz com a ideia de visitas.
+Pegadas que param diante de um muro e continuam atrás dele. | O muro não existe para quem anda de costas.
+Cartuchos de papel queimado e uma bandeira branca pisada. | Trégua quebrada, ontem. Um dos lados ainda procura sobreviventes do outro.
+Chuva de papéis rasgados descendo a encosta. | Páginas de um diário. Em ordem, contam onde o autor enterrou o que não podia levar.
+
+# volcanic/encounter
+[[1d4+2]] {pack:silhuetas} saem da fumaça com os pelos em brasa nas pontas. | Vieram pelo couro molhado, que para elas é água. Um cantil jogado longe divide o bando.
+Uma {beast:fera} toma banho de lava e parece adorar. | Respinga quando feliz. Quarenta metros de distância e nenhuma cantoria: ela gosta de cantoria.
+[[1d4+2]] {raiders:mineradores de enxofre} com o rosto enfaixado cobram pelo ar respirado na encosta. | Vendem máscaras que funcionam. A cobrança do ar é invenção deles desta manhã.
+{locals:Monges} varrem a cinza do caminho, sorrindo, e ela volta a cair. | Não esperam terminar. Quem varre com eles até o fim da tarde aprende a rota sem tremores.
+Vultos {undead:de cinza} repetem o último minuto da vida: correm, tropeçam, protegem um filho. | Não atacam. No meio deles, um aponta para o abrigo que ninguém alcançou.
+Uma bigorna no topo de uma rocha bate sozinha, com ritmo e mau humor. | Forja de uma {magical:criatura} do fogo. Conserta uma peça em troca de uma piada que ela não conheça.
+O chão coça. Pontos vermelhos sobem pelas pernas e apagam. | {vermin:Praga} de fagulha. Só pica o que se mexe; cinco minutos de estátua e ela muda de alvo.
+A montanha boceja. Só que não era a montanha. | A {threat:ameaça} sente cheiro de metal frio. Cobrir as armas de cinza quente engana o faro.
+Uma {locals:vidreira} sopra lava em garrafas e reclama do vento. | Vende frascos que aguentam qualquer coisa. Precisa de alguém para segurar a ponta do tubo.
+[[1d4+1]] {raiders:cultistas} levam uma cabra vestida de princesa até a cratera. | A princesa verdadeira fugiu, com ajuda de um deles. Os outros ainda não notaram.
+Uma {beast:fera} choca ovos em uma fenda morna e ronca fumaça. | Um ovo rolou para longe. Devolvê-lo com luvas ganha passagem; pegá-lo, uma perseguição.
+Um general {undead:queimado} passa em revista um exército de estátuas de pedra-pomes. | Promove quem bate continência. O posto vale: os outros mortos do hex obedecem por um dia.
+
+# volcanic/hazard
+A crosta negra parece fria e tem linhas laranja nas rachaduras. | Lava embaixo. Uma lança testa cada passo: difícil com pressa, fácil sem.
+Uma nuvem desce a encosta sem se misturar com o ar. | Cinza ardente, a galope. Só uma gruta com porta improvisada salva. Dois minutos.
+A respiração arranha e a chama dança verde. | Gás no fundo do vale. O caminho alto demora uma hora a mais e poupa todos.
+A lama borbulha, bem colorida, com beiradas finas de argila. | As beiradas quebram. O que cai ali sai cozido. As partes com capim são firmes.
+Pedras do tamanho de cabeças caem do céu, chiando. | Uma a cada meio minuto, por meia hora. Olhar para cima e andar de lado é melhor que correr.
+Um chafariz de vapor explode onde alguém acabou de pisar. | Repete a cada oito minutos. Contar em voz alta torna a travessia fácil.
+Chuva preta, que mancha e pesa. | Cinza com água vira cimento em telhado, capa e barraca. Sacudir de hora em hora.
+O rio à frente tem cheiro de vinagre e nenhuma folha na margem. | Água ácida. A ponte de pedra está meio comida; aguenta mais três pessoas ou uma mula.
+O tremor é leve, mas a trilha ficou um metro mais baixa que a outra metade dela. | A falha ainda se move. Saltar agora é fácil; daqui a uma hora, difícil.
+As solas começam a grudar no chão. | Rocha quente demais. Trocar de pé não basta: pano molhado por fora dá dez minutos.
+Um túnel de lava liso, comprido, perfeito para cortar caminho. | Poupa duas horas. O ar que vem do fundo está ficando mais quente a cada minuto.
+Areia de vidro moído voa com o vento. | Corta olhos e pulmões. Pano no rosto e andar de costas é ridículo e seguro.
+
+# volcanic/find
+Uma cidade coberta de cinza, com as mesas ainda postas. | Tudo parou no almoço. As casas fechadas estão intactas, inclusive as despensas e os segredos.
+Piscinas de água quente, uma acima da outra, cada uma de uma cor. | A azul cura dores, a verde limpa magia pequena, a amarela dissolve prata.
+Um campo de vidro negro que toca como sino. | Lâminas melhores que aço, até o primeiro golpe errado.
+Uma flor vermelha crescendo na lava já fria. | Sementes que só abrem no fogo. Plantada, segura um incêndio inteiro em volta de si.
+Uma ponte de correntes sobre a cratera, nova e bem cuidada. | Leva a um altar ou a uma cozinha, conforme o dia. Hoje há cheiro de pão.
+Um diamante do tamanho de uma noz, preso em uma coluna de pedra. | Tirar é difícil e a coluna segura o teto. Alguém já escorou metade.
+Um observatório com lunetas viradas para dentro da cratera. | Os cadernos preveem a próxima erupção. O cálculo está certo, e a data é depois de amanhã.
+Uma gruta fresca, com gelo, a cinquenta passos da lava. | Ninguém explica. Dormir ali é ótimo; deixar a porta aberta estraga.
+Ferramentas gigantes penduradas em ordem na parede de uma caverna. | A menor delas é um martelo de duas mãos excelente. Falta uma, e o dono sabe qual.
+Uma ilha de floresta verde cercada de rocha preta. | A lava contornou. Bichos de três hexes se abrigam ali e não brigam entre si.
+Uma estátua de cera inteira ao lado de um rio de fogo. | Não derrete. Enquanto estiver de pé, o rio não muda de curso.
+Um elevador de cesto que sobe com o vapor. | Vai do vale à borda em minutos. O vapor sai de hora em hora; a freada é por conta do passageiro.
+
+# volcanic/track
+Pegadas de vidro, onde a areia derreteu. | Uma {magical:criatura} do fogo passou hoje cedo. As pegadas esfriam em ordem e mostram o sentido.
+Cinza lisa com um sulco largo e gotas de metal. | A {threat:ameaça} arrasta a barriga. Come minério e deixa ferro puro para quem tiver coragem de seguir.
+Marcas de picareta em zigue-zague, com lascas amarelas. | {raiders:Garimpeiros} evitaram algo. O zigue-zague é o caminho seguro.
+Um rebanho deixou rastros só nas pedras claras. | As escuras queimam. As {beast:feras} aprenderam, e a trilha delas atravessa o hex.
+Panos úmidos pendurados a cada curva, com cheiro de menta. | {locals:Monges} trocam para quem respira mal. Deixar o usado e levar um limpo é o combinado.
+Uma mão marcada na rocha, fundida nela, com seis anéis. | Um {undead:morto} volta para buscar os anéis. Já soltou dois.
+Cascas vermelhas empilhadas junto às fendas de vapor. | {vermin:Praga} trocando de casca. Fica mole e tímida por um dia.
+Ossos roídos, dispostos do menor para o maior. | {pack:Predadores} entediados e bem alimentados. O perigo é quando desarrumam.
+Uma linha de cinza varrida leva até uma parede. | A parede é um biombo de pedra fina. Atrás há camas, água e alguém prendendo a respiração.
+Árvores carbonizadas em pé, com os galhos apontados para o vale. | Mostram para onde a última nuvem desceu. Acampar no lado oposto é sábio.
+Uma bota de amianto, só uma, com moedas dentro. | O dono correu aos saltos. O caminho dele, de um pé só, tem sentido na rocha quente.
+Tremores curtos, sempre em grupos de quatro. | Não é a montanha. Alguém escava logo abaixo e vai sair perto daqui.
+
+# volcanic/weather
+Céu limpo sobre uma coluna de fumaça reta. | Viagem normal. A coluna serve de guia a três hexes.
+Cinza fina, como neve cinzenta. | Viagem normal, com pano no rosto. Todo rastro fica nítido.
+Cinza grossa e meio-dia escuro. | Metade do avanço. É preciso lampião, e telhados fracos caem.
+Calor úmido de fogão. | Os cantis acabam na metade do dia. Metal guardado queima a mão.
+Chuva quente. | Viagem normal. A água não serve para beber; as roupas ficam com cheiro de fósforo.
+Raios dentro da fumaça. | Viagem normal longe do alto. O trovão esconde qualquer outro barulho.
+Vento que vira e traz enxofre. | Metade do avanço e dor de cabeça geral. Faro nenhum funciona hoje.
+Tremor a cada hora. | Viagem normal, com desvios. Quem dorme em gruta dorme mal.
+Noite vermelha, sem lua que se note. | Dá para andar de noite como de dia. Todos podem.
+Ar limpo, frio, estranho. | A montanha prendeu o fôlego. Viagem rápida hoje, erupção pequena amanhã.
+Brasas ao vento. | Tudo que é palha ou lona precisa de vigia com balde. Metade do avanço.
+Nevoeiro de vapor. | Visibilidade de dez passos. Os buracos quentes estão no meio dele.
+
+# tundra/encounter
+[[1d4+3]] {pack:sombras brancas} sentam em círculo ao redor do acampamento e esperam. | Medem o tamanho da fogueira. Enquanto ela tiver a altura de um joelho, não avançam.
+Uma {beast:fera} cava a neve com fúria, sem notar ninguém. | O filhote caiu em uma fenda rasa. Descer por ele é médio; deixar a mãe ver que se quer ajudar também.
+[[1d4+1]] {raiders:homens de trenó} propõem corrida: quem perder deixa os cães. | Trapaceiam na segunda curva. São maus perdedores, mas pagam se houver testemunhas.
+{locals:Pescadores} em volta de um furo no gelo pedem silêncio com o dedo na boca. | O peixe é do tamanho do trenó. Ajudar a puxar rende jantar e botas forradas.
+Um homem {undead:congelado} em pé estende a mão como quem pede carona. | Quer ser virado de frente para casa. Depois disso, a estrada fica mais curta hoje.
+Luzes coloridas descem do céu até a altura dos olhos e fazem perguntas. | Uma {magical:criatura} coleciona lembranças quentes. Cada uma vale uma noite sem frio.
+O pelo dos casacos começa a se mexer sozinho. | {vermin:Parasitas} do gelo atrás de calor. Deixar os casacos na neve por dez minutos mata todos; os donos sofrem.
+O gelo do lago geme, e uma forma comprida passa embaixo dos pés. | A {threat:ameaça} segue quem para. Cinquenta metros até a margem, em passo constante.
+Uma {locals:avó} sozinha empurra um trenó com um sino do tamanho dela. | Leva a voz da aldeia para o conserto. Uma badalada dele abre caminho em nevasca, uma vez.
+Uma torre de neve recém-erguida, com seteiras e risadas dentro. | [[1d4+2]] {raiders:desertores} famintos, jovens e mal armados. Trocam a rendição por sopa.
+Um rebanho imenso atravessa o caminho por horas, com uma {beast:fera} coxa no fim da fila. | Andar no meio do rebanho é seguro e quente. A coxa é a isca de quem caça atrás.
+Uma expedição {undead:sepultada} no gelo bate de leve, por baixo, em código. | Contam onde está o depósito que não alcançaram. Em troca, querem o diário entregue à família.
+
+# tundra/hazard
+O branco do chão e o do céu viram uma coisa só. | Sem sombra, não se vê degrau nem buraco. Jogar bolas de neve à frente mostra o relevo.
+Uma ponte de neve lisa, perfeita, sobre um azul muito escuro. | Aguenta um por vez, deitado. A corda deveria ser amarrada antes, não depois.
+O vento para. Os cães se deitam e cobrem o focinho. | Nevasca em vinte minutos, por [[1d6+2]] horas. Um buraco na neve é mais quente que a barraca.
+O gelo fica transparente e dá para ver os peixes. | Tem dois dedos de espessura. Deitar e se espalhar é fácil; correr é um banho mortal.
+Os dedos param de doer. Que alívio. | Congelamento. Aquecer na barriga de um colega salva; esfregar neve, como diz a lenda, piora.
+Uma encosta com a neve riscada por uma linha fina. | Placa solta. Atravessar por cima da linha é médio; por baixo, nem com sorte.
+O musgo afunda e devolve água gelada. | Camada de degelo. Meio dia de pés molhados, a menos que se siga a faixa de pedras.
+A luz do meio-dia dói como areia nos olhos. | Cegueira da neve, amanhã. Uma tira de couro com um corte fino evita tudo.
+O suor da subida virou gelo dentro da roupa. | Parar agora é perigoso. Trocar a camisa ao vento é fácil, rápido e horrível.
+Agulhas de gelo do tamanho de lanças pendem da passagem. | Vibram com a voz. Um espirro derruba três; um sinal combinado com as mãos evita.
+A fogueira derrete o próprio chão e afunda, chiando. | Sem base de pedra ou lenha verde, ela dura uma hora. Há pedra a dez minutos, no escuro.
+Um tremor, um estalo, e o acampamento está em uma ilha. | O gelo se partiu. A fenda alarga um palmo por minuto. Saltar é médio e logo será difícil.
+
+# tundra/find
+Um navio preso no gelo, com roupa congelada no varal. | Abandonado com calma. A cabine tem um fogareiro e um mapa de correntes de gelo.
+Uma fonte quente, rodeada de macacos muito sérios. | Banho cura o cansaço de dois dias. Os macacos aceitam visitas que não espirrem água.
+Um casaco enorme pendurado em um poste, no meio de nada. | Serve em qualquer um. É de quem estiver com frio, e deve ser deixado no próximo poste.
+Uma cabana com a porta no telhado. | Lenha seca, sal, uma vela e um caderno de visitas com oitenta anos de assinaturas.
+Uma fera de presas curvas, inteira, dentro de um bloco de gelo. | Vale uma fortuna. Os olhos acompanham quem passa, muito devagar.
+Uma floresta anã, com árvores centenárias na altura do tornozelo. | Quem pisa ouve um "ai". Quem desvia encontra bagas maduras fora de época.
+Uma pilha de pedras em forma de pessoa, com um braço apontado. | Indica carne guardada sob o gelo. Quem pega deixa algo para o próximo.
+Uma escadaria talhada na geleira, com corrimão. | Desce até um salão azul onde se ouve gente falando em outro século.
+Penas pretas em pé na neve, formando um desenho visível do alto. | É um mapa de pouso, para algo com dez metros de asa. Uma das penas serve de leme de trenó.
+Um lampião aceso dentro de um cubo de gelo. | Não apaga e não derrete. Quebrar o gelo encerra as duas coisas.
+Um campo de esqueletos de trenós, todos virados para a mesma colina. | Atrás dela não bate vento. É o melhor abrigo do hex, e todos chegaram tarde.
+Uma garrafa de tinta que não congelou. | Escreve no gelo e some no degelo. Correio da região: há três recados velhos por perto.
+
+# tundra/track
+Uma trilha funda, estreita, com muitas pegadas idênticas dentro. | {pack:Predadores} pisam onde o primeiro pisou. São o dobro do que parece.
+Furos na neve em par, a quatro metros um do outro. | Uma {beast:fera} saltando de olhos fechados contra o vento. Vai parar na primeira parede de rocha.
+Marca de trenó que fica mais funda no meio do caminho. | Pegaram peso aqui. Um esconderijo de {raiders:ladrões de peles} está mal coberto, a dez passos.
+Um fio de lã vermelha de moita em moita. | Os {locals:moradores} esticam na nevasca para achar a latrina. Leva a uma casa enterrada.
+Pegadas descalças, com a neve derretida e congelada de novo em volta. | Um {undead:morto} que ainda sente calor. Procura cobertor, não briga.
+Um risco de geada em forma de samambaia sobe por uma pedra ao sol. | Passagem de uma {magical:criatura} do frio. Quem toca o desenho sonha com a próxima parada dela.
+Túneis finos sob a neve se cruzam como raízes. | {vermin:Praga}. Seguem o cheiro de gordura e comem corda, vela e sola.
+Um lago com a superfície quebrada de dentro para fora. | A {threat:ameaça} respirou. Volta ao mesmo furo a cada meia hora.
+Sangue em gotas que congelaram redondas, como contas. | Caça ferida, com carne para três dias. Alguém mais está seguindo a mesma linha.
+Raquetes de neve fincadas em cruz. | Aviso: gelo ruim adiante. Outras, deitadas, mostram o desvio.
+Cinza em círculo perfeito, com nove cadeiras de neve ao redor. | Conselho de ontem à noite. Uma das cadeiras tem tamanho de criança e uma faca esquecida.
+Um pedaço de céu sem estrelas acompanha o horizonte. | Fumaça de uma aldeia grande, a um hex. Quem anda para lá chega antes do amanhecer.
+
+# tundra/weather
+Céu azul, sem vento, com a neve rangendo. | Viagem normal e rápida. O som corre longe: conversas são ouvidas a um hex.
+Flocos grandes e lentos, o dia todo. | Viagem normal até o meio-dia, depois metade. Todo rastro some em uma hora.
+Vento rasteiro que levanta a neve só até a cintura. | Metade do avanço. De cima de um trenó se enxerga; a pé, não.
+Nevasca fechada. | Viajar é perigoso. Quem sai da barraca vai amarrado.
+Degelo repentino, com goteiras por toda parte. | Rios e gelo ruins de atravessar. Pela primeira vez em dias, dá para lavar roupa.
+Frio seco, de estalar árvore. | Metal gruda na pele e óleo endurece. Ficar parado cansa mais que andar.
+Neblina de gelo, brilhante, com três sóis no céu. | Viagem normal. Só um dos sóis é o verdadeiro, o que confunde quem se guia por ele.
+Chuva que congela ao tocar. | Tudo ganha casca de vidro. Subidas ficam difíceis; armas presas na bainha também.
+Nuvens baixas e ar quase morno. | Viagem normal. É o abraço antes da nevasca, que chega amanhã.
+Noite de luzes dançando no céu. | Viagem normal, e ninguém dorme direito. Magia e bichos ficam inquietos.
+Vento constante do polo, na cara. | Metade do avanço nessa direção, avanço dobrado na contrária com vela ou trenó.
+Silêncio completo, sem nuvem nem brisa, por horas. | Viagem normal. Nem os corvos aparecem. Encosta com neve merece desconfiança hoje.
+
+# coast/encounter
+[[1d4+2]] {pack:cabeças lisas} surgem na arrebentação e contam os pés do grupo. | Caçam só onde a onda alcança. Seis passos para dentro da areia seca encerram o assunto.
+Uma {beast:fera} marinha tomou a escada da praia para dormir ao sol, e ela é a única subida. | Rola para o lado se alguém tocar um chifre ou um sino. Acha que é hora do almoço, e convém ter um.
+[[1d4+2]] {raiders:piratas} em terra firme cavam no lugar errado, com um mapa de cabeça para baixo. | Estão a vinte passos do baú. Notam, em algum momento, a cara de quem percebeu.
+Um {locals:faroleiro} pede que alguém cuide da luz enquanto ele dorme uma noite, a primeira em um mês. | Se o fogo apagar, um navio bate. Alguém na praia torce por isso.
+Marinheiros {undead:afogados} puxam uma rede vazia, cantando. | Falta uma voz no refrão. Quem canta junto recebe o que a rede trouxer, e desta vez ela vem cheia.
+Uma mulher penteia o cabelo sobre a pedra, de costas para o mar. | {magical:Criatura} das ondas em férias. Detesta marinheiros e adora fofoca do interior.
+A areia ferve de {vermin:caranguejos}, todos correndo para longe da água. | Fogem de alguma coisa. Pisar neles é inevitável; ficar parado, desaconselhável.
+O mar recua demais, e onde havia água há uma forma deitada. | A {threat:ameaça} se vira durante o sono. A onda de volta chega em dez minutos.
+Uma aldeia inteira de {locals:catadores} disputa a carga de um naufrágio. | Quem salva gente tem prioridade sobre quem salva barril. É lei antiga, e só o velho lembra.
+[[1d4+1]] {raiders:contrabandistas} acenam com um lampião e confundem o grupo com os compradores. | A senha era "maré". Qualquer coisa confiante quase serve.
+Uma {beast:ave} imensa pousa e larga um peixe do tamanho de um homem. | Quer que alguém abra a barriga dele: engoliu o anel da ninhada. O peixe fica como pagamento.
+Uma noiva {undead:de alga e renda} anda pela linha da espuma e pergunta as horas. | O noivo voltou, tarde demais, e jaz no cemitério do morro. Ela não sobe sozinha.
+
+# coast/hazard
+A enseada tem uma única saída, e a saída está ficando estreita. | Maré alta em vinte minutos. Subir o rochedo é médio; nadar com carga, difícil.
+As palmeiras se dobram sobre a única sombra da praia, e o chão ali está cheio de crateras. | Cocos do tamanho de barris. Dez passos correndo entre uma queda e outra; o barulho no alto avisa.
+Uma onda diferente das outras se ergue ao longe. | Onda solitária. Correr para longe não dá; agarrar uma rocha firme é médio.
+O caminho do penhasco foi comido por baixo. | A beirada pende sobre o vazio. A três passos da borda é seguro, e o vento empurra para dois.
+Águas-vivas cobrem a poça que é preciso cruzar. | Mortas ainda queimam. Uma tábua resolve; vinagre alivia quem não esperou.
+Neblina do mar chega andando, com som de sinos. | Um dos sinos é da boia, o outro é de quem quer atrair barcos. O segundo não tem ritmo.
+As pedras estão cobertas de algas e cracas afiadas. | Escorregar é fácil, sair inteiro é médio. De joelhos não é bonito, mas funciona.
+A corrente puxa para fora, mansa, em água pela cintura. | Nadar contra cansa até afogar. De lado, dá para sair em um minuto.
+O sal secou nos cortes, e a sede só aumenta. | Meia jornada até água doce. A chuva guardada nas pedras do alto resolve.
+Uma gruta com o teto molhado e estrelas-do-mar no alto. | A marca mostra até onde a água sobe: tudo. Sobram quarenta minutos de visita.
+Aves marinhas mergulham em qualquer cabeça descoberta. | Defendem os ninhos do penhasco. Um chapéu alto leva as bicadas no lugar da cabeça.
+Um casco podre faz ponte entre dois rochedos. | O convés aguenta pelas vigas, não pelas tábuas. Os pregos mostram onde elas estão.
+
+# coast/find
+Um farol apagado, com a porta trancada por fora. | O óleo acabou há um ano. Aceso, mostra o hex inteiro e avisa a quem interessar.
+Uma garrafa com um navio dentro, e dentro dele uma luz que se mexe. | Tripulação minúscula, muito educada. Conhece todas as correntes daqui.
+Uma escada talhada desce do penhasco para dentro do mar. | Na maré mais baixa, chega a uma porta. A próxima é ao amanhecer.
+Pérolas soltas, como migalhas, até uma toca. | Um polvo colecionador. Troca uma pérola por qualquer objeto que ainda não tenha.
+Um esqueleto de baleia pintado por dentro com cenas da região. | Capela dos pescadores. Dormir sob as costelas protege de pesadelo e de vento.
+Um barco pequeno coberto com ramos, remos novos. | De um casal que foge na próxima lua. Guardar o segredo vale um favor no porto.
+Um piano, de pé, na areia. | Afinado. O mar o devolve toda semana, e as teclas graves chamam golfinhos.
+Uma piscina natural, morna, com peixes que mordiscam feridas. | Meia hora ali vale uma noite de cuidado. Os peixes não gostam de armadura.
+Um canhão antigo apontado para uma rocha qualquer do mar. | A rocha é oca. O alinhamento, na sombra do fim da tarde, mostra a entrada.
+Uma vila abandonada com redes ainda esticadas. | Mudaram-se por causa do barulho noturno que vem do poço. É a maré, e um pouco mais.
+Um jardim de âncoras fincadas, cada uma com um nome. | Memorial. A que não tem nome puxa de leve para baixo quem a segura.
+Uma concha do tamanho de um berço, com água doce que nunca acaba. | Funciona enquanto se ouvir o mar. Longe dele, é só uma concha bonita e pesada.
+
+# coast/track
+Pegadas saem do mar, vão até uma casa e voltam. | Todas as noites. Uma {magical:criatura} visita o filho que mora em terra.
+Um barril aberto na areia, com doze canecas em volta e só dez pares de pegadas saindo. | {raiders:Piratas} de folga. Os dois que ficaram dormem atrás da duna, com as chaves do bote.
+Conchas partidas sobre uma pedra chata, montes delas. | Mesa de uma {beast:fera} metódica. Come aqui ao entardecer e não tolera atraso.
+Um cordão de algas arrancadas, arrastado contra a maré. | Um {undead:afogado} subiu para a duna. Procura um túmulo com o próprio nome.
+Buraquinhos com bolhas, em linha reta para o acampamento. | {vermin:Praga} de areia. Sobem à noite, atraídas pelo calor de quem dorme no chão.
+Boias pintadas em ordem estranha: vermelha, vermelha, preta. | Código dos {locals:pescadores}. Rede cheia, rede cheia, não mergulhe.
+Um barco inteiro, vazio, quebrado como noz, longe da água. | A {threat:ameaça} brincou com ele. A marca de dentes tem um palmo entre um e outro.
+Nadadeiras em semicírculo fecham a boca da enseada. | {pack:Caçadores} em cerco, à espera de um cardume. Quem entrar na água conta como peixe.
+Penas e óleo na areia, com uma pegada de criança. | Uma garota limpa aves sujas de um naufrágio que ninguém viu. Ela sabe onde foi.
+Uma pilha de pedras na linha da maré, refeita há pouco. | Mede a água. Alguém espera a maior maré do ano, que é hoje.
+Um rastro de moedas gastas, sempre na linha da espuma. | O mar abre um cofre afundado, moeda por moeda. A corrente vem do norte.
+Fogueira de lenha de navio, com brasas verdes e azuis. | O sal colore a chama. O verniz da madeira diz que o navio era novo.
+
+# water/encounter
+[[1d4+2]] {pack:barbatanas} acompanham a margem, no ritmo exato do grupo. | Seguem sangue ou comida. Jogar restos no meio da corrente os afasta por uma hora.
+Uma {beast:fera} pesca no vau e olha feio para quem espera a vez. | Termina em vinte minutos. Um peixe de presente adianta a saída.
+[[1d4+2]] {raiders:piratas de rio} acenam de um banco de areia, pedindo socorro. | O naufrágio é encenado. O barco de verdade está atrás dos juncos.
+Um {locals:barqueiro} aceita qualquer pagamento, menos dinheiro. | Já foi enganado com moeda falsa. Uma música, um conserto ou uma boa história pagam a travessia.
+Um {undead:afogado} sobe a margem, pergunta se já é domingo e volta para a água. | Marcou de se casar em um domingo. No domingo, a resposta o liberta.
+A correnteza para. Uma {magical:figura de água} pede que devolvam a pedra que alguém chutou. | Era o marco da fronteira dela. Colocada no lugar certo, garante travessia segura.
+O casco e as pernas ficam cobertos de {vermin:criaturinhas agarradas}. | Pesam e roem madeira. Água doce, sal ou fogo, conforme o que houver, faz com que soltem.
+A superfície se ergue como uma colina, e depois baixa. | A {threat:ameaça} respirou. Não caça hoje, mas a onda chega em um minuto.
+Duas aldeias de {locals:pescadores} esticam a mesma rede, cada uma puxando para um lado. | Há um peixe enorme e uma caixa selada na rede. Brigam pelo peixe e não viram a caixa.
+[[1d4+1]] {raiders:cobradores} de uma balsa ficaram do lado errado depois que a corda arrebentou. | Negociam bem quando estão molhados. A corda nova está na margem do grupo.
+Uma {beast:fera encalhada} respira com dificuldade na areia. | A maré ou a chuva sobe em três horas. Mantê-la molhada até lá salva o animal.
+{locals:Lavadeiras} batem roupa em ritmo, e uma delas não tem reflexo. | É uma {magical:criatura} que gosta da companhia. As outras sabem e fingem que não.
+
+# water/hazard
+O vau está um palmo mais fundo do que as marcas indicam. | Choveu na cabeceira e a água sobe. Agora é médio; em uma hora, impossível até amanhã.
+Um redemoinho gira tranquilo, exatamente no meio da rota. | Pela borda externa, ele empurra e acelera o barco. Pelo centro, afunda.
+Troncos descem a corrente em fila. | Madeireiros rio acima. Dificuldade média para desviar; há um intervalo a cada dez troncos.
+A margem parece firme, mas é só raiz sobre o vazio. | O rio comeu por baixo. Cede com peso de cavalo. Entrar pela pedra é seguro.
+Névoa fria sobe da água e os sons vêm de todos os lados. | Pedras a dois metros da proa. Alguém na frente com uma vara longa resolve.
+A correnteza fica lisa e rápida, e há um ronco adiante. | Cachoeira em cinco minutos. Remar para a direita é médio; à esquerda só há rocha.
+Correntes de ferro atravessam o rio, logo abaixo da superfície. | Velha barreira de guerra. Prende o leme. Levantar com alavanca é médio e faz barulho.
+Algas compridas se enrolam em remos, pernas e cascos. | Cortar resolve. Debater-se aperta. Há armas e ossos de quem se debateu.
+A água da beira tem uma película colorida e cheiro doce. | Veneno para peixes, usado na pesca. Não beber até amanhã; os peixes boiando estão estragados.
+O gelo ou as pedras formam degraus sobre a água, com um faltando no meio. | Salto médio. A pedra que falta está dois passos rio abaixo, inteira.
+Uma tábua do casco estala, e a água entra em um fio fino e teimoso. | Pano e gordura seguram por uma hora. Se todos correrem para o mesmo lado, o fio vira rombo.
+Um cardume elétrico ilumina a água por baixo. | Lindo e doloroso. Ninguém na água e nada de metal molhado por dez minutos.
+
+# water/find
+Um cais novo em folha, sem casa, estrada nem barco. | Construído por encomenda. O comprador chega em uma semana com trinta colonos.
+Uma garrafa com uma mensagem, a tinta ainda úmida. | Pedido de socorro de uma ilha a duas horas dali, escrito hoje de manhã.
+Uma escadaria de mármore desce para dentro da água e continua. | Doze degraus abaixo há uma porta com ar do outro lado. Prender a respiração basta.
+Redes penduradas, cheias de peixe seco e sem dono à vista. | Reserva de inverno. Pagar é o costume. O bilhete diz o preço e o nome do mercador.
+Um sino submerso toca com a correnteza. | Marca o canal fundo. Quem navega pelo som não encalha.
+Uma ilha que não estava ali de manhã. | Flutua. É boa para acampar e amanhece em outro ponto da margem, à escolha do vento.
+Uma roda-d'água parada, com um trapo vermelho amarrado na pá mais alta. | O eixo entra na rocha. Solta a roda, abre-se um portão uma hora rio acima.
+Uma canoa funerária presa em um galho, coberta de flores. | Soltá-la com respeito traz sorte. Dentro há um remo entalhado, deixado para quem ajudar.
+Milhares de conchas formam um piso liso na margem. | Uma em cada mil tem pérola. Uma hora de busca acha uma; a segunda leva um dia.
+Uma chama azul queima em cima de um poste, no meio da água, sem escada nem óleo. | Não esquenta e não se apaga. Serve de referência em três hexes. Quem a mantém mora embaixo dela.
+Um trono de madeira trazida pela corrente, voltado para o rio. | Quem senta ouve o que foi dito nas margens hoje. É cansativo depois de um minuto.
+Uma caixa de iscas perfeitas, uma delas em forma de gente. | A isca de gente funciona. O que ela atrai sobe pela linha e quer conversar.
+
+# water/track
+Um sulco de quilha na areia e pegadas que entram na mata. | {raiders:Piratas} enterraram algo. Voltaram com menos um.
+Escamas grandes como pratos, em uma linha até a pedra mais alta. | A {threat:ameaça} toma sol ali no meio da tarde. Faltam [[1d3]] horas.
+Pedras empilhadas dentro da água, em V. | Armadilha de pesca de {locals:moradores}. O V aponta para a aldeia deles.
+Marcas molhadas de pés, subindo da água, que não secam ao sol. | De um {undead:afogado}. Seguem a estrada, em direção à casa da família.
+Caranguejos fogem todos na mesma direção. | Uma {vermin:praga} vem atrás, pela margem. O outro lado do rio está livre.
+Um tronco roído em ponta, com dentes do tamanho de dedos. | A {beast:fera} constrói uma represa. O rio vai mudar de curso em alguns dias.
+Cabelo verde preso nos juncos e um pente de osso. | De uma {magical:criatura}. Devolver o pente rende um favor na água.
+Restos de peixes abertos com faca, limpos demais, em fila. | Alguém vive aqui sem fogo, para não ser visto. É boa companhia, se convencido.
+Uma corda cortada em cada margem, na mesma altura. | Era uma balsa. O corte é de hoje e foi feito do lado de lá.
+Muitos rastros descem para beber, e nenhum deles é de hoje. | A água mudou ontem. Os {pack:predadores} foram caçar no próximo hex.
+Espuma branca forma desenhos que se repetem na margem. | A correnteza passa por uma gruta submersa. Um bom mergulhador entra com esforço médio.
+Um remo cravado na areia com um lenço vermelho. | Sinal combinado: "não atraque, há guardas". Quem conhece o código foge; quem não conhece é preso.
+
+# sea/encounter
+[[1d4+2]] {pack:barbatanas} cortam a água em volta do barco, cada volta mais curta. | Seguem o balde de restos. Jogá-lo para longe compra vinte minutos.
+Uma {beast:fera} descansa a cabeça no casco e o barco aderna. | Quer coçar as cracas. Um esfregão no lugar certo ganha uma amiga por três dias.
+Uma vela negra ao longe muda de rumo quando o grupo muda. | [[2d4+2]] {raiders:piratas} e um navio mais rápido. Têm calado maior: água rasa é a saída.
+Uma jangada com uma família de {locals:navegantes}, horta e uma cabra. | Moram ali. Trocam peixe seco por notícias e sabem onde choveu ontem.
+Um navio perfeito cruza a proa sem ruído, com a tripulação {undead:imóvel} no convés. | Pede, por bandeiras, permissão para atracar. Negar com a bandeira certa o faz seguir por mais cem anos.
+A água brilha, sobe em forma de mulher e pede a parte dela. | {magical:Senhora} da corrente. Aceita vinho, música ou alguém que saiba nadar por prazer.
+Sob o casco, um arranhar constante, como mil unhas. | {vermin:Praga} comendo a madeira. Fogo não, mas água doce quente a faz soltar.
+O mar fica liso como mesa em um círculo de cem metros, e o barco está no meio. | A {threat:ameaça} respira embaixo. Remos forrados com pano saem do círculo antes que ela desperte.
+Uma {locals:mergulhadora} surge ao lado do barco, pede fogo para o cachimbo e volta para baixo. | Vive em um sino de ar preso ao fundo. Por tabaco seco, conta o que passou por cima hoje.
+Um náufrago sorridente demais, em um bote limpo demais. | {raiders:Isca}. O navio espera atrás da ilha, por um sinal de espelho.
+Um filhote de {beast:fera} brinca com a âncora e não a larga. | A mãe acha graça, por enquanto. Outro brinquedo que boie resolve a troca.
+O sino de bordo toca sozinho às três da manhã, e há mais um {undead:marinheiro} na contagem. | Trabalha melhor que os vivos. Desce no lugar onde caiu, e pede uma oração curta.
+
+# sea/hazard
+O vento morre, e as velas ficam como roupa no varal. | Calmaria por [[1d4]] dias. Remar é médio e cansa; assobiar, dizem, traz vento demais.
+A bússola gira, para, gira de novo. | Rocha magnética no fundo. Meio dia às cegas; as estrelas não mentem, se houver.
+Nuvem baixa, preta, com uma perna fina que toca o mar. | Tromba-d'água. Fugir em ângulo reto é médio. Quem recolhe as velas perde menos.
+A espuma, adiante, não se move com as ondas. | Recife. Um vigia no alto do mastro torna a passagem fácil; sem ele, difícil.
+Um estalo no porão e o som de água onde não devia haver. | Rombo do tamanho de um punho. Pano, breu e uma tábua resolvem em dez minutos molhados.
+Gelo à deriva, transparente, na altura da linha-d'água. | Só se vê de noite, pelo reflexo do lampião. De dia, pelo frio repentino.
+Um tapete de algas segura o barco como cola. | Cortar é trabalho para um dia. Embaixo das algas há outros barcos, em pé.
+O barco desce de repente, como quem erra um degrau. | Bolha de gás do fundo. Outra vem em cinco minutos, um pouco à esquerda; jogar carga fora faz o casco subir a tempo.
+A água dos barris cheira a ovo e tem fios verdes. | Restam dois dias da boa. A chuva virá em três, se as velas virarem funil.
+Um fogo azul caminha pela ponta dos mastros sem queimar. | Aviso de raio, em minutos. Metal para baixo do convés e ninguém no alto.
+Ondas de dois lados se encontram e formam paredes. | Mar cruzado. Amarrar gente e carga é fácil agora, inútil depois.
+Um cabo solto chicoteia o convés a cada balanço. | Quebra braço. Segurá-lo é difícil; cortá-lo na base, médio, e lá se vai uma vela.
+
+# sea/find
+Uma ilha que não está em carta nenhuma, com uma única árvore. | É o dorso de algo que dorme há séculos. Fogueira é má ideia; água da chuva e cocos são de graça.
+Um navio de ponta-cabeça, ainda boiando. | Há ar no casco. E, no ar, uma tripulação de gatos e uma arca trancada.
+Uma boia com um sino e uma gaveta. | Posto de correio dos navegantes. Pegue o que é seu, leve o que for no seu rumo.
+Um trecho de água doce no meio do oceano. | Nascente do fundo. Enche todos os barris, e os que moram embaixo pedem um agrado.
+Um farol sem ilha, plantado direto nas ondas. | A porta fica a dois metros acima da maré alta. A faroleira não recebe visita desde menina.
+Uma mancha de luz no fundo, com ruas. | Cidade afundada, ainda iluminada. Um mergulho fundo e curto traz algo; longo, traz alguém.
+Caixotes à deriva, com marcas de uma casa famosa. | Seda, chá e um passageiro clandestino furioso por ter sido jogado junto.
+Um bando de aves dormindo na água, todas no mesmo sentido. | Terra a menos de um dia, na direção dos bicos.
+Um iceberg com uma porta de madeira. | Despensa de inverno de um povo do norte. Carne boa por cem anos e um bilhete de cobrança.
+Uma rede abandonada tão cheia que segura uma corrente. | Solta, devolve milhares de peixes ao mar, e o mar costuma lembrar.
+Uma pedra lisa com um trono de coral. | Quem senta entende as gaivotas. Elas reclamam muito, mas viram tudo.
+Um rolo de carta náutica em um tubo de chumbo. | Mostra rotas pelas correntes. Duas poupam um dia; a terceira tem um risco vermelho sem legenda.
+
+# sea/track
+Óleo na superfície, em fita, com as cores do arco-íris. | Navio ferido adiante. Tem quatro horas antes de afundar e pouca vontade de pedir ajuda.
+Gaivotas gritam em círculo sobre um ponto vazio. | {pack:Caçadores} empurram um cardume para cima. Jantar fácil, companhia ruim.
+Uma linha de bolhas segue reta, contra a corrente. | Uma {beast:fera} viaja por baixo, sem maldade. Segui-la evita os recifes.
+Pedaços de corda cortada com faca, todos do mesmo tamanho. | {raiders:Piratas} soltaram um reboque às pressas. A presa deles ficou para trás, à deriva.
+Flores jogadas na água, ainda frescas. | Funeral de {locals:navegantes}. Cruzar a linha de flores sem tirar o chapéu traz inimigos.
+Uma esteira de espuma que não se desfaz e não tem navio na frente. | Um navio {undead:fantasma} passa sempre por aqui. Navegar na esteira dele rende o dobro.
+Peixes de fundo boiando, com olhos enormes. | A {threat:ameaça} subiu rápido demais e trouxe o abismo junto. Ainda não desceu.
+O mar canta uma nota só, bem baixa. | Uma {magical:criatura} chama outra, a dois dias dali. Imitar a resposta confunde as duas.
+Manchas brancas no casco que ontem não estavam lá. | Ovos de {vermin:praga}. Raspar hoje é fácil; amanhã, eles já sabem nadar.
+Uma garrafa, depois outra, depois sete, em fila com a corrente. | A mesma mensagem copiada. Alguém está preso em uma ilha com muito vinho e pouca paciência.
+Água barrenta, morna, com folhas verdes. | Foz de um rio grande, a meio dia. As folhas são de uma planta que só dá no interior.
+Um remo preso na vertical entre as algas. | Marca um baixio. O nome gravado no cabo é procurado em três portos.
+
+# sea/weather
+Vento de popa e céu aberto. | O dobro do avanço. Aproveite.
+Brisa indecisa. | Viagem normal, com trabalho: as velas mudam a cada hora.
+Calmaria oleosa. | Sem avanço, a não ser a remo. Dá para mergulhar e consertar o casco.
+Vento de proa. | Metade do avanço, em zigue-zague. Quem vem do outro lado chega rápido.
+Mar grosso, sem chuva. | Metade do avanço e nenhum estômago em paz. Cozinhar está proibido.
+Tempestade. | Sem rumo por [[1d6+4]] horas. Ao final, o barco está em um hex vizinho.
+Neblina parada sobre água lisa. | Metade do avanço. Vozes chegam de navios que ninguém vê.
+Chuva fina e morna o dia inteiro. | Viagem normal. Os barris enchem e a pólvora molha.
+Céu vermelho ao amanhecer. | Viagem normal hoje. A tempestade é de amanhã, e os marinheiros já sabem.
+Ondas longas, vindas de longe. | Viagem normal. Algo grande aconteceu a muitos hexes, ontem.
+Noite de mar luminoso. | Viagem normal. Todo movimento deixa rastro de luz, inclusive os de baixo.
+Rajadas curtas entre horas de sol. | Viagem normal para quem fica atento; um banho para quem não.
+
+# urban/encounter
+[[1d4+2]] {pack:cães de telhado} acompanham o grupo por cima das casas. | Uma matilha com território e horário. O açougueiro da esquina os chama pelo nome.
+Uma {beast:fera} de circo dorme na fonte da praça, e o domador finge que está tudo bem. | Fugiu por medo de fogos. A festa é daqui a uma hora.
+[[1d4+2]] {raiders:cobradores} de uma guilda querem taxa de proteção contra eles mesmos. | O chefe deles odeia escândalo. Pedir recibo em voz alta os deixa sem jeito.
+Uma {locals:menina} vende mapas da cidade, desenhados por ela, com becos que ninguém conhece. | Um dos becos não estava lá ontem. Ela jura que só copia o que vê.
+Um cortejo fúnebre para, e o {undead:defunto} senta para perguntar quem está no lugar dele em casa. | Só quer se despedir direito. A viúva já está de malas prontas com o cunhado.
+Uma gárgula limpa a garganta e reclama dos pombos. | {magical:Criatura} de pedra, viciada em conversa. Viu quem entrou pela janela do terceiro andar.
+As tampas dos esgotos se levantam todas ao mesmo tempo, dois dedos. | {vermin:Ratos} fugindo de água ou de coisa pior. Em cinco minutos a rua é deles.
+Os sinos tocam fora de hora, e a multidão corre para o lado do grupo. | A {threat:ameaça} está em uma rua paralela. As vielas são estreitas demais para ela.
+Dois {locals:vizinhos} pedem que o grupo julgue a quem pertence uma árvore. | O tesouro está nas raízes, e só um deles sabe. A rua inteira assiste e aposta.
+Um menino esbarra, pede desculpa e corre. Rápido demais. | {raiders:Batedor de carteiras}, com uma bolsa do grupo. Deixou cair a de outra pessoa, bem mais pesada.
+Uma {beast:fera} pequena mora na carroça de lixo e rosna para quem joga fora comida boa. | Mascote do bairro. Alimentá-la ganha a simpatia de todos os porteiros.
+Um cocheiro {undead:sem cabeça} pergunta, por gestos, o endereço de um banquete. | Leva qualquer um de graça até lá. O banquete foi há duzentos anos, e a mesa continua posta.
+
+# urban/hazard
+O beco termina em um muro que ontem não existia. | Alguém fechou a rua por um motivo. Do alto do muro se vê o motivo: um guarda dormindo e um cofre.
+Uma varanda carregada de vasos estala acima da multidão. | Cai em um minuto. Tirar as pessoas sem causar correria é médio.
+Fumaça em uma casa colada a outras vinte. | Incêndio no começo. Uma fila de baldes salva o quarteirão; faltam mãos e alguém que mande.
+Uma briga de taverna sai pela porta e cresce rua abaixo. | Atravessar sem levar uma cadeira é médio. Gritar "bebida grátis" muda a direção dela.
+A rua desaba em silêncio e mostra uma adega. | Túnel antigo sob o bairro. Há gente presa, garrafas inteiras e um corredor que segue.
+Uma procissão enche a avenida de parede a parede. | Uma hora parado ou por dentro dela, com vela na mão. Os batedores de carteira preferem a segunda opção.
+A água do chafariz deixou meia praça com dor de barriga. | Cano trocado com o do curtume. O encanador culpado está subindo no telhado para fugir.
+A guarda fecha os portões e confere rostos, um a um. | Procuram alguém parecido com um do grupo. Dificuldade média para explicar; fácil com um morador do lado.
+Carroças sem freio descem a ladeira do mercado. | Três delas. A calçada da esquerda tem portas abertas; a da direita, vidros.
+Uma névoa amarela sai das chaminés e não sobe. | A oficina de um alquimista errou a dose. Tosse por três ruas e riso incontrolável na quarta.
+As placas das ruas foram todas trocadas durante a noite. | Pegadinha de estudantes. Uma hora perdida, e os mensageiros também estão atrasados.
+O andaime da catedral balança com o vento e com os que ainda estão nele. | Quatro pedreiros. A corda mestra se solta em dez minutos; amarrá-la é médio, lá no alto.
+
+# urban/find
+Uma loja que vende só chaves, sem fechaduras à vista. | O dono escolhe uma para cada cliente. Ela serve, um dia, na hora certa.
+Um telhado com horta, rede e vista para todas as praças. | Os moradores emprestam por meia moeda. É o melhor posto de vigia do bairro.
+Uma porta azul em uma rua onde todas são pretas. | Refúgio. Quem bate e pede "um copo d'água" dorme em paz, e ninguém faz perguntas.
+Uma estátua com as mãos cheias de bilhetes. | Correio dos amantes e dos espiões. Um dos bilhetes é uma lista de nomes com preço.
+Uma escada em espiral desce dentro de um poço seco. | Teatro subterrâneo. Hoje tem peça sobre os últimos feitos do grupo, com exageros.
+Um relojoeiro com a vitrine parada na mesma hora. | Hora em que o rei morreu, não a oficial. Ele conta o resto a quem trouxer corda.
+Uma banheira pública de mármore, quente, quase vazia. | Todos ali falam a verdade, por costume. Um juiz e um ladrão jogam cartas na água.
+Um mural enorme com um rosto coberto de cal às pressas. | Molhar a parede revela quem era. Um passante apressa o passo.
+Um beco com brechó de aventureiros aposentados. | Equipamento usado, pela metade. As manchas contam histórias que a vendedora completa.
+Uma árvore plantada no meio da rua, com a rua desviada em volta. | Acordo com um espírito antigo. Quem pendura uma fita recebe um conselho em sonho.
+Um cofre em uma caçamba de entulho, ainda trancado. | De uma casa demolida ontem. Os herdeiros brigam na justiça e não sabem dele.
+Uma padaria que abre só de madrugada, com fila de gente importante. | O pão é bom, e a conversa da fila é melhor. Nobres e lixeiros dividem o banco.
+
+# urban/track
+Um risco de giz no canto de cada quinta porta. | {raiders:Ladrões} marcaram as casas vazias. A próxima é hoje à noite.
+Penas e tinta pela calçada, até uma janela aberta. | Um falsário saiu pelos telhados. A última página ainda está úmida e tem o selo do prefeito.
+Marcas de rodas pesadas que entram em uma rua sem saída. | A parede do fundo gira. O depósito atrás dela não paga imposto.
+Pelos cinzentos em todas as grades do porão. | {pack:Caçadores} usam a rede de esgoto. Só saem quando apagam os lampiões da rua.
+Cera de vela de um cemitério a outro, atravessando a cidade. | Um {undead:morto} visita a família, em ordem alfabética. Está na letra M.
+Flores que nasceram entre as pedras, em linha. | Uma {magical:criatura} atravessou a feira disfarçada. Comprou só maçãs e pagou com folhas.
+Queijo roído, livro roído, bota roída. | {vermin:Praga} com gosto variado. O ninho está atrás da biblioteca e é forrado de cartas.
+Uma lasca de sino, do tamanho de um prato, no meio da rua. | A {threat:ameaça} bateu na torre de noite. Os guardas dizem que foi o vento.
+Bilhetes iguais colados em portas de um só lado da rua. | Ordem de despejo falsa. Os {locals:moradores} da outra calçada já desconfiam de quem.
+Um gato gordo anda sempre um quarteirão à frente. | Segue a mesma rota do peixeiro e passa pela porta que o grupo procura.
+Marcas de dentes em um corrimão de ferro. | Uma {beast:fera} foi mantida presa ali, e a corrente está cortada por dentro da casa.
+Vinho na sarjeta, descendo devagar. | Um barril furado de propósito, para que alguém o seguisse até o porto.
+
+# underdark/encounter
+[[1d4+2]] {pack:caçadores sem olhos} param, viram a cabeça e escutam. | Só ouvem o que muda de ritmo. Água pingando, batida com uma colher, cobre os passos do grupo.
+Uma {beast:fera} pálida lambe as paredes de uma galeria, limpando o caminho. | Mansa enquanto comer. O musgo que ela procura cresce também nas mochilas úmidas.
+[[1d4+2]] {raiders:cobradores} bloqueiam a ponte com uma balança: paga-se o próprio peso em pedra útil. | Vendem para uma forja. Carvão, sal e minério valem; a balança mente a favor deles.
+Uma {locals:guia} carrega um lampião apagado e se recusa a acendê-lo. | Luz ali chama coisa grande. Ela conduz de mãos dadas e cobra por pergunta feita no caminho.
+Uma procissão {undead:de mineiros} bate as picaretas no compasso, sem tirar nada da rocha. | Procuram os que ficaram do outro lado do desabamento. Cavam bem, se alguém mostrar onde.
+Cogumelos da altura de um homem param de conversar quando o grupo chega. | São {magical:criaturas} tímidas. Falam por pólen: quem espirra acaba de contar um segredo.
+O teto se mexe. Inteiro. | {vermin:Praga} dormindo pendurada. Passam sem problema os que tamparem a luz e a boca.
+O eco devolve a voz do grupo com uma palavra a mais. | A {threat:ameaça} aprende a falar. A palavra é "aqui". Silêncio por meia hora a faz desistir.
+[[1d4]] {locals:mercadores} jogam dados sobre um caixão bem grande. | A carga está viva e paga a passagem. Convidam o grupo para a rodada e para não perguntar.
+Um menino {raiders:batedor} assobia três notas e some por um buraco. | Avisou o bando. A resposta vem de dois lados, com uma saída estreita ainda livre.
+Uma {beast:fera} do tamanho de uma carroça tapa o único túnel, roncando. | Tem cócegas no lado direito. Do outro lado dela sopra ar fresco.
+Uma dama {undead:de véu} oferece trocar um ano de vida por um ano de memória dela. | A lembrança vale: mostra a cidade antes de afundar, e as portas que ainda abrem.
+
+# underdark/hazard
+A chama do lampião fica azul e encolhe. | Ar ruim, mais pesado que o bom. Quem anda agachado desmaia primeiro. Subir dois metros resolve.
+A galeria se divide em sete, todas com a mesma corrente de ar. | Dificuldade média para achar a certa. As erradas voltam a este ponto em uma hora, sempre por outra boca.
+Um lago negro, sem margem, fundo de um palmo. Até não ser. | Há um degrau de vinte metros no meio. Uma pedra jogada à frente conta onde.
+A passagem estreita tanto que é preciso soltar o ar para caber. | Quem entra de mochila trava. De lado, um braço à frente, é fácil para o corpo e médio para a cabeça.
+O chão está coberto de um pó amarelo, macio como farinha. | Esporos. Andar arrastando os pés levanta menos. Um pano molhado no rosto basta.
+Um estrondo distante, depois um vento forte vindo de trás. | Desabou o caminho de volta. Quem entrar rápido na próxima câmara escapa da poeira.
+Cristais nas paredes zumbem e as bússolas dançam. | Meio dia sem direção. O zumbido é mais agudo do lado da saída.
+Pingos do teto fazem furos na pedra. | Ácido em gotas. Um escudo por cima da cabeça dura um corredor; uma capa, meio.
+A escuridão deste trecho não recua com a luz. | É um vapor grosso. Vinte metros com a mão na parede, onde há coisas que não são parede.
+Fios quase invisíveis cruzam o corredor na altura do pescoço. | Seda velha, afiada como arame. Uma vela à frente os queima um a um e avisa a dona.
+O fosso é fundo, e a escada foi feita para pernas três vezes maiores. | Descer é médio com corda. No sexto degrau há um nicho com ossos pequenos.
+A água do cantil começa a tremer em anéis. | Maré subterrânea: em dez minutos o túnel enche até o joelho; em vinte, até o teto.
+
+# underdark/find
+Uma floresta de cogumelos luminosos, com bancos e lixeira. | Parque de alguma cidade próxima. A luz rosa faz dormir bem; a verde, não.
+Uma cidade inteira esculpida de cabeça para baixo no teto. | As casas têm escada por dentro. Os antigos moradores andavam lá, e um poço vira o visitante.
+Uma porta com maçaneta morna e luz de sol por baixo. | Dá em um armário com uma lâmpada mágica. Quem o fez tinha saudade.
+Um elevador de cordas e contrapesos, parado entre dois andares. | Precisa de uma peça do tamanho de um punho. Consertado, poupa um dia de descida.
+Um mercado abandonado com preços riscados e trocados por ameaças. | Uma loja ainda fecha por dentro. Bom lugar para passar a noite, se é que é noite.
+Um rio cheio de barquinhos de papel, todos escritos. | Cartas da superfície, jogadas em um poço. Uma pede ajuda e tem data de ontem.
+Uma parede coberta de riscos em grupos de cinco. | Alguém contou onze anos. No último risco começa um túnel cavado à colher, que sai no próximo hex.
+Um lago tão parado que mostra estrelas. | Reflete o céu de cima, em tempo real. Serve para saber a hora e quem voa hoje.
+Uma forja quente, sem ferreiro, com uma encomenda pela metade. | O calor vem da rocha. Usada com respeito, conserta qualquer metal; roubada, esfria.
+Um cofre de pedra com a fechadura do lado de dentro. | Bater três vezes funciona. Quem está lá prefere continuar, mas vende mapas pela fresta.
+Um jardim de ossos arrumados em flores. | Obra de um vigia sozinho. Aceita elogios e conta quem passou em troca de um osso novo.
+Uma coluna que sobe e some, morna, com um pulso lento. | Raiz de uma árvore da superfície. Cortada, dá água doce e uma visita zangada.
+
+# underdark/track
+Marcas de giz em cada esquina, com a mesma letra trêmula. | Um perdido marcou o caminho. Na quarta esquina as marcas já são de outra mão.
+Limo raspado em uma faixa da largura de um ombro. | {pack:Predadores} passam rente à parede. O outro lado do corredor nunca é usado, e há motivo.
+Uma casca vazia, fina, do tamanho de um boi. | A {beast:fera} trocou de pele. Está mole, lenta e escondida a um túnel daqui.
+Trilhos de ferro novos, sem ferrugem, em uma mina velha. | {raiders:Escavadores} trabalham sem licença. O carrinho desce sozinho e poupa uma hora.
+Conchas enfileiradas em um lugar sem mar. | {locals:Moradores} marcam água boa. Virada para baixo, quer dizer que secou.
+Uma pegada em cera de vela a cada três metros. | Um {undead:morto} carrega a própria vela. Onde ela pinga, os outros mortos não pisam.
+Pedras flutuam a um palmo do chão, em fila. | Rastro de uma {magical:criatura} distraída. Seguram o peso de uma pessoa, por pouco tempo.
+A madeira das escoras virou renda. | {vermin:Cupins} da rocha. Este túnel cai em dois dias. O barulho de mastigar vem da esquerda.
+O corredor é redondo demais, liso demais. | A {threat:ameaça} o abriu com o corpo. Ainda está morno para baixo e frio para cima.
+Uma linha de sal atravessa a galeria, com um único pedaço falho. | Barreira contra algo que já passou. Refazer a linha com o próprio sal protege o acampamento.
+Caroços de fruta da superfície, frescos. | Há uma subida perto. Quem comeu tinha pressa e não gosta de escadas.
+Dois conjuntos de pegadas entram na câmara. Um sai, mais fundo. | Um carregou o outro. O carregado deixou cair, de propósito, uma chave.
+
+# underdark/weather
+Ar parado e fresco, gotas ao longe. | Viagem normal. O som de um passo chega a três túneis.
+Corrente de ar constante, sempre da esquerda. | Viagem normal e boa para se guiar. Cheiros chegam antes dos donos.
+Neblina baixa até os joelhos. | Viagem normal, com o chão invisível. Quem é baixo sofre mais.
+Calor subindo do piso. | Os cantis acabam na metade do dia. Há fogo ou lava dois níveis abaixo.
+Chuva dentro da caverna. | O teto chora depois de tempestade na superfície. Metade do avanço e água limpa à vontade.
+Pólen luminoso flutuando. | Dá para andar sem lampião. Também dá para ser visto sem lampião.
+Tremores leves de hora em hora. | Viagem normal, com um túnel bloqueado e outro recém-aberto.
+Escuridão pesada, que encolhe as chamas. | Toda luz alcança metade. Quem vê no escuro também enxerga mal hoje.
+Vento que geme com sílabas. | Viagem normal. Vigias dormem mal e juram ter ouvido o próprio nome.
+Cheiro de maresia, sem mar. | Um lago subterrâneo subiu. Túneis baixos estão fechados por um dia.
+Poeira fina cai do teto sem parar. | Metade do avanço para proteger olhos e comida. Todo rastro fica perfeito.
+Silêncio total. Até as gotas pararam. | Tudo o que vive aqui está escondido. A viagem é rápida, e o motivo não é bom.
+
+# fey/encounter
+[[1d4+2]] {pack:cães de orelhas vermelhas} param diante do grupo e se curvam. | Caçam para uma corte. Quem se curva de volta vira convidado; quem corre, a caça.
+Uma {beast:fera} coberta de flores chora porque ninguém lembra o aniversário dela. | É hoje, como todos os dias. Cantar com vontade rende uma flor que nunca murcha.
+[[1d4+2]] {raiders:salteadores} de chapéu com pluma roubam apenas adjetivos. | O grupo fica sem "corajoso" ou "bonita" até o anoitecer. Aceitam rimas como resgate.
+Um {locals:porteiro} da altura de um joelho pede convite para a floresta. | A lista está em ordem de cor favorita. Mentir a cor o ofende; perguntar a dele, o derrete.
+Um cavaleiro {undead:de armadura vazia} guarda uma ponte por amor e já esqueceu o nome dela. | O nome está gravado do lado de dentro do elmo. Ler em voz alta o liberta.
+Uma {magical:dama} oferece um presente, com um sorriso um pouco grande demais. | Aceitar cria dívida; recusar, ofensa. Trocar por algo de igual valor é a saída.
+Borboletas pousam em cada um e levam uma cor da roupa. | {vermin:Praga} encantadora. Com três cores a menos, a pessoa também começa a desbotar.
+O riso para. Todas as flores se fecham na mesma respiração. | A {threat:ameaça} vem passear. Quem estiver parado, de braços erguidos, passa por árvore.
+Um julgamento de {locals:sapos} em toga aponta o grupo como testemunha. | O réu é uma chaleira. Qualquer depoimento serve, contanto que não tenha a letra A.
+[[1d4+1]] {raiders:crianças perdidas} exigem uma história antes de dormir, com arcos apontados. | Ninguém ali cresce. Dormem na parte triste, e a trilha se abre.
+Uma {beast:fera} de galhada brilhante convida, com o focinho, a montar. | Leva ao lugar que a pessoa mais quer ver, não ao que precisa. A volta é a pé.
+Uma festa sem fim, com um tocador {undead:exausto} de olhos suplicantes. | Morreu tocando e não pode parar. Um substituto por três músicas basta para ele descansar.
+
+# fey/hazard
+Um anel de cogumelos com música ao centro. | Uma dança ali dura cem anos do lado de fora. Puxar pela roupa, sem pisar dentro, é médio.
+Frutas perfeitas, já descascadas, em um prato de prata. | Quem come não consegue ir embora do hex até lavar três pratos.
+A trilha vai para onde se olha e não para onde se anda. | Andar de olhos fechados, com alguém descrevendo o destino errado, funciona.
+O sol se põe quando alguém boceja. | A noite dura até o último dormir. Manter todos acordados até o próximo marco é médio.
+Um riacho que responde a perguntas com perguntas. | Quem responde três seguidas esquece a primeira que fez. Atravessar calado é fácil.
+As sombras de todos ficaram para trás, brincando. | Sem sombra, o frio dói. Elas voltam se o jogo delas for vencido: esconde-esconde.
+Um jardim de roseiras muito educadas, que pedem para ser cheiradas. | Pólen de sinceridade. Por uma hora, ninguém consegue guardar segredo.
+Neve morna cai de baixo para cima. | Puxa o que for leve: chapéus, mapas, gente pequena. Pedras no bolso ajudam.
+Uma ponte cobra um nome para deixar passar. | O nome dado some da memória dos outros. O de um inimigo é ótima ideia, e ela sabe disso.
+O caminho está cheio de portas em pé, todas entreabertas. | Uma leva adiante, onze ao começo. A certa é a que não quer ser aberta.
+A grama cresce um palmo a cada elogio. | Em cinco minutos de conversa gentil, ninguém enxerga mais. Insultos carinhosos a aparam.
+Um espelho d'água mostra uma versão melhor de cada um. | Ela convida para trocar de lugar. Jogar uma pedra quebra o encanto e fere o orgulho.
+
+# fey/find
+Uma mesa posta para o chá, com cadeiras de tamanhos absurdos. | Quem senta na cadeira errada encolhe ou cresce até o próximo gole. O chá cura.
+Uma feira ao luar, em pleno dia, onde nada custa dinheiro. | Aceitam um riso, um medo, a cor dos olhos. A troca é justa e não tem devolução.
+Uma casa feita de cartas de baralho, com luz na janela. | Aguenta tudo, menos vento de porta batida. A moradora lê o futuro e trapaceia.
+Uma escada de cristal que só tem degraus para quem sobe cantando. | Do alto se vê o mundo comum, bem pequeno, e a porta mais próxima para ele.
+Um lago de tinta com juncos que são penas. | O que se escreve com elas acontece, se couber em três palavras. Cada pena serve uma vez.
+Um ovo pintado com o retrato de alguém do grupo. | Quebra quando a pessoa mente. Dentro há um passarinho com a voz dela.
+Uma cama de musgo com um travesseiro bordado: "depois eu explico". | Uma hora de sono vale oito. Outra pessoa sonha o que sobrou.
+Um relógio que marca estações, parado em um quase-outono. | Mover o ponteiro muda o clima do hex por um dia. A corte repara.
+Um pote de vidro com uma briga dentro, ainda gritando. | Alguém a guardou para depois. Aberto, contagia todos ao redor.
+Uma árvore com frutos em forma de palavras. | A de cada um é a que faltou dizer. Comida, sai pela boca na hora, para quem estiver perto.
+Uma encruzilhada com um poste, e o poste é simpático. | Sabe todas as direções e só mente uma vez por conversa, e sempre avisa depois.
+Um teatro de fantoches sem ninguém atrás do pano. | Encena o que acontece neste instante em outro lugar. Aplaudir muda o ato.
+
+# fey/track
+Pegadas de cervo que viram pegadas de sapato fino. | Um {magical:nobre} voltou de um passeio. A corte fica no fim, e está de portas abertas.
+Fitas de seda amarradas, cada nó com um perfume. | Convite para uma caçada. Quem segue pelo cheiro de rosa é caçador; pelo de menta, caça.
+Migalhas de bolo que nenhum bicho comeu. | Isca. Leva à cozinha de uma {threat:ameaça} de avental.
+Um fio de prata esticado entre duas estações. | Um lado é verão, o outro inverno. {locals:Fronteiriços} vivem em cima dele e vendem casacos e leques.
+Uivos em harmonia de quatro vozes. | {pack:Cães} da corte ensaiam. Estão longe, e cantam mais perto quando caçam.
+Folhas arrumadas por cor, com uma fora do lugar. | A dona arruma a floresta. Pôr a folha certa ganha a gratidão dela; bagunçar, não.
+Uma risada que ficou presa em um arbusto. | {raiders:Ladrões de adjetivos} passaram. O arbusto repete a piada, que é boa.
+Asas de papel perdidas pelo chão. | {vermin:Praga} de contos. Comem finais de livros e deixam todos sem saber o que houve.
+Cascas de noz com móveis minúsculos dentro. | Mudança recente de um povo pequeno. Fogem de uma {beast:fera} que só quer brincar.
+Uma luva de ferro segurando uma rosa fresca. | De um {undead:cavaleiro} fiel. Ele deixa uma por dia, no ponto onde a perdeu.
+Três caminhos com a mesma placa: "por aqui não". | O do meio está triste por ninguém acreditar nele. É o certo.
+Um rastro de notas musicais, visíveis na luz baixa. | Assobiadas na ordem, abrem a colina. Na ordem inversa, fecham com quem estiver dentro.
+
+# fey/weather
+Primavera perfeita, com trilha sonora. | Viagem normal. O tempo lá fora passa um pouco mais devagar.
+Chuva de pétalas. | Viagem normal. Quem pega uma no ar pode refazer um erro pequeno hoje.
+Quatro estações em quatro horas. | Metade do avanço, por causa das trocas de roupa.
+Sol e lua juntos, sem se falarem. | Viagem normal. Metade das sombras aponta para o lado errado.
+Vento que conta fofocas. | Viagem normal. Um segredo do grupo chega ao próximo encontro antes dele.
+Crepúsculo o dia inteiro. | Viagem normal. Ninguém sabe a hora, e as flores noturnas estão abertas.
+Nevoeiro com cheiro de bolo. | Metade do avanço. Seguir o cheiro nunca é boa ideia.
+Chuva seca, que molha só lembranças. | Viagem normal. Cada um revive uma tarde boa e perde uma ruim.
+Geada em desenhos de renda. | Viagem normal. A corte do inverno está por perto e de bom humor.
+Trovões que parecem aplausos. | Viagem normal. Quem fez algo bonito hoje recebe sorte; os outros, vaia.
+Nuvens baixas, macias, em que dá para subir. | O dobro do avanço por cima, com um salto de fé a cada nuvem.
+Tempestade de cores. | Sem viagem por [[1d4]] horas. Depois dela, algo do grupo mudou de cor para sempre.
+
+# shadow/encounter
+[[1d4+2]] {pack:cães sem corpo} são só pegadas aparecendo na poeira, em círculo. | A luz os desenha. Um lampião no chão, no centro, mostra onde bater e onde fugir.
+Uma {beast:fera} cinzenta anda de um lado para o outro diante de um portão que não existe mais. | Espera o dono. Um casaco velho dele, na cerca, a acalma e abre caminho.
+[[1d4+2]] {raiders:ladrões de lembranças} usam lenços pretos e frascos na cintura. | Cobram a tarde mais feliz de um do grupo. Os frascos quebrados devolvem tudo aos donos.
+Uma {locals:lavadeira} esfrega no rio as roupas de quem vai morrer amanhã. | Reconhecer uma peça é aviso. Ajudar a torcer o pano, com educação, ganha um dia a mais.
+Uma fila de {undead:mortos} espera diante de um guichê fechado, com senhas na mão. | O funcionário também morreu. Alguém que carimbe papéis por uma hora vira santo local.
+Um violinista oferece tocar a dor de cada um, para que doa do lado de fora. | {magical:Criatura} melancólica e gentil. A música alivia, e atrai quem se alimenta dela.
+Mariposas cobrem todos os lampiões ao mesmo tempo. | {vermin:Praga} que bebe luz. Restam dois minutos; uma chama coberta com pano escuro escapa.
+O nevoeiro abre caminho para alguém muito educado e muito alto. | A {threat:ameaça} convida para jantar. O convite não é uma pergunta, mas o atraso é tolerado.
+Uma aldeia onde os {locals:moradores} falam sussurrando e fecham as janelas antes do sino. | Às nove, a rua pertence a outra coisa. Oferecem o sótão, com medo e boa vontade.
+[[1d4+1]] {raiders:coveiros} desenterram um caixão que pede, abafado, para ficar. | Vendem para um médico. O enterrado paga mais, com o que levou no bolso.
+Uma carruagem para, a porta se abre, e a {beast:fera} atrelada pede desculpas com o olhar. | Leva à mansão mais próxima. Dentro há uma manta quente e uma segunda porta, para quem saltar.
+Um retrato vazio em uma parede em pé, e a {undead:mulher} do quadro sentada na grama. | Saiu para tomar ar. Aceita companhia, e sabe todas as passagens da casa que caiu.
+
+# shadow/hazard
+As cores somem, uma por hora, começando pelo vermelho. | Sem nenhuma, ninguém sente vontade de nada. Um objeto muito querido segura uma cor.
+O nevoeiro devolve o grupo ao mesmo portão, três vezes. | Quer companhia. Prometer voltar, e deixar um objeto como garantia, abre a estrada.
+A chama está acesa e não aquece nem clareia. | Trecho faminto de luz. Quarenta passos, de mãos dadas, com um a menos na contagem de vozes.
+Um cemitério com covas abertas do tamanho de cada um. | Só puxam quem olha para dentro. Olhar para o céu é fácil, tropeçar também.
+Um choro de criança dentro do poço. | Não há criança. A corda desce sozinha e dá um laço bonito.
+A escada da casa tem um degrau a mais na descida. | O extra leva a um porão que não é daqui. Contar em voz alta evita.
+O próprio reflexo se atrasa meio segundo. | Por uma hora, ele pode soltar a mão. Cobrir vidros e lâminas é prudente.
+Uma cerca de ferro torta, com hera negra que se enrola em quem suspira. | Aperta a cada lamento. Uma risada, mesmo ruim, faz com que ela solte.
+A estrada está coberta de cartas não enviadas. | Ler uma prende o leitor na tristeza de outro por dez minutos. São boas cartas.
+Os relógios andam para trás, e as feridas de ontem se abrem. | Vinte minutos até a colina. Parar os relógios à força para o efeito, e chama o dono deles.
+Um sino toca dentro da cabeça de cada um, em horas diferentes. | Quem ouve a décima segunda batida dorme em pé. Conversar sem parar segura até a saída.
+O chão do salão é uma pintura de chão. | Embaixo dela há uma queda e um andar inteiro, com festa. As bordas são pedra de verdade.
+
+# shadow/find
+Uma mansão iluminada, com o nome do grupo na lista de hóspedes. | Quartos limpos e jantar quente. A conta vem em perguntas, e a última é sobre arrependimento.
+Um campo de lanternas acesas, cada uma com um nome e uma data. | Vidas de agora. A luz que treme pode ser protegida com as mãos, e a pessoa melhora.
+Um piano que toca a música favorita de quem já morreu. | Enquanto tocar, essa pessoa ouve o que se diz perto dele. A melodia dura quatro minutos.
+Uma biblioteca com a história de cada um, faltando o último capítulo. | Arrancar uma página muda o passado de leve. A bibliotecária acorda com papel rasgado.
+Uma figueira seca com um balanço e uma tarde de sol só embaixo dela. | Um lugar feliz que alguém não quis soltar. Descanso completo, com data para acabar.
+Uma loja de máscaras, sem vendedor, com um espelho que julga. | A certa engana os mortos por um dia. A errada não quer sair do rosto.
+Um portão de cemitério, com o cemitério do lado de fora. | O lado de dentro é do tamanho de uma sala e é seguro. É o resto do mundo que está enterrado.
+Um barco preto, almofadado, com duas moedas no assento. | Atravessa qualquer água, inclusive as que não são água. As moedas devem voltar ao lugar.
+Uma torre de relógio com um quarto cheio de despertadores parados. | Cada um guarda uma última hora. Dar corda em um chama o dono para conversar.
+Um caderno com o desenho do grupo chegando aqui. | Todas as páginas seguintes estão em branco, menos uma, que alguém rasurou com raiva.
+Um jardim de estátuas cobertas com lençóis. | Uma respira. É uma ladra esperta, escondida faz três dias, e conhece a casa toda.
+Um poço que devolve o que se perdeu há muito tempo. | Uma coisa por pessoa. Ele escolhe, e quase sempre acerta o que mais dói e mais cura.
+
+# shadow/track
+Rosas negras em cada porta de uma rua vazia. | A {threat:ameaça} marca as casas que visitou. Uma das portas ainda não tem flor.
+Pegadas na poeira que só vão até a metade do salão. | Um {undead:morto} atravessou o chão ali. Embaixo há um cômodo sem porta.
+Uma fileira de velas apagadas, todas com o pavio cortado no mesmo ponto. | {locals:Moradores} fizeram a vigília até o fim. O morto não veio, e ainda pode vir.
+Um lenço bordado com iniciais, outro adiante, outro. | {raiders:Ladrões de lembranças} deixam cair o que não vale. Uma das iniciais é de alguém do grupo.
+Marcas de garras do lado de dentro de uma porta de igreja. | Uma {beast:fera} foi trancada ali por precaução. Alguém a soltou por pena.
+Frio em linha reta, com um passo de largura. | Caminho dos {pack:cães sem corpo}. Andar ao lado dele, nunca em cima, é seguro.
+Uma valsa ao longe, sempre a mesma volta. | Um baile de uma {magical:criatura} teimosa. Os convidados não podem parar, e um deles pede ajuda com os olhos.
+Tecido roído com cuidado em volta dos bordados. | {vermin:Traças} que comem nomes. Quem perde as iniciais demora a responder quando chamado.
+Terra fresca de cemitério em degraus limpos. | Alguém voltou para casa ontem. A mesa tem um prato a mais e ninguém estranhou.
+Cartazes de desaparecido com o rosto do próprio grupo. | Impressos amanhã. A tinta ainda está molhada, e o endereço é de um hex vizinho.
+Um corvo repete um nome em cada cruzamento e espera resposta. | Procura o herdeiro de uma casa. Dizer "não sou eu" três vezes o convence do contrário.
+Uma bengala bate no calçamento, sem pressa, uma rua atrás. | Um cego muito velho, vivo, que mora ali e sabe onde não pisar.
+
+# shadow/weather
+Cinza sem sol, sem chuva, sem vento. | Viagem normal. Nada projeta sombra, a não ser o que deveria preocupar.
+Nevoeiro de lã. | Metade do avanço. Quem se separa por dez passos se separa mesmo.
+Garoa que não molha, mas gela. | Viagem normal. Fogueiras pedem o dobro de lenha.
+Noite no meio do dia, por [[1d4]] horas. | Viagem normal com luz. Portas que ficam trancadas de dia se abrem.
+Vento que apaga chamas uma a uma. | Viagem normal. Uma lanterna fechada vale mais que ouro.
+Lua enorme e baixa. | Viagem normal. Dá para ler sem vela e ver longe; tudo aqui também vê.
+Folhas secas caindo onde não há árvore. | Viagem normal. Cada um sente falta de alguém, com nome e rosto.
+Trovoada distante que não chega. | Viagem normal. Os moradores se recolhem mesmo assim, e têm razão.
+Chuva preta. | Metade do avanço. Mancha a roupa em formas que parecem rostos.
+Ar parado de quarto fechado. | Viagem normal. Falar alto dá vergonha, e o som não vai longe.
+Neve de cinza, em silêncio. | Viagem normal, com rastros perfeitos. Alguns começam sozinhos ao lado dos do grupo.
+Um raio de sol, um só, andando pela paisagem. | O dobro do avanço para quem andar dentro dele. Os mortos não o atravessam.
+
+# any/weather
+Manhã limpa, ar frio, visibilidade perfeita. | Viagem normal. Do ponto mais alto dá para reconhecer dois hexes vizinhos.
+Céu fechado e parado, da cor de chumbo. | Viagem normal. Sem sol, é mais difícil se orientar. A chuva vem amanhã.
+Garoa que mal se sente, mas que encharca até o pão. | Viagem normal. Papel, corda de arco e pavio precisam de cuidado. O barro guarda pegadas até a noite.
+Chuva pesada com vento lateral. | Metade do avanço do dia. Fogo só em abrigo. Rios sobem até amanhã.
+Tempestade com raios desde o meio da tarde. | Viajar é perigoso. Barulho nenhum é ouvido de longe, o que vale para os dois lados.
+Névoa densa até o meio do dia. | Encontros acontecem de perto. Fácil se esconder e fácil se perder.
+Ar parado e abafado, com insetos por toda parte. | Os cantis acabam na metade do dia. Quem viaja de madrugada anda o mesmo sem sofrer.
+Vento forte e seco, que apaga tochas. | Flechas desviam e gritos se perdem. Cheiros viajam longe a favor do vento.
+Geada ao amanhecer, com o chão estalando sob os pés. | Pode-se ouvir qualquer um chegando, inclusive o grupo. Água parada amanhece coberta de gelo.
+Um halo claro em volta do sol, o dia inteiro. | Viagem normal. Os velhos dizem que o tempo vira em dois dias, e acertam.
+Pancadas curtas entre horas de sol. | Viagem normal. O chão molhado mostra rastros perfeitos, inclusive os do grupo.
+Nuvens de uma cor estranha giram devagar em um ponto só. | Tempo comum em todo o resto. Há magia, incêndio ou coisa pior embaixo daquele ponto.
+
+# any/travel
+A estrada está melhor do que o mapa promete. | O grupo ganha duas horas e escolhe: avançar mais ou descansar cedo.
+Uma ponte caiu, e o desvio está marcado com uma placa torta. | O desvio custa três horas. Atravessar pelas vigas é médio e arriscado para animais.
+Um animal de carga empaca e nada o convence. | Sentiu algo que o grupo não viu. Se esperarem dez minutos, o perigo cruza a trilha à frente.
+Uma tira arrebenta e metade da bagagem rola barranco abaixo. | Recuperar leva uma hora. Deixar para trás custa rações, à escolha do mestre.
+Um atalho bem visível corta o morro. | Verdadeiro. Economiza três horas, mas atravessa terras de alguém que não gosta de visitas.
+O mapa mostra uma vila onde só há mato. | O mapa está certo, mas é antigo. Restam o poço e uma família teimosa.
+Alguém do grupo reconhece o lugar, sem nunca ter vindo aqui. | Já o viu pintado, sonhado ou descrito por um parente. O jogador diz qual, e sabe um detalhe útil.
+Uma caravana parada bloqueia a passagem, com discussão em voz alta. | Eixo quebrado. Ajudar leva uma hora e rende carona, jantar ou notícias.
+Sapatos gastos, bolhas, silêncio. O dia rende pouco. | Quem contar uma boa história ou cantar levanta o ânimo. Sem isso, a noite não rende descanso completo.
+Uma encruzilhada com oferendas frescas. | Deixar uma moeda é costume. Quem deixa encontra o caminho certo na próxima dúvida.
+O grupo acha as próprias pegadas da véspera. | Alguém guiou mal. Perdem meio dia ou aceitam um rumo novo, que leva a um achado.
+Trecho tranquilo, com sombra, água e pássaros. | Nada acontece. Pergunte a um jogador no que o personagem pensa quando tudo está quieto.
+
+# any/camp
+A fogueira estala e as fagulhas sobem todas para o mesmo lado, sem vento. | Alguém dorme enterrado bem ali embaixo. Mudar a fogueira de lugar resolve.
+No segundo turno, algo fareja a lona da barraca do lado de fora. | Um animal procura sal. Couro suado e cabos de arma são o que ele quer lamber.
+Alguém fala dormindo, em uma língua que não conhece. | É um recado do lugar. Quem traduzir descobre o nome antigo do hex e uma direção.
+Ninguém acha o pacote de comida, e todos juram que estava aqui. | Está no fundo da mochila errada. Descobrir antes de brigar poupa o humor do grupo.
+Um viajante pede para dividir o fogo e não faz perguntas. | É o que parece: um cansado. Sai antes do amanhecer e deixa algo útil no lugar da cama.
+Uma barraca desaba no meio da noite, com gente dentro. | Uma estaca foi roída. Ninguém se fere, mas uma mochila sumiu a poucos passos dali.
+O céu se enche de estrelas cadentes. | Quem estiver de guarda pode fazer um pedido em voz alta. Decida se algo ouviu.
+Uma música muito baixa vem do escuro e para quando alguém se levanta. | Vem de um instrumento esquecido no mato, tocado pelo vento. Funciona bem.
+Quem dorme mais perto das árvores acorda com folhas trançadas no cabelo. | Uma criatura tímida gostou da visita. Uma fita deixada no galho é respondida na noite seguinte.
+O guarda cochilou. A fogueira foi alimentada por outra pessoa. | Há pegadas leves e nada falta. Alguém protege o grupo e não quer ser visto.
+Chove dentro da barraca, mas não fora dela. | O lugar foi mal escolhido: um espírito se ofendeu. Pedir desculpas basta.
+Noite calma. O café está pronto quando o último acorda. | Descanso perfeito. Pergunte aos jogadores quem levantou cedo e por quê.
+
+# any/travelers
+Uma vendedora de facas afia lâminas de graça e ouve muito bem. | Vende também o que ouve. Não mente, só escolhe para quem conta.
+Três irmãs carregam uma porta. | Mudança. A porta é da casa da mãe e abre qualquer batente em que seja encaixada, uma vez por dia.
+Um juiz itinerante procura três pessoas idôneas para um júri rápido. | O caso é um porco roubado. O veredito do grupo vira lei na região.
+Um homem anda de costas e pede que avisem se houver buracos. | Aposta que chega à capital assim. Faltam dois dias e muita gente apostou contra.
+Uma trupe de músicos discute se o próximo povoado gosta de tragédias. | Não gosta. Saíram de lá corridos, no ano passado, com outro nome.
+Uma soldada escolta um prisioneiro, e os dois riem da mesma piada. | Ela pretende soltá-lo na fronteira. Precisa de testemunhas para a "fuga".
+Um cartógrafo compra correções para o mapa dele. | Paga por hex bem descrito. O mapa tem uma área em branco que ele não explica.
+Um menino leva um ganso pela coleira e o trata por "senhor". | O ganso é um nobre local, por enquanto. O menino é o único que acredita nele.
+Uma médica com a bolsa vazia volta de uma vila em quarentena. | Precisa de álcool, panos e gente sem medo. Não é magia: é a água do poço.
+Um casal de velhos viaja para ver o mar pela primeira vez. | Têm mais dinheiro do que mostram e já foram seguidos duas vezes.
+Um cobrador de impostos perdeu o cavalo, a escolta e o bom humor. | Perdoa dívidas por escrito em troca de escolta. O selo é verdadeiro.
+Alguém igual a um membro do grupo passa apressado e desvia o olhar. | Usa o rosto dele há meses. Deve favores e dinheiro com esse nome.
+
+# any/rumors
+"O velho moleiro voltou a moer à noite. Mas a gente enterrou o moleiro." | Meia verdade. É o filho, trabalhando escondido para pagar uma dívida.
+"Não durma na estalagem do cruzamento se o seu quarto for o quatro." | Verdade. O quarto quatro tem uma passagem que o dono não conhece.
+"Quem achar o cachorro da condessa fica rico." | Verdade, mas o cachorro fugiu por um bom motivo e sabe onde está um corpo.
+"Os soldados estão comprando pás. Só pás." | Verdade. Procuram algo enterrado e não sabem em que hex.
+"Vi uma luz no alto, três noites seguidas, sempre piscando igual." | É um código. Quem anotar o ritmo lê: "mandem comida".
+"A chuva deste ano tem gosto." | Mentira de vendedor de água. Mas em um hex vizinho é verdade.
+"Tem um dragão nas terras do norte, e ele aceita encomendas." | Exagero. Há uma {threat:criatura poderosa} que troca favores e cobra caro.
+"A noiva desistiu, o noivo desistiu, e a festa vai acontecer do mesmo jeito." | Verdade. As famílias já pagaram. Qualquer um pode entrar e metade da região estará lá.
+"Pagam bem por dentes. Qualquer dente." | Verdade e desagradável. O comprador arma um boneco com eles e espera que ande.
+"O capitão da guarda é um impostor." | Falso. Quem espalha é o impostor, que quer o lugar dele.
+"Tem um caminho que só aparece quando você volta." | Verdade. Encurta a viagem pela metade para quem refaz uma rota já feita.
+"Se ouvir seu nome no mato, não responda na primeira vez." | Verdade. Na segunda é gente. Na terceira é urgente.
+
+# any/twist
+Um terceiro grupo chega no pior momento e entende tudo errado. | Tem [[1d6+2]] pessoas e boas intenções. Falar primeiro evita a briga.
+O que parecia inimigo pede ajuda. | Está fugindo de algo maior, que chega em três rodadas ou três minutos.
+Uma nuvem de poeira, fumaça ou neblina cobre a cena inteira. | Ninguém vê além de cinco passos por [[1d4]] rodadas. Quem estava perdendo aproveita.
+Uma arma, corda ou alça se parte na pior hora. | É de quem estiver com mais pressa. O outro lado também percebe e ri, ou aproveita.
+Um aliado reconhece alguém do outro lado. | Parente, credor ou antigo amor. Dá para negociar, mas o aliado hesita.
+O chão, a ponte ou o teto começa a ceder. | Aguenta mais [[1d4+1]] rodadas. Todos percebem ao mesmo tempo.
+Uma criança aparece correndo atrás de um bicho de estimação. | Não percebe o perigo. O bicho corre para o pior lugar possível.
+O silêncio cai de repente: nem vento, nem insetos. | Magia ou {threat:algo muito maior} por perto. Magias com fala falham por um minuto.
+O prêmio não está onde deveria estar. | Alguém chegou antes. O rastro tem menos de uma hora.
+Um animal do grupo se solta e dispara. | Leva parte da carga. Se seguido, acha água, comida ou uma saída.
+Alguém cumpre a promessa errada na hora errada. | Um NPC que devia um favor aparece para pagar, e isso atrapalha o plano.
+Tudo dá certo, fácil demais. | Queriam que o grupo chegasse até aqui. Decida quem, e mostre um sinal disso.

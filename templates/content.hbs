@@ -1,0 +1,34 @@
+<section class="ahp-notes">
+  {{#if image}}<button type="button" class="ahp-image-button" data-open-image title="{{ahpT "Ampliar imagem"}}" aria-label="{{ahpT "Ampliar imagem"}}"><img class="ahp-notes-image" data-image src="{{image}}" alt="{{name}}"><span><i class="fa-solid fa-magnifying-glass-plus"></i></span></button>{{/if}}
+  {{#if description}}
+  <article class="ahp-text-block">
+    <button type="button" class="ahp-detach" data-detach="description" title="{{ahpT "Abrir em janela separada"}}" aria-label="{{ahpT "Abrir em janela separada"}}"><i class="fa-solid fa-up-right-from-square"></i></button>
+    <div class="ahp-rich">{{{description}}}</div>
+  </article>
+  {{/if}}
+  {{#each reveals}}
+  <article class="ahp-text-block ahp-reveal">
+    <button type="button" class="ahp-detach" data-detach="{{id}}" title="{{ahpT "Abrir em janela separada"}}" aria-label="{{ahpT "Abrir em janela separada"}}"><i class="fa-solid fa-up-right-from-square"></i></button>
+    <div class="ahp-rich">{{{html}}}</div>
+  </article>
+  {{/each}}
+  {{#if secrets}}
+  <h3><i class="fa-solid fa-lock"></i> {{ahpT "Segredos"}}</h3>
+  {{#unless published}}<small class="ahp-secret-hint">{{ahpT "Este pin ainda é um rascunho: os jogadores só verão os segredos revelados depois da publicação."}}</small>{{/unless}}
+  {{#each secrets}}
+  <article class="ahp-secret {{#if revealed}}ahp-revealed{{/if}}">
+    <div class="ahp-secret-head">
+      <strong>{{condition}}</strong>
+      <span class="ahp-secret-state {{#if revealed}}ahp-revealed{{/if}}">{{#if revealed}}{{ahpT "Revelado"}}{{else}}{{ahpT "Oculto"}}{{/if}}</span>
+      <button type="button" data-toggle-secret="{{id}}"><i class="fa-solid {{#if revealed}}fa-eye-slash{{else}}fa-eye{{/if}}"></i> {{#if revealed}}{{ahpT "Ocultar"}}{{else}}{{ahpT "Revelar"}}{{/if}}</button>
+      <button type="button" data-detach="{{id}}" title="{{ahpT "Abrir em janela separada"}}" aria-label="{{ahpT "Abrir em janela separada"}}"><i class="fa-solid fa-up-right-from-square"></i></button>
+    </div>
+    <div class="ahp-rich">{{{html}}}</div>
+  </article>
+  {{/each}}
+  {{/if}}
+  {{#if canEdit}}<button type="button" class="ahp-journal-button" data-edit><i class="fa-solid fa-pen"></i> {{ahpT "Editar"}}</button>{{/if}}
+  {{#if empty}}<p class="ahp-secret-hint">{{ahpT "Este pin ainda não tem anotações."}}</p>{{/if}}
+  {{#if journal}}<button type="button" class="ahp-journal-button" data-open-journal><i class="fa-solid fa-book-open"></i> {{ahpT "Abrir diário"}}: {{journal}}</button>{{/if}}
+  {{#if canCreateJournal}}<button type="button" class="ahp-journal-button" data-create-journal><i class="fa-solid fa-book-medical"></i> {{ahpT "Criar diário deste pin"}}</button>{{/if}}
+</section>

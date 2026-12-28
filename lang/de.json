@@ -1,0 +1,328 @@
+{
+  "AHA": {
+    "Close": "Schließen",
+    "Save": "Speichern",
+    "Terrain": "Gelände",
+    "Terrains": {
+      "any": "Jedes Gelände",
+      "forest": "Wald",
+      "jungle": "Dschungel",
+      "plains": "Ebene",
+      "hills": "Hügel",
+      "mountain": "Gebirge",
+      "swamp": "Sumpf",
+      "desert": "Wüste",
+      "wasteland": "Ödland",
+      "volcanic": "Vulkanland",
+      "tundra": "Tundra und Eis",
+      "coast": "Küste",
+      "water": "Fluss und See",
+      "sea": "Offenes Meer",
+      "urban": "Stadt",
+      "underdark": "Unterreich",
+      "fey": "Feenreich",
+      "shadow": "Schattenreich"
+    },
+    "Types": {
+      "encounter": "Begegnung",
+      "hazard": "Gefahr",
+      "find": "Fund",
+      "track": "Spur",
+      "weather": "Wetter",
+      "travel": "Reise",
+      "camp": "Lager",
+      "travelers": "Reisende",
+      "rumors": "Gerüchte",
+      "twist": "Komplikation"
+    },
+    "Roles": {
+      "pack": "Rudelräuber",
+      "beast": "Einzelgänger",
+      "raiders": "Plünderer",
+      "locals": "Einheimische",
+      "undead": "Untoter",
+      "magical": "Magisches Wesen",
+      "vermin": "Ungeziefer",
+      "threat": "Große Bedrohung"
+    },
+    "Phases": {
+      "early": "Anfang",
+      "mid": "Mitte",
+      "late": "Ende"
+    },
+    "Marks": {
+      "settlement": "Siedlung",
+      "city": "Stadt",
+      "fort": "Festung",
+      "camp": "Lager",
+      "temple": "Tempel",
+      "landmark": "Wahrzeichen",
+      "ruin": "Ruine",
+      "tomb": "Grab",
+      "cave": "Höhle",
+      "bridge": "Brücke",
+      "ford": "Furt",
+      "pass": "Bergpass",
+      "port": "Hafen",
+      "shop": "Handel",
+      "creature": "Kreatur",
+      "danger": "Gefahr",
+      "magic": "Magisches Phänomen",
+      "treasure": "Schatz",
+      "quest": "Auftrag",
+      "food": "Nahrung",
+      "ore": "Erz",
+      "lumber": "Holz",
+      "stone": "Stein",
+      "water": "Trinkwasser"
+    },
+    "Card": {
+      "Label": "Hex-Karte",
+      "Hidden": "vor Spielern verborgen",
+      "Revealed": "Details aufgedeckt",
+      "GmOnly": "Details nur für SL",
+      "ClickToPin": "Klicken zum Anheften",
+      "RollIn": "Würfeln auf: {name}",
+      "More": "Mehr",
+      "ShowImage": "Bild zeigen",
+      "ShowImageHint": "Öffnet das Bild bei allen",
+      "NoTables": "Um hier zu würfeln, wähle beim Bearbeiten der Region ein Gelände.",
+      "NoImage": "Bild nicht gefunden",
+      "Zoom": "Klicken zum Vergrößern",
+      "Draft": "Entwurf",
+      "Secrets": "Enthüllte Geheimnisse: {open} von {total}",
+      "OtherPins": "Ebenfalls in diesem Hex",
+      "Edit": "Bearbeiten",
+      "Hide": "Pin verbergen",
+      "Publish": "Pin veröffentlichen",
+      "NewPin": "Neuer Pin",
+      "Clear": "Leeren"
+    },
+    "Cast": {
+      "Title": "Besetzung: Wer in Begegnungen auftritt",
+      "Hint": "Ziehe Kreaturen aus der Seitenleiste oder einem Kompendium auf eine Rolle. Bei mehreren wählt das Modul zufällig eine aus.",
+      "Phase": "Kampagnenphase",
+      "Use": "Diese Phase beim Würfeln verwenden",
+      "Empty": "Kreatur hier ablegen",
+      "Inherits": "Nutzt „Jedes Gelände“",
+      "Missing": "Nicht gefunden",
+      "Remove": "{name} entfernen",
+      "Gone": "Diese Kreatur gibt es nicht mehr. Wähle in der Besetzung eine andere."
+    },
+    "Drop": {
+      "Actor": "Lege hier eine Kreatur (Akteur) ab.",
+      "RollTable": "Lege hier eine Zufallstabelle ab.",
+      "Unreadable": "Das abgelegte Element konnte nicht gelesen werden."
+    },
+    "Editor": {
+      "Title": "Grenzeditor",
+      "Brush": "Pinsel",
+      "Erase": "Radieren",
+      "Undo": "Rückgängig",
+      "Fields": "Kartenfelder",
+      "RemoveSure": "Löscht alle Regionen, Hexfelder und Hex-Details des Moduls in dieser Szene. Pins bleiben. Das lässt sich nicht rückgängig machen; exportiere vorher, wenn du sie behalten willst. Fortfahren?",
+      "AcceptGrid": "Das passt so",
+      "Explorer": "World Explorer ist aktiv: Spieler sehen nur erkundete Hexfelder; das Auge der Regionen gilt in dieser Szene nicht.",
+      "Atlas": "Pin-Atlas"
+    },
+    "Status": {
+      "Empty": "Lege zuerst eine Region an.",
+      "Erase": "Radieren: linke Taste halten und über die Karte ziehen.",
+      "Paint": "{name} wird gemalt: linke Taste halten und ziehen. Die rechte bewegt die Karte.",
+      "details": "Klicke auf ein bemaltes Hex, um seinen Inhalt zu bearbeiten.",
+      "pin": "Klicke auf ein Hex, um einen Pin zu setzen. Der erste teilt Bild und Text mit ihm.",
+      "eye": "Klicke auf ein Hex, um seinen Inhalt den Spielern zu zeigen oder zu verbergen.",
+      "clear": "Klicke auf ein Hex, um Bild, Text und andere Details zu löschen.",
+      "Mark": "{name}: Klicke auf ein Hex, um sie zu setzen. Klicke erneut, um sie zu entfernen.",
+      "rolls": "Klicke auf ein bemaltes Hex, um dort zu würfeln.",
+      "scene": "Optionen dieser Szene. In diesem Reiter ändert ein Klick auf die Karte nichts."
+    },
+    "Zone": {
+      "New": "Neue Region",
+      "Edit": "Region bearbeiten",
+      "Name": "Name",
+      "Color": "Farbe",
+      "Visible": "Für Spieler sichtbar",
+      "Shown": "Für Spieler sichtbar (klicken zum Verbergen)",
+      "Hidden": "Vor Spielern verborgen (klicken zum Zeigen)",
+      "Delete": "Region löschen",
+      "Deleted": "{name} wurde gelöscht. Mit „Rückgängig“ im Editor holst du sie zurück.",
+      "NeedsName": "Gib der Region einen Namen.",
+      "Linked": "{zone}: Begegnungen kommen jetzt aus der Tabelle „{table}“.",
+      "Count": "{count} Hex",
+      "OnCard": "Auf der Karte"
+    },
+    "Hex": {
+      "Unpainted": "Dieses Hexfeld hat keine Region. Male es an, bevor du Details bearbeitest.",
+      "Marks": "Marken"
+    },
+    "Form": {
+      "Image": "Kartenbild",
+      "TerrainHint": "Das Gelände verknüpft die Zufallstabellen und bestimmt, wer aus der Besetzung auftritt.",
+      "NoTerrain": "Keines",
+      "SameTerrain": "Wie die Region",
+      "OwnTables": "Eigene Tabellen verwenden",
+      "OwnTablesHint": "Wähle eine Tabelle der Welt oder ziehe eine auf das Feld. „Automatisch“ nutzt die des Geländes.",
+      "Automatic": "Automatisch",
+      "List": "Oder füge eine Begegnungsliste ein, um die Tabelle anzulegen",
+      "ListExample": "1-3: Hungrige Wölfe\n4: Verirrter Händler",
+      "ListHint": "Eine Begegnung pro Zeile. Haben alle Zeilen Bereiche ab 1, bestimmen diese den Würfel. Ohne Bereiche ist die Chance gleich."
+    },
+    "Field": {
+      "Rule": "Herrschaft",
+      "Danger": "Gefahr",
+      "Hint": "Angaben, die jede Region auf ihrer Karte zeigt. Leer lassen, was du nicht brauchst. Das Gelände erscheint von selbst.",
+      "Number": "Feld {n}"
+    },
+    "Table": {
+      "Missing": "Tabelle nicht gefunden",
+      "Gone": "Diese Tabelle gibt es nicht mehr. Wähle beim Bearbeiten der Region oder des Hexfelds eine andere.",
+      "Exhausted": "Die Tabelle „{name}“ hat keine Ergebnisse mehr. Öffne sie und setze sie zurück."
+    },
+    "Tables": {
+      "Title": "Hexcrawl-Tabellen",
+      "Roll": "Würfeln",
+      "Copy": "In die Welt kopieren",
+      "CopyHint": "Erstellt eine Foundry-Tabelle, die du bearbeiten und mit einer Region verknüpfen kannst",
+      "Copied": "Tabelle „{name}“ in der Seitenleiste angelegt. Ziehe sie im Editor auf den Namen einer Region.",
+      "Language": "In dieser Version gibt es die Tabellentexte nur auf Portugiesisch.",
+      "NoPack": "Das Kompendium wurde nicht gefunden. Installiere das Modul neu und starte Foundry neu."
+    },
+    "Roll": {
+      "Title": "{type} (nur für dich sichtbar)",
+      "Die": "Wurf: {total}",
+      "GmOnly": "Nur für die SL",
+      "Chat": "In den Chat",
+      "Again": "Neu würfeln",
+      "Screen": "Allen auf dem Bildschirm zeigen",
+      "Choose": "In der Besetzung wählen",
+      "ChooseHint": "Noch niemand spielt diese Rolle",
+      "ActorHint": "Klicken öffnet den Bogen; oder auf die Karte ziehen",
+      "Swap": "Durch eine andere aus der Besetzung ersetzen",
+      "Nobody": "Niemand sonst ist verbunden.",
+      "Shown": "Ergebnis bei {seen} von {total} Verbundenen angezeigt."
+    },
+    "Import": {
+      "Title": "Grenzen importieren",
+      "File": "Die Datei enthält {zones} Regionen und {hexes} Hexfelder.",
+      "Replace": "Sie ersetzt die {zones} Regionen und {hexes} Hexfelder dieser Szene.",
+      "Grid": "Das Raster der Datei weicht von dieser Szene ab. Die Grenzen können verrutschen.",
+      "Undo": "„Rückgängig“ holt die jetzigen zurück, solange die Szene offen bleibt. Fortfahren?",
+      "Big": "Nichts importiert: Die Datei ist größer als 5 MB.",
+      "Json": "Nichts importiert: Die Datei ist beschädigt oder kein JSON.",
+      "Unknown": "Nichts importiert: Die Datei stammt weder von Hexes & Horizons noch von Fronteiras por Hex.",
+      "Newer": "Nichts importiert: Die Datei stammt aus einer neueren Version des Moduls.",
+      "Pins": "Die Datei enthält auch {pins} Pins. Pins, die in dieser Szene noch fehlen, werden hinzugefügt; keiner wird ersetzt."
+    },
+    "Error": {
+      "Save": "Die Grenzen wurden nicht gespeichert. Die letzte gespeicherte Version ist wiederhergestellt.",
+      "Library": "Die Tabellen des Moduls wurden nicht geladen. Installiere das Modul neu, falls das Problem bleibt."
+    },
+    "Warn": {
+      "NoScene": "Öffne zuerst eine Szene.",
+      "NotHex": "Diese Szene hat Grenzen, aber kein Hexraster. Sie erscheinen wieder, sobald das Raster hexagonal ist.",
+      "GridChanged": "Das Raster wurde nach dem Malen geändert. Die Grenzen können verrutscht sein.",
+      "HexTitle": "Hexraster erforderlich",
+      "HexHow": "Wähle in der Szenenkonfiguration im Reiter „Raster“ einen Hextyp und die Hexgröße. Öffne danach den Editor erneut.",
+      "HexRisk": "Ein neues Raster kann vorhandene Token und Wände verschieben. Konfiguration öffnen?",
+      "Other": "Ebenfalls aktiv: {names}. Deaktiviere dies unter „Module verwalten“, damit Pins und Grenzen nicht doppelt gezeichnet werden."
+    },
+    "Controls": {
+      "Borders": "Grenzen",
+      "Card": "Hex-Karte",
+      "Atlas": "Pin-Atlas"
+    },
+    "Settings": {
+      "showBorders": "Grenzen anzeigen",
+      "showBordersHint": "Zeichnet die Regionen auf die Karte. Gilt nur für dich.",
+      "showCard": "Hex-Karte anzeigen",
+      "showCardHint": "Öffnet die Karte beim Überfahren oder Anklicken eines Hexfelds. Gilt nur für dich.",
+      "fill": "Hintergrundfarbe der Regionen (%)",
+      "fillHint": "Wie stark die Farbe die Karte deckt. Bei 0 ist nur die Grenzlinie zu sehen.",
+      "showPins": "Pins anzeigen",
+      "showPinsHint": "Zeichnet die Pins auf der Karte. Gilt nur für dich.",
+      "showLabels": "Pin-Namen anzeigen",
+      "showLabelsHint": "Schreibt den Namen unter jeden Pin. Gilt nur für dich.",
+      "placementMode": "Pin-Platzierung",
+      "placementModeHint": "An der Rastermitte ausrichten oder frei platzieren.",
+      "placementCenter": "Rastermitte",
+      "placementFree": "Frei",
+      "useJournal": "Für jeden Pin ein Journal erstellen",
+      "useJournalHint": "Beim Speichern erhält jeder Pin ein Journal im Ordner Arkhron — Hexes & Horizons mit Beschreibung, Bild und enthüllten Geheimnissen. Verborgene Geheimnisse werden nicht kopiert.",
+      "language": "Modulsprache",
+      "languageAuto": "Wie in Foundry",
+      "pinZoom": "Pins beim Zoomen",
+      "pinZoomHint": "Mit der Karte: Sie werden beim Herauszoomen kleiner, wie alles in der Szene. Feste Größe: Sie bleiben gleich und verdecken beim Herauszoomen mehr Karte. Gilt nur für dich.",
+      "pinZoomMap": "Mit der Karte",
+      "pinZoomScreen": "Feste Größe auf dem Bildschirm",
+      "pinSize": "Pin-Größe (%)",
+      "pinSizeHint": "Vergrößert oder verkleinert alle Pins auf einmal. Gilt nur für dich."
+    },
+    "Legacy": {
+      "Title": "Aus den alten Modulen übernehmen",
+      "Found": "In {scenes} Szene(n) dieser Welt wurden Daten der alten Module gefunden:",
+      "Pins": "Pins: {pins} (Entwürfe: {drafts}). Geheimnisse: {secrets}.",
+      "Zones": "Regionen: {zones}. Bemalte Hexfelder: {hexes}.",
+      "Kept": "Szenen, die im Hexes & Horizons schon Regionen haben, behalten diese; dort werden nur die Pins übernommen.",
+      "Safe": "Das Modul erstellt Kopien: In den alten Modulen wird nichts gelöscht oder geändert. Jetzt übernehmen?",
+      "Browser": "Entwürfe und Geheimnisse liegen in dem Browser, in dem sie erstellt wurden. Fehlt etwas, öffne die Welt in jenem Browser oder jener App und nutze diese Option erneut im Atlas-Menü.",
+      "Nothing": "Nichts Neues aus den alten Modulen in diesem Browser.",
+      "Done": "Fertig: {pins} Pins und {zones} Regionen kopiert. Deaktiviere die alten Module, damit nichts doppelt gezeichnet wird.",
+      "Failed": "Das Kopieren wurde unterbrochen. Nichts ging verloren: Die alten Module sind unverändert. Versuche es im Atlas-Menü erneut."
+    },
+    "Tab": {
+      "regions": "Regionen",
+      "hexes": "Hexfelder",
+      "marks": "Marken",
+      "rolls": "Würfe",
+      "scene": "Szene"
+    },
+    "Tool": {
+      "details": "Bearbeiten",
+      "detailsHint": "Bild, Text, Geheimnisse und Gelände",
+      "pin": "Pin setzen",
+      "pinHint": "Kartensymbol mit demselben Inhalt",
+      "eye": "Zeigen oder verbergen",
+      "eyeHint": "Ändert, was die Spieler sehen",
+      "clear": "Leeren",
+      "clearHint": "Löscht die Details, die Region bleibt"
+    },
+    "Legend": {
+      "content": "hat Inhalt",
+      "shown": "Spieler sehen es",
+      "hidden": "nur Spielleitung"
+    },
+    "Mark": {
+      "Hint": "Marken sieht nur die Spielleitung, bis du das Hex im Reiter Hexfelder zeigst."
+    },
+    "MarkGroup": {
+      "places": "Bewohnte Orte",
+      "sites": "Orte und Übergänge",
+      "events": "Ereignisse",
+      "resources": "Rohstoffe"
+    },
+    "Action": {
+      "tables": "Tabellen lesen",
+      "tablesHint": "Ansehen, würfeln und einzeln kopieren",
+      "compendium": "Tabellen-Kompendium",
+      "compendiumHint": "Alle in Ordnern, bereit zum Importieren und Exportieren",
+      "cast": "Besetzung",
+      "castHint": "Die Kreaturen, die bei Würfen auftauchen",
+      "fields": "Kartenfelder",
+      "fieldsHint": "Herrschaft, Gefahr und andere Regionsdaten",
+      "export": "Exportieren",
+      "exportHint": "Speichert Regionen, Pins und Geheimnisse in einer Datei",
+      "import": "Importieren",
+      "importHint": "Holt eine exportierte Datei in diese Szene",
+      "legacy": "Aus den alten Modulen übernehmen",
+      "legacyHint": "Kopiert aus Hex Atlas, Map Pins und Hex Frontiers",
+      "remove": "Aus der Szene entfernen",
+      "removeHint": "Löscht Regionen und Details, Pins bleiben"
+    },
+    "ZoneTab": {
+      "general": "Region",
+      "terrain": "Gelände",
+      "tables": "Tabellen"
+    }
+  }
+}

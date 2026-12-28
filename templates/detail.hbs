@@ -1,0 +1,14 @@
+<header class="ahp-detail-head">
+  <div class="ahp-mini-icon" style="--ahp-color:{{color}}"><img class="ahp-native-icon" src="{{iconPath}}" alt=""></div>
+  <div class="ahp-row-main"><h3>{{name}}</h3><small>{{categoryName}}{{#if gm}} · {{#if published}}{{ahpT "Publicado"}}{{else}}{{ahpT "Rascunho local"}}{{/if}}{{/if}}</small></div>
+</header>
+<div class="ahp-detail-actions">
+  <button type="button" data-do="focus"><i class="fa-solid fa-location-crosshairs"></i> {{ahpT "Ver no mapa"}}</button>
+  {{#if gm}}
+  <button type="button" data-do="edit"><i class="fa-solid fa-pen"></i> {{ahpT "Editar"}}</button>
+  {{#if marker}}<button type="button" data-do="move"><i class="fa-solid fa-arrows-up-down-left-right"></i> {{ahpT "Mover"}}</button>{{/if}}
+  <button type="button" data-do="visibility"><i class="fa-solid {{#if published}}fa-eye-slash{{else}}fa-eye{{/if}}"></i> {{#if published}}{{ahpT "Ocultar"}}{{else}}{{ahpT "Publicar"}}{{/if}}</button>
+  <button type="button" data-do="delete" class="ahp-danger"><i class="fa-solid fa-trash"></i> {{ahpT "Excluir"}}</button>
+  {{/if}}
+</div>
+{{{content}}}

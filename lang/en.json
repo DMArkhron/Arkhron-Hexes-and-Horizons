@@ -1,0 +1,328 @@
+{
+  "AHA": {
+    "Close": "Close",
+    "Save": "Save",
+    "Terrain": "Terrain",
+    "Terrains": {
+      "any": "All terrains",
+      "forest": "Forest",
+      "jungle": "Jungle",
+      "plains": "Plains",
+      "hills": "Hills",
+      "mountain": "Mountains",
+      "swamp": "Swamp",
+      "desert": "Desert",
+      "wasteland": "Wasteland",
+      "volcanic": "Volcanic land",
+      "tundra": "Tundra and ice",
+      "coast": "Coast",
+      "water": "River and lake",
+      "sea": "Open sea",
+      "urban": "City",
+      "underdark": "Underdark",
+      "fey": "Fey realm",
+      "shadow": "Shadow realm"
+    },
+    "Types": {
+      "encounter": "Encounter",
+      "hazard": "Hazard",
+      "find": "Find",
+      "track": "Tracks",
+      "weather": "Weather",
+      "travel": "Travel",
+      "camp": "Camp",
+      "travelers": "Travelers",
+      "rumors": "Rumors",
+      "twist": "Complication"
+    },
+    "Roles": {
+      "pack": "Pack predator",
+      "beast": "Lone beast",
+      "raiders": "Raiders",
+      "locals": "Local folk",
+      "undead": "Undead",
+      "magical": "Magical creature",
+      "vermin": "Vermin",
+      "threat": "Major threat"
+    },
+    "Phases": {
+      "early": "Early",
+      "mid": "Middle",
+      "late": "Late"
+    },
+    "Marks": {
+      "settlement": "Settlement",
+      "city": "City",
+      "fort": "Fort",
+      "camp": "Camp",
+      "temple": "Temple",
+      "landmark": "Landmark",
+      "ruin": "Ruin",
+      "tomb": "Tomb",
+      "cave": "Cave",
+      "bridge": "Bridge",
+      "ford": "Ford",
+      "pass": "Mountain pass",
+      "port": "Port",
+      "shop": "Trade",
+      "creature": "Creature",
+      "danger": "Danger",
+      "magic": "Magical phenomenon",
+      "treasure": "Treasure",
+      "quest": "Quest",
+      "food": "Food",
+      "ore": "Ore",
+      "lumber": "Lumber",
+      "stone": "Stone",
+      "water": "Drinking water"
+    },
+    "Card": {
+      "Label": "Hex card",
+      "Hidden": "hidden from players",
+      "Revealed": "details revealed",
+      "GmOnly": "GM-only details",
+      "ClickToPin": "click to pin",
+      "RollIn": "Roll on: {name}",
+      "More": "More",
+      "ShowImage": "Show image",
+      "ShowImageHint": "Opens the image on everyone's screen",
+      "NoTables": "To roll here, choose a terrain when editing the region.",
+      "NoImage": "Image not found",
+      "Zoom": "Click to enlarge",
+      "Draft": "draft",
+      "Secrets": "Secrets revealed: {open} of {total}",
+      "OtherPins": "Also in this hex",
+      "Edit": "Edit",
+      "Hide": "Hide pin",
+      "Publish": "Publish pin",
+      "NewPin": "New pin",
+      "Clear": "Clear"
+    },
+    "Cast": {
+      "Title": "Cast: who appears in encounters",
+      "Hint": "Drag creatures from the sidebar or a compendium onto a role. With several in one role, the module picks one at random.",
+      "Phase": "Campaign phase",
+      "Use": "Use this phase for rolls",
+      "Empty": "Drop a creature here",
+      "Inherits": "Uses the one from All terrains",
+      "Missing": "Not found",
+      "Remove": "Remove {name}",
+      "Gone": "That creature no longer exists. Choose another in the Cast."
+    },
+    "Drop": {
+      "Actor": "Drop a creature (Actor) here.",
+      "RollTable": "Drop a rollable table here.",
+      "Unreadable": "Could not read what was dropped."
+    },
+    "Editor": {
+      "Title": "Frontier editor",
+      "Brush": "Brush",
+      "Erase": "Erase",
+      "Undo": "Undo",
+      "Fields": "Card fields",
+      "RemoveSure": "Deletes all of the module’s regions, hexes and hex details in this scene. Pins stay. This cannot be undone; export first if you want a copy. Continue?",
+      "AcceptGrid": "It is fine like this",
+      "Explorer": "World Explorer is active: players only see explored hexes, and the region eye has no effect in this scene.",
+      "Atlas": "Pin atlas"
+    },
+    "Status": {
+      "Empty": "Start by creating a region.",
+      "Erase": "Erasing: hold the left button and drag on the map.",
+      "Paint": "Painting {name}: hold the left button and drag. The right button moves the map.",
+      "details": "Click a painted hex to edit its content.",
+      "pin": "Click a hex to place a pin. The first one shares image and text with it.",
+      "eye": "Click a hex to show or hide its content to the players.",
+      "clear": "Click a hex to delete its image, text and other details.",
+      "Mark": "{name}: click a hex to add it. Click again to remove it.",
+      "rolls": "Click a painted hex to roll there.",
+      "scene": "Options for this scene. In this tab, clicking the map changes nothing."
+    },
+    "Zone": {
+      "New": "New region",
+      "Edit": "Edit region",
+      "Name": "Name",
+      "Color": "Color",
+      "Visible": "Visible to players",
+      "Shown": "Visible to players (click to hide)",
+      "Hidden": "Hidden from players (click to show)",
+      "Delete": "Delete region",
+      "Deleted": "{name} was deleted. Use Undo in the editor to bring it back.",
+      "NeedsName": "Give the region a name.",
+      "Linked": "{zone}: encounters now come from the table \"{table}\".",
+      "Count": "{count} hex",
+      "OnCard": "On the card"
+    },
+    "Hex": {
+      "Unpainted": "This hex has no region. Paint it before editing its details.",
+      "Marks": "Marks"
+    },
+    "Form": {
+      "Image": "Card image",
+      "TerrainHint": "The terrain links the random tables and decides who from the Cast appears.",
+      "NoTerrain": "None",
+      "SameTerrain": "Same as the region",
+      "OwnTables": "Use your own tables",
+      "OwnTablesHint": "Choose a world table or drag one onto the field. \"Automatic\" uses the terrain's.",
+      "Automatic": "Automatic",
+      "List": "Or paste a list of encounters to create the table",
+      "ListExample": "1-3: Hungry wolves\n4: Lost merchant",
+      "ListHint": "One encounter per line. If every line has a range starting from 1, those ranges become the die. Without ranges, all have the same chance."
+    },
+    "Field": {
+      "Rule": "Ruler",
+      "Danger": "Danger",
+      "Hint": "Information each region shows on its card. Leave blank to skip. The terrain already appears on its own.",
+      "Number": "Field {n}"
+    },
+    "Table": {
+      "Missing": "Table not found",
+      "Gone": "That table no longer exists. Choose another when editing the region or hex.",
+      "Exhausted": "The table \"{name}\" has no results left. Open it and reset the results."
+    },
+    "Tables": {
+      "Title": "Hexcrawl tables",
+      "Roll": "Roll",
+      "Copy": "Copy to world",
+      "CopyHint": "Creates a Foundry table you can edit and link to a region",
+      "Copied": "Table \"{name}\" created in the sidebar. Drag it onto a region's name in the editor to use it.",
+      "Language": "In this version, the table texts are in Brazilian Portuguese only.",
+      "NoPack": "The compendium was not found. Reinstall the module and restart Foundry."
+    },
+    "Roll": {
+      "Title": "{type} (only you see this)",
+      "Die": "die: {total}",
+      "GmOnly": "GM only",
+      "Chat": "Send to chat",
+      "Again": "Roll again",
+      "Screen": "Show on everyone's screen",
+      "Choose": "Choose in the Cast",
+      "ChooseHint": "Nobody plays this role yet",
+      "ActorHint": "Click to open the sheet or drag it onto the map",
+      "Swap": "Swap for another from the Cast",
+      "Nobody": "Nobody else is connected.",
+      "Shown": "Result shown to {seen} of {total} connected users."
+    },
+    "Import": {
+      "Title": "Import frontiers",
+      "File": "The file has {zones} regions and {hexes} hexes.",
+      "Replace": "It will replace the {zones} regions and {hexes} hexes of this scene.",
+      "Grid": "The file's grid differs from this scene's grid. The frontiers may be misplaced.",
+      "Undo": "The Undo button brings the current ones back while the scene stays open. Continue?",
+      "Big": "Nothing was imported: the file is larger than 5 MB.",
+      "Json": "Nothing was imported: the file is damaged or is not JSON.",
+      "Unknown": "Nothing was imported: the file is not from Hexes & Horizons or Fronteiras por Hex.",
+      "Newer": "Nothing was imported: the file comes from a newer version of the module.",
+      "Pins": "The file also has {pins} pins. Those not yet in this scene will be added; none will be replaced."
+    },
+    "Error": {
+      "Save": "The frontiers were not saved. Restored the last saved version.",
+      "Library": "The module's tables did not load. Reinstall the module if the problem persists."
+    },
+    "Warn": {
+      "NoScene": "Open a scene first.",
+      "NotHex": "This scene has frontiers, but its grid is not hexagonal. They return when the grid is hexagonal again.",
+      "GridChanged": "The grid changed after painting. The frontiers may be misplaced.",
+      "HexTitle": "Hexagonal grid required",
+      "HexHow": "In the scene configuration, Grid tab, choose a hexagonal type and the hex size. Then open the editor again.",
+      "HexRisk": "Changing the grid may misalign tokens and walls already in the scene. Open the configuration?",
+      "Other": "Also active: {names}. Disable in Manage Modules so pins and borders are not drawn twice."
+    },
+    "Controls": {
+      "Borders": "Frontiers",
+      "Card": "Hex card",
+      "Atlas": "Pin atlas"
+    },
+    "Settings": {
+      "showBorders": "Show frontiers",
+      "showBordersHint": "Draws the regions on the map. Applies only to you.",
+      "showCard": "Show hex card",
+      "showCardHint": "Opens the card when you hover or click a hex. Applies only to you.",
+      "fill": "Region background color (%)",
+      "fillHint": "How strongly the color covers the map. At 0, only the frontier line shows.",
+      "showPins": "Show pins",
+      "showPinsHint": "Draws the pins on the map. Only affects you.",
+      "showLabels": "Show pin names",
+      "showLabelsHint": "Writes the name under each pin. Only affects you.",
+      "placementMode": "Pin placement",
+      "placementModeHint": "Snap to the cell center or place freely.",
+      "placementCenter": "Grid center",
+      "placementFree": "Free",
+      "useJournal": "Create a journal for each pin",
+      "useJournalHint": "When saved, each pin gets a journal in the Arkhron — Hexes & Horizons folder with its description, image and revealed secrets. Hidden secrets are not copied.",
+      "language": "Module language",
+      "languageAuto": "Same as Foundry",
+      "pinZoom": "Pins when zooming",
+      "pinZoomHint": "Follow the map: they shrink when you zoom out, like everything in the scene. Fixed on screen: they stay the same and cover more of the map when you zoom out. Only affects you.",
+      "pinZoomMap": "Follow the map",
+      "pinZoomScreen": "Fixed on screen",
+      "pinSize": "Pin size (%)",
+      "pinSizeHint": "Makes all pins larger or smaller at once. Only affects you."
+    },
+    "Legacy": {
+      "Title": "Bring from the old modules",
+      "Found": "Data from the old modules was found in {scenes} scene(s) of this world:",
+      "Pins": "Pins: {pins} (drafts: {drafts}). Secrets: {secrets}.",
+      "Zones": "Regions: {zones}. Painted hexes: {hexes}.",
+      "Kept": "Scenes that already have regions in Hexes & Horizons keep them; only the pins are brought in there.",
+      "Safe": "The module makes copies: nothing is deleted or changed in the old modules. Bring them now?",
+      "Browser": "Drafts and secrets live in the browser where they were created. If any are missing, open the world in that browser or app and use this option again from the Atlas menu.",
+      "Nothing": "Nothing new to bring from the old modules in this browser.",
+      "Done": "Done: {pins} pins and {zones} regions copied. Disable the old modules so nothing is drawn twice.",
+      "Failed": "The copy stopped halfway. Nothing was lost: the old modules are intact. Try again from the Atlas menu."
+    },
+    "Tab": {
+      "regions": "Regions",
+      "hexes": "Hexes",
+      "marks": "Marks",
+      "rolls": "Rolls",
+      "scene": "Scene"
+    },
+    "Tool": {
+      "details": "Edit",
+      "detailsHint": "Image, text, secrets and terrain",
+      "pin": "Place pin",
+      "pinHint": "Map icon with the same content",
+      "eye": "Show or hide",
+      "eyeHint": "Changes what players see",
+      "clear": "Clear",
+      "clearHint": "Deletes the details; the region stays"
+    },
+    "Legend": {
+      "content": "has content",
+      "shown": "players see it",
+      "hidden": "GM only"
+    },
+    "Mark": {
+      "Hint": "Marks stay GM only until you show the hex, in the Hexes tab."
+    },
+    "MarkGroup": {
+      "places": "Settled places",
+      "sites": "Sites and crossings",
+      "events": "Events",
+      "resources": "Resources"
+    },
+    "Action": {
+      "tables": "Read the tables",
+      "tablesHint": "View, roll and copy one by one",
+      "compendium": "Table compendium",
+      "compendiumHint": "All in folders, ready to import and export",
+      "cast": "Cast",
+      "castHint": "The creatures that show up in rolls",
+      "fields": "Card fields",
+      "fieldsHint": "Rule, Danger and other region data",
+      "export": "Export",
+      "exportHint": "Saves regions, pins and secrets to a file",
+      "import": "Import",
+      "importHint": "Brings an exported file into this scene",
+      "legacy": "Bring from the old modules",
+      "legacyHint": "Copies from Hex Atlas, Map Pins and Hex Frontiers",
+      "remove": "Remove from scene",
+      "removeHint": "Deletes regions and details; pins stay"
+    },
+    "ZoneTab": {
+      "general": "Region",
+      "terrain": "Terrain",
+      "tables": "Tables"
+    }
+  }
+}

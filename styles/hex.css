@@ -1,0 +1,193 @@
+/* Tudo preso a .aha (janelas) ou .aha-* (card e chat), para não afetar o Foundry nem outros módulos. */
+.aha, .aha-card {
+  --aha-bg: #16141c; --aha-bg-2: #1f1c27; --aha-bg-3: #2a2634; --aha-border: #4a4458;
+  --aha-text: #e8e4f0; --aha-muted: #aaa3ba; --aha-gold: #d9b13b; --aha-danger: #e8705e;
+}
+.aha .window-content { padding: 12px; background: var(--aha-bg); color: var(--aha-text); overflow-y: auto; }
+.aha .aha-body { display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+.aha p, .aha ul, .aha ol { margin: 0; padding: 0; }
+.aha ul { list-style: none; }
+.aha hr { width: 100%; margin: 0; border: 0; border-top: 1px solid var(--aha-border); }
+.aha .aha-hint, .aha-card .aha-hint { margin: 0; color: var(--aha-muted); font-size: 13px; line-height: 1.4; }
+
+.aha .window-content button, .aha-card button {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px; width: auto; min-height: 32px; height: auto; margin: 0; padding: 4px 10px;
+  color: var(--aha-text); background: var(--aha-bg-3); border: 1px solid var(--aha-border); border-radius: 6px;
+  font-size: 14px; line-height: 1.2; white-space: normal; cursor: pointer; box-shadow: none;
+}
+.aha .window-content button i, .aha-card button i { margin: 0; }
+.aha .window-content button:hover:not(:disabled), .aha-card button:hover { background: #38324a; border-color: var(--aha-gold); }
+.aha .window-content button:focus-visible, .aha-card button:focus-visible { outline: 2px solid var(--aha-gold); outline-offset: 1px; }
+.aha .window-content button:disabled { opacity: .45; cursor: default; }
+.aha .window-content button[aria-pressed="true"]:not([data-action="eye"]) { background: #3a3222; border-color: var(--aha-gold); }
+.aha .window-content button.aha-main { color: #17130a; background: var(--aha-gold); border-color: var(--aha-gold); font-weight: 600; }
+.aha .window-content button.aha-main:hover { background: #ecc75a; }
+.aha .aha-wide { width: 100%; }
+.aha .aha-tools, .aha-card .aha-tools { display: flex; flex-wrap: wrap; gap: 6px; margin: 0; }
+.aha .aha-tools button, .aha-card .aha-tools button { flex: 1 1 104px; }
+.aha .aha-pairs { display: grid; grid-template-columns: 1fr 1fr; }
+
+.aha input:is([type="text"]), .aha select, .aha textarea { color: var(--aha-text); background: var(--aha-bg-2); border: 1px solid var(--aha-border); border-radius: 6px; }
+.aha option { color: var(--aha-text); background: var(--aha-bg-2); }
+.aha input:focus, .aha select:focus, .aha textarea:focus { border-color: var(--aha-gold); outline: none; box-shadow: 0 0 0 1px var(--aha-gold); }
+.aha .aha-row { display: flex; align-items: center; gap: 10px; min-height: 32px; margin: 0; }
+.aha .aha-row > span { flex: 0 0 150px; }
+.aha .aha-row > :not(span):not([type="checkbox"]):not([type="color"]) { flex: 1; min-width: 0; }
+.aha .aha-row > [type="checkbox"], .aha .aha-row > [type="color"] { flex: 0 0 auto; }
+.aha .aha-row [type="color"] { width: 56px; height: 30px; padding: 2px; }
+.aha file-picker { display: flex; gap: 6px; }
+.aha .aha-stack { display: flex; flex-direction: column; gap: 4px; }
+.aha .aha-stack textarea { width: 100%; resize: vertical; }
+.aha .aha-segments { display: flex; gap: 4px; }
+.aha .aha-segments button { flex: 1; }
+.aha .aha-drop { outline: 2px dashed var(--aha-gold); outline-offset: 2px; }
+
+/* Abas */
+.aha .aha-tabs { display: flex; gap: 2px; margin: 0; border-bottom: 1px solid var(--aha-border); }
+.aha .window-content .aha-tabs button, .aha .aha-tabs button {
+  flex: 1 1 0; flex-direction: column; gap: 4px; min-width: 0; min-height: 50px; padding: 6px 2px 8px; color: var(--aha-muted);
+  background: none; border: 0; border-bottom: 3px solid transparent; border-radius: 6px 6px 0 0; font-size: 12px;
+}
+.aha .aha-tabs button i { font-size: 17px; }
+.aha .aha-tabs button span { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.aha .window-content .aha-tabs button:hover:not([aria-selected="true"]) { color: var(--aha-text); background: var(--aha-bg-2); border-color: transparent; }
+.aha .window-content .aha-tabs button[aria-selected="true"] { color: var(--aha-gold); border-bottom-color: var(--aha-gold); }
+
+/* Hexágono colorido com o terreno */
+.aha .aha-hex { display: grid; flex: 0 0 34px; place-items: center; height: 38px; background: var(--aha-zone); clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%); }
+.aha .aha-hex i { color: inherit; font-size: 15px; opacity: 1; }
+
+/* Quadrados com ícone: marcas, terrenos e sorteios */
+.aha .aha-tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(84px, 1fr)); gap: 6px; }
+.aha .aha-tile, .aha .window-content button.aha-tile {
+  position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; min-width: 0; min-height: 62px; margin: 0; padding: 8px 4px;
+  color: var(--aha-text); background: var(--aha-bg-2); border: 1px solid transparent; border-radius: 8px; font-size: 12px; line-height: 1.15; text-align: center; cursor: pointer;
+}
+.aha .aha-tile > i { color: var(--aha-muted); font-size: 19px; }
+.aha .aha-tile span { max-width: 100%; overflow-wrap: anywhere; }
+.aha .aha-tile:hover { background: var(--aha-bg-3); }
+.aha .aha-tile input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+.aha .aha-tile:has(input:checked), .aha .window-content button.aha-tile[aria-pressed="true"] { background: #3a3222; border-color: var(--aha-gold); }
+.aha .aha-tile:has(input:checked) > i, .aha .aha-tile[aria-pressed="true"] > i { color: var(--aha-gold); }
+.aha .aha-tile:has(input:focus-visible) { outline: 2px solid var(--aha-gold); outline-offset: 1px; }
+.aha h4.aha-group { margin: 12px 0 6px; border: 0; color: var(--aha-muted); font: 600 12px/1.2 inherit; font-family: inherit; }
+.aha h4.aha-group:first-child { margin-top: 0; }
+.aha .aha-section { display: flex; flex-direction: column; gap: 0; }
+.aha .aha-section + .aha-section { padding-top: 14px; border-top: 1px solid var(--aha-border); }
+.aha .aha-section h3 { margin: 0 0 10px; border: 0; color: var(--aha-text); font-size: 16px; }
+.aha .aha-section h3 i, .aha .aha-section summary i { width: 22px; color: var(--aha-gold); text-align: center; }
+.aha .aha-section > .aha-hint { margin-top: 8px; }
+
+/* Editor */
+.aha-editor .aha-panel { display: flex; flex-direction: column; gap: 10px; }
+.aha-editor .aha-status { display: flex; align-items: center; gap: 10px; min-height: 48px; padding: 8px 12px; background: var(--aha-bg-2); border-left: 4px solid var(--aha-zone, var(--aha-gold)); border-radius: 0 6px 6px 0; line-height: 1.35; }
+.aha-editor .aha-status i { flex: 0 0 20px; color: var(--aha-gold); font-size: 16px; text-align: center; }
+.aha-editor .aha-brush { display: flex; align-items: center; gap: 10px; }
+.aha-editor .aha-brush .aha-segments { flex: 1; }
+.aha-editor .aha-brush svg { width: 30px; height: 26px; border: 0; }
+.aha-editor .aha-brush polygon { fill: var(--aha-muted); }
+.aha-editor .aha-brush [aria-pressed="true"] polygon { fill: var(--aha-gold); }
+.aha-editor .aha-zones { display: flex; flex-direction: column; gap: 6px; max-height: 42vh; overflow-y: auto; }
+.aha-editor .aha-zones li { display: flex; align-items: center; gap: 2px; margin: 0; padding: 4px; background: var(--aha-bg-2); border: 1px solid transparent; border-radius: 8px; }
+.aha-editor .aha-zones li.aha-on { background: color-mix(in srgb, var(--aha-zone) 16%, var(--aha-bg-2)); border-color: var(--aha-zone); }
+.aha-editor .window-content button.aha-name, .aha-editor .window-content button.aha-name:is(:hover, [aria-pressed="true"]) { flex: 1; justify-content: flex-start; gap: 10px; min-width: 0; padding: 2px 4px; background: none; border-color: transparent; text-align: left; }
+.aha-editor :is(.aha-name, .aha-target, .aha-line) > span { flex: 1; min-width: 0; }
+.aha-editor :is(.aha-name, .aha-target, .aha-line) strong { display: block; overflow: hidden; font-size: 15px; font-weight: 600; text-overflow: ellipsis; white-space: nowrap; }
+.aha-editor :is(.aha-name, .aha-target, .aha-line, .aha-cards) small { display: block; color: var(--aha-muted); font-size: 12px; line-height: 1.3; }
+.aha-editor .window-content button.aha-ghost { flex: 0 0 34px; min-height: 34px; padding: 0; color: var(--aha-muted); background: none; border-color: transparent; }
+.aha-editor .window-content button.aha-ghost:hover { color: var(--aha-text); background: var(--aha-bg-3); }
+.aha-editor .window-content button.aha-ghost[aria-pressed="true"] { color: var(--aha-gold); }
+.aha-editor .window-content button.aha-add { color: var(--aha-gold); background: none; border: 1px dashed var(--aha-border); min-height: 40px; }
+.aha-editor .aha-cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.aha-editor .window-content .aha-cards button { flex-direction: column; justify-content: flex-start; gap: 6px; padding: 14px 10px; background: var(--aha-bg-2); border-color: transparent; border-radius: 8px; }
+.aha-editor .aha-cards button > i { color: var(--aha-muted); font-size: 22px; }
+.aha-editor .aha-cards button[aria-pressed="true"] > i { color: var(--aha-gold); }
+.aha-editor .aha-cards strong { font-size: 15px; }
+.aha-editor .aha-legend { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 16px; color: var(--aha-muted); font-size: 12px; }
+.aha-editor .aha-legend i { margin-right: 6px; color: #d8d3e4; }
+.aha-editor .aha-legend .aha-seen i { color: #f0c955; }
+.aha-editor .aha-palette { max-height: 48vh; overflow-y: auto; }
+.aha-editor .aha-target { display: flex; align-items: center; gap: 10px; }
+.aha-editor .aha-empty { display: flex; flex-direction: column; align-items: center; gap: 10px; padding: 18px 24px; color: var(--aha-muted); text-align: center; }
+.aha-editor .aha-empty i { font-size: 30px; }
+.aha-editor .aha-list { display: flex; flex-direction: column; gap: 4px; }
+.aha-editor .window-content button.aha-line { justify-content: flex-start; gap: 12px; padding: 8px 12px; background: var(--aha-bg-2); border-color: transparent; border-radius: 8px; text-align: left; }
+.aha-editor .aha-line > i { flex: 0 0 24px; color: var(--aha-gold); font-size: 17px; text-align: center; }
+.aha-editor .aha-line.aha-danger > i, .aha-editor .aha-line.aha-danger strong { color: var(--aha-danger); }
+.aha-editor .window-content [data-action]:is(.aha-line, .aha-tile, .aha-cards button):hover:not(:disabled) { background: var(--aha-bg-3); border-color: var(--aha-border); }
+.aha-editor .aha-foot { display: flex; gap: 6px; padding-top: 10px; border-top: 1px solid var(--aha-border); }
+.aha-editor .aha-foot button { flex: 1; }
+.aha-editor .aha-notice { display: flex; flex-direction: column; gap: 8px; padding: 8px; border: 1px solid var(--aha-danger); border-radius: 6px; }
+
+/* Formulários: os campos rolam e o botão Salvar fica à vista */
+.aha-form .aha-fields { display: flex; flex-direction: column; gap: 12px; max-height: calc(100vh - 170px); overflow-y: auto; padding: 2px; }
+.aha-form .aha-page { display: flex; flex-direction: column; gap: 10px; }
+.aha-form .aha-page[hidden] { display: none; }
+.aha-form .aha-row > span i { width: 20px; color: var(--aha-gold); text-align: center; }
+.aha-form summary { padding: 4px 0; color: var(--aha-text); font-size: 16px; font-weight: 600; cursor: pointer; }
+.aha-form details > :is(p, div, label) { margin-top: 8px; }
+.aha-form .aha-colors { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.aha-form .window-content .aha-colors button { flex: 0 0 24px; width: 24px; min-height: 24px; padding: 0; border: 2px solid #0006; border-radius: 50%; }
+.aha-form .window-content .aha-colors button:hover { border-color: #fff; }
+
+/* Elenco */
+.aha-cast .aha-roles { display: flex; flex-direction: column; gap: 4px; }
+.aha-cast .aha-roles li { display: flex; align-items: center; gap: 10px; min-height: 42px; padding: 4px 10px; background: var(--aha-bg-2); border: 1px solid var(--aha-border); border-radius: 6px; }
+.aha-cast .aha-roles strong { flex: 0 0 185px; font-weight: 600; }
+.aha-cast .aha-roles strong i { width: 22px; color: var(--aha-gold); text-align: center; }
+.aha-cast .aha-roles div { display: flex; flex-wrap: wrap; gap: 4px; }
+.aha-cast .aha-roles em { color: var(--aha-muted); }
+.aha-cast .aha-chip { display: inline-flex; }
+.aha-cast .window-content .aha-chip button { min-height: 28px; padding: 2px 8px; border-radius: 6px 0 0 6px; }
+.aha-cast .window-content .aha-chip button + button { border-left: 0; border-radius: 0 6px 6px 0; }
+
+/* Tabelas */
+.aha-tables ol { max-height: 55vh; margin: 0; padding: 0 8px 0 30px; overflow-y: auto; }
+.aha-tables li { margin: 0; padding: 6px 0; border-top: 1px solid var(--aha-border); line-height: 1.4; }
+.aha-tables li:first-child { border-top: 0; }
+.aha-tables li::marker { color: var(--aha-gold); }
+.aha-tables small { display: block; color: var(--aha-muted); font-size: 13px; }
+.aha-tables u { text-decoration: underline dotted; text-underline-offset: 3px; }
+
+/* Sorteio (também no chat e na tela dos jogadores) */
+.aha-roll { display: flex; flex-direction: column; gap: 10px; }
+.aha-roll .aha-result { display: flex; align-items: flex-start; gap: 10px; font-size: 16px; line-height: 1.45; }
+.aha-roll .aha-result > div { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.aha-roll .aha-result p { margin: 0; }
+.aha-roll .aha-result img { flex: 0 0 64px; width: 64px; height: 64px; object-fit: cover; border: 0; border-radius: 4px; }
+.aha-roll .aha-note { padding: 8px 10px; background: var(--aha-bg-2); border-left: 3px solid var(--aha-gold); border-radius: 0 6px 6px 0; line-height: 1.4; }
+.aha-roll .aha-note strong { display: block; color: var(--aha-gold); font-size: 12px; }
+.aha .aha-body:empty { display: none; }
+.aha-roll .aha-players { display: flex; flex-direction: column; gap: 4px; }
+.aha-roll .aha-players li { display: flex; align-items: center; gap: 6px; }
+.aha-roll .aha-players li > span { flex: 1; }
+.aha-roll .aha-players li > span i { width: 22px; color: var(--aha-gold); }
+
+.aha .aha-roll + footer { margin-top: 12px; }
+
+/* Card */
+.aha-card {
+  position: fixed; z-index: 60; display: flex; flex-direction: column; gap: 8px; width: 300px; padding: 10px 12px; pointer-events: none;
+  color: var(--aha-text); background: rgb(22 20 28 / 94%); border: 1px solid var(--aha-border); border-top: 4px solid var(--aha-zone);
+  border-radius: 6px; font-size: 14px; line-height: 1.4;
+}
+.aha-card > * { flex-shrink: 0; }
+.aha-card.aha-fixed { width: 380px; max-width: calc(100vw - 16px); max-height: calc(100vh - 16px); overflow-y: auto; pointer-events: auto; box-shadow: 0 6px 28px rgb(0 0 0 / 60%); }
+.aha-card header { display: flex; align-items: center; gap: 10px; }
+.aha-card h3 { flex: 1; min-width: 0; margin: 0; border: 0; color: inherit; font-size: 19px; overflow-wrap: anywhere; }
+.aha-card h4 { margin: 0 0 2px; border: 0; color: inherit; font: 600 14px/1.4 inherit; font-family: inherit; }
+.aha-card p { margin: 0; }
+.aha-card .aha-text { white-space: pre-line; }
+.aha-card .aha-terrain { font-size: 22px; color: var(--aha-zone); filter: brightness(1.25); }
+.aha-card header button { flex: 0 0 32px; padding: 0; }
+.aha-card .aha-image { display: block; width: 100%; height: 110px; margin: 0; object-fit: cover; border: 0; border-radius: 4px; }
+.aha-card.aha-fixed .aha-image { height: auto; max-height: 40vh; object-fit: contain; cursor: zoom-in; }
+.aha-card dl { margin: 0; }
+.aha-card dl div { display: flex; justify-content: space-between; gap: 12px; }
+.aha-card dt { color: var(--aha-muted); font-weight: normal; }
+.aha-card dd { margin: 0; font-weight: 600; text-align: right; overflow-wrap: anywhere; }
+.aha-card .aha-marks { display: flex; flex-wrap: wrap; gap: 4px 14px; margin: 0; padding: 8px 0 0; list-style: none; border-top: 1px solid var(--aha-border); }
+.aha-card .aha-marks li { display: flex; align-items: center; gap: 6px; margin: 0; }
+.aha-card .aha-marks i { color: var(--aha-gold); }
+.aha-card section { padding-top: 8px; border-top: 1px solid var(--aha-border); }
+.aha-card footer { color: var(--aha-muted); font-size: 12px; }
