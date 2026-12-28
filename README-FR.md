@@ -24,7 +24,7 @@ Peignez royaumes et régions sur des cartes hexagonales, marquez les lieux avec 
 | Système de jeu | Tous |
 | Grille de la scène | Hexagonale pour les régions ; toutes pour les pins |
 | [Arkhron Hub](https://github.com/DMArkhron/Arkhron-Hub) | Facultatif |
-| Arkhron — Hexes & Horizons | 0.4.0 |
+| Arkhron — Hexes & Horizons | 0.4.1 |
 
 ## 📦 Installation
 
@@ -39,7 +39,7 @@ https://github.com/DMArkhron/Arkhron-Hexes-and-Horizons/releases/latest/download
 
 ### Installation manuelle
 
-1. Téléchargez le [ZIP de la version 0.4.0](https://github.com/DMArkhron/Arkhron-Hexes-and-Horizons/releases/download/v0.4.0/module.zip).
+1. Téléchargez le [ZIP de la version 0.4.1](https://github.com/DMArkhron/Arkhron-Hexes-and-Horizons/releases/download/v0.4.1/module.zip).
 2. Foundry fermé, extrayez le contenu dans `Data/modules/arkhron-hexes-horizons`.
 3. Vérifiez que le manifeste se trouve dans `Data/modules/arkhron-hexes-horizons/module.json`.
 4. Ouvrez Foundry et activez le module dans le monde.

@@ -24,7 +24,7 @@ Pinta reinos y regiones en mapas hexagonales, marca lugares con pins y tira lo q
 | Sistema de juego | Cualquiera |
 | Cuadrícula de la escena | Hexagonal para las regiones; cualquiera para los pins |
 | [Arkhron Hub](https://github.com/DMArkhron/Arkhron-Hub) | Opcional |
-| Arkhron — Hexes & Horizons | 0.4.0 |
+| Arkhron — Hexes & Horizons | 0.4.1 |
 
 ## 📦 Instalación
 
@@ -39,7 +39,7 @@ https://github.com/DMArkhron/Arkhron-Hexes-and-Horizons/releases/latest/download
 
 ### Instalación manual
 
-1. Descarga el [ZIP de la versión 0.4.0](https://github.com/DMArkhron/Arkhron-Hexes-and-Horizons/releases/download/v0.4.0/module.zip).
+1. Descarga el [ZIP de la versión 0.4.1](https://github.com/DMArkhron/Arkhron-Hexes-and-Horizons/releases/download/v0.4.1/module.zip).
 2. Con Foundry cerrado, extrae el contenido en `Data/modules/arkhron-hexes-horizons`.
 3. Comprueba que el manifiesto está en `Data/modules/arkhron-hexes-horizons/module.json`.
 4. Abre Foundry y activa el módulo en tu mundo.

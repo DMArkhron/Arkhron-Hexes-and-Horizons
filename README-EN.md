@@ -24,7 +24,7 @@ Paint realms and regions on hex maps, mark places with pins and roll for what th
 | Game system | Any |
 | Scene grid | Hexagonal for regions; any for pins |
 | [Arkhron Hub](https://github.com/DMArkhron/Arkhron-Hub) | Optional |
-| Arkhron — Hexes & Horizons | 0.4.0 |
+| Arkhron — Hexes & Horizons | 0.4.1 |
 
 ## 📦 Installation
 
@@ -39,7 +39,7 @@ https://github.com/DMArkhron/Arkhron-Hexes-and-Horizons/releases/latest/download
 
 ### Manual installation
 
-1. Download the [version 0.4.0 ZIP](https://github.com/DMArkhron/Arkhron-Hexes-and-Horizons/releases/download/v0.4.0/module.zip).
+1. Download the [version 0.4.1 ZIP](https://github.com/DMArkhron/Arkhron-Hexes-and-Horizons/releases/download/v0.4.1/module.zip).
 2. With Foundry closed, extract its contents to `Data/modules/arkhron-hexes-horizons`.
 3. Check that the manifest is at `Data/modules/arkhron-hexes-horizons/module.json`.
 4. Open Foundry and enable the module in your world.

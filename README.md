@@ -24,7 +24,7 @@ Pinte reinos e regiões em mapas hexagonais, marque lugares com pins e sorteie o
 | Sistema de jogo | Qualquer um |
 | Grade da cena | Hexagonal para as regiões; qualquer uma para os pins |
 | [Arkhron Hub](https://github.com/DMArkhron/Arkhron-Hub) | Opcional |
-| Arkhron — Hexes & Horizons | 0.4.0 |
+| Arkhron — Hexes & Horizons | 0.4.1 |
 
 ## 📦 Instalação
 
@@ -39,7 +39,7 @@ https://github.com/DMArkhron/Arkhron-Hexes-and-Horizons/releases/latest/download
 
 ### Instalação manual
 
-1. Baixe o [ZIP da versão 0.4.0](https://github.com/DMArkhron/Arkhron-Hexes-and-Horizons/releases/download/v0.4.0/module.zip).
+1. Baixe o [ZIP da versão 0.4.1](https://github.com/DMArkhron/Arkhron-Hexes-and-Horizons/releases/download/v0.4.1/module.zip).
 2. Com o Foundry fechado, extraia o conteúdo para `Data/modules/arkhron-hexes-horizons`.
 3. Confira se o manifesto está em `Data/modules/arkhron-hexes-horizons/module.json`.
 4. Abra o Foundry e ative o módulo no mundo.

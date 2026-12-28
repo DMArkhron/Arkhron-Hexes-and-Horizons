@@ -24,7 +24,7 @@ Dipingi regni e regioni su mappe esagonali, segna i luoghi con i pin e tira per 
 | Sistema di gioco | Qualsiasi |
 | Griglia della scena | Esagonale per le regioni; qualsiasi per i pin |
 | [Arkhron Hub](https://github.com/DMArkhron/Arkhron-Hub) | Facoltativo |
-| Arkhron — Hexes & Horizons | 0.4.0 |
+| Arkhron — Hexes & Horizons | 0.4.1 |
 
 ## 📦 Installazione
 
@@ -39,7 +39,7 @@ https://github.com/DMArkhron/Arkhron-Hexes-and-Horizons/releases/latest/download
 
 ### Installazione manuale
 
-1. Scarica lo [ZIP della versione 0.4.0](https://github.com/DMArkhron/Arkhron-Hexes-and-Horizons/releases/download/v0.4.0/module.zip).
+1. Scarica lo [ZIP della versione 0.4.1](https://github.com/DMArkhron/Arkhron-Hexes-and-Horizons/releases/download/v0.4.1/module.zip).
 2. Con Foundry chiuso, estrai il contenuto in `Data/modules/arkhron-hexes-horizons`.
 3. Controlla che il manifesto sia in `Data/modules/arkhron-hexes-horizons/module.json`.
 4. Apri Foundry e attiva il modulo nel mondo.

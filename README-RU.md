@@ -24,7 +24,7 @@
 | Игровая система | Любая |
 | Сетка сцены | Гексагональная для регионов; любая для меток |
 | [Arkhron Hub](https://github.com/DMArkhron/Arkhron-Hub) | Необязательно |
-| Arkhron — Hexes & Horizons | 0.4.0 |
+| Arkhron — Hexes & Horizons | 0.4.1 |
 
 ## 📦 Установка
 
@@ -39,7 +39,7 @@ https://github.com/DMArkhron/Arkhron-Hexes-and-Horizons/releases/latest/download
 
 ### Ручная установка
 
-1. Скачайте [ZIP версии 0.4.0](https://github.com/DMArkhron/Arkhron-Hexes-and-Horizons/releases/download/v0.4.0/module.zip).
+1. Скачайте [ZIP версии 0.4.1](https://github.com/DMArkhron/Arkhron-Hexes-and-Horizons/releases/download/v0.4.1/module.zip).
 2. Закройте Foundry и распакуйте содержимое в `Data/modules/arkhron-hexes-horizons`.
 3. Проверьте, что манифест находится в `Data/modules/arkhron-hexes-horizons/module.json`.
 4. Откройте Foundry и включите модуль в мире.

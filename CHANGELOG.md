@@ -1,5 +1,8 @@
 # Histórico de versões
 
+## 0.4.1
+- Corrige as abas do editor de fronteiras, que não respondiam ao clique e ficavam sempre em Regiões.
+
 ## 0.4.0
 - O módulo passa a se chamar **Hexes & Horizons** (id `arkhron-hexes-horizons`). Antes: Hex Atlas.
 - Traz regiões, pins, rascunhos, segredos, diários, Elenco e preferências do Hex Atlas.

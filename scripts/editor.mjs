@@ -28,7 +28,8 @@ export class Editor extends AhaWindow {
     id: "aha-editor", classes: ["aha-editor"], position: { width: 420, top: 80, left: 140 },
     window: { title: "AHA.Editor.Title", icon: "fa-solid fa-paint-roller" },
     actions: {
-      tab: function (_event, { dataset }) { this.tab = dataset.tab; this.render(); this.atlas.refresh(); },
+      // Não pode se chamar "tab": o Foundry reserva esse nome e engole o clique.
+      view: function (_event, { dataset }) { this.tab = dataset.view; this.render(); this.atlas.refresh(); },
       pick: function (_event, { dataset }) { this.brush = dataset.brush; this.render(); },
       size: function (_event, { dataset }) { this.radius = Number(dataset.radius); this.render(); },
       eye: function (_event, { dataset }) { return this.atlas.change(map => { const zone = map.zones[dataset.zone]; map.zones[dataset.zone] = { ...zone, visible: !zone.visible }; }); },
@@ -73,7 +74,7 @@ export class Editor extends AhaWindow {
     const { zones } = atlas.map, ids = Object.keys(zones), { regions } = this.#brushes;
     if (regions === null || (regions !== ERASE && !zones[regions])) this.#brushes.regions = ids[0] ?? null;
     if (!atlas.map.hexes[this.target]) this.target = null;
-    const tabs = Object.entries(TABS).map(([id, glyph]) => `<button type="button" role="tab" data-action="tab" data-tab="${id}" aria-selected="${this.tab === id}">${icon(glyph)}<span>${t(`Tab.${id}`)}</span></button>`);
+    const tabs = Object.entries(TABS).map(([id, glyph]) => `<button type="button" role="tab" data-action="view" data-view="${id}" aria-selected="${this.tab === id}">${icon(glyph)}<span>${t(`Tab.${id}`)}</span></button>`);
     return `<nav class="aha-tabs" role="tablist">${tabs.join("")}</nav>
       ${atlas.gridChanged ? `<div class="aha-notice">${t("Warn.GridChanged")}<button type="button" data-action="grid">${t("Editor.AcceptGrid")}</button></div>` : ""}
       ${this.#status()}

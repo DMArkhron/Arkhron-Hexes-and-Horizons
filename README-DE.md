@@ -24,7 +24,7 @@ Male Reiche und Regionen auf Hexkarten, markiere Orte mit Pins und würfle aus, 
 | Spielsystem | Beliebig |
 | Raster der Szene | Hexagonal für Regionen; beliebig für Pins |
 | [Arkhron Hub](https://github.com/DMArkhron/Arkhron-Hub) | Optional |
-| Arkhron — Hexes & Horizons | 0.4.0 |
+| Arkhron — Hexes & Horizons | 0.4.1 |
 
 ## 📦 Installation
 
@@ -39,7 +39,7 @@ https://github.com/DMArkhron/Arkhron-Hexes-and-Horizons/releases/latest/download
 
 ### Manuelle Installation
 
-1. Lade das [ZIP der Version 0.4.0](https://github.com/DMArkhron/Arkhron-Hexes-and-Horizons/releases/download/v0.4.0/module.zip) herunter.
+1. Lade das [ZIP der Version 0.4.1](https://github.com/DMArkhron/Arkhron-Hexes-and-Horizons/releases/download/v0.4.1/module.zip) herunter.
 2. Entpacke den Inhalt bei geschlossenem Foundry nach `Data/modules/arkhron-hexes-horizons`.
 3. Prüfe, ob das Manifest unter `Data/modules/arkhron-hexes-horizons/module.json` liegt.
 4. Öffne Foundry und aktiviere das Modul in der Welt.
